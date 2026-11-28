@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-11-28T17:25:27+00:00",
+  "atualizadoEm": "2026-11-28T23:27:41+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -24,21 +24,21 @@ window.NEWS = {
     ],
     "alimentos-bebidas": [
       {
-        "titulo": "Conheça quatro das famílias mais ricas de Goiás e como construíram seus impérios",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalhoSHZVRWlkRDBlbFlhZk9ZbnlvRUpPR01EYnJQVW9ySE9XRFlzVnVKUVdkNk9Cd0R0ZjFIbktKWlJzRm9MX0FlRm5RbmtkUjhXY0dCS0tDMm5nMEVNLVNNQXRkU1kxWm9WbWx2Ym9VaFJxdWNwNm1abWN0S2lGV05kOEY5SVNsdUNqNDlZcmlIWk5PNGtwSVgxcWplb21ITTJnd3Jla2FoWXY0ZGlvZ3MzclQ?oc=5",
-        "fonte": "Tribuna do Planalto",
-        "data": "2026-11-27"
+        "titulo": "Reforma tributária traz desafios para indústria de alimentos",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObFVPNFlvUlgwN2JkSDRQTS1vS3dNbUhTVnlOTEhIVXpTN2JqczFVUWo3cHVCeEFwME45Y2czTk1sTkhkdXVFWmZsWHdtX2ljUGZaNl9FbVFvYmkyRjkzQUdFd3ZHalktaXpBX29NdGZXQmdIUGdCd2o5c0pCbm1YcGstNWUxeXdfamZ6eEdHYzQ4V0FQMGgtdmtROA?oc=5",
+        "fonte": "FIEMG",
+        "data": "2026-11-23"
+      },
+      {
+        "titulo": "Mudanças climáticas ameaçam segurança alimentar e exigem ação da indústria alimentícia",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOVlrTzRLREVIcEJSeE1pMm0xUzNONzdCYWs4RGctU3doby1qZ09aVzJiMFl6V2R3d2pfVlNDalpxX0ljTlJaNEFVbVBnUFE0NW9vcE1EajV4NDNiNTQxMkJjMVJ6QXZtRUVQVHh3VXlkbEtxamFBR3NZTVUweEROLXhQSUlyYldVTENYUlRyUUJ4T1VuMWVISFNWcVdDdEVw?oc=5",
+        "fonte": "Food Connection",
+        "data": "2026-11-23"
       },
       {
         "titulo": "Governo do RN destaca avanços na política industrial e ampliação de investimentos",
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbDJVdW1CVndOZ2VoTFgxei0tWW1kQkkwQlBMODZUclNfT2xSeGNxMU10RXB1Y3ZLZndpM2tDc2R4T1puYjRzcVBORC1PeTE3VEtPV0I4X0lfaHNzV3dxR2Vqbk50elBhNmhkeVlYSHpKaVBPelFsTllYaldXTHQwSTFubXduckJXak9PS0N1eGRmdG1DcFA3R2J3bUlwUGZGbU9GMDhzMEN0NjQ?oc=5",
         "fonte": "Blog Antenado",
-        "data": "2026-11-26"
-      },
-      {
-        "titulo": "Uni Soluções investe R$ 28 milhões para ampliar presença nos supermercados",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbWdJTnptZ1E5Z21QVXhVTW5VSDMybkVqUEg0Z1QwcVktNXZRZHljTDZJcjBYMEwzeUtrMlc0Mmo0WVJsMk1zUzdTVVpoU2pGUWtseDZtVnNVQ3NvX1lPSlNUTzNKaTRZYlkyY3MzcWw3UHRaX3UwMHl5TXFPc3RaQXQ2SEpyb3I0V2Vxb1Ztc00zUkpncmdUNXlUY1ZuOUhITFJjVlpTNA?oc=5",
-        "fonte": "SuperHiper",
         "data": "2026-11-26"
       }
     ],
@@ -116,9 +116,9 @@ window.NEWS = {
         "data": "2026-11-24"
       },
       {
-        "titulo": "Black Friday do papel higiênico: o que o Mercado Livre vê",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOXzBsclBKTE1OWkVZOTVncFllRmFUUE9pYVZqa2pvVkFad1BVaGMxOTJGYk4wNE5LdWEwU2tqa2FyNmNMaVM4OEJiRWFlaV9UZ3hVZFhTUUdHa25YYnB5c2QwVHJ3eVpzLW1Iems0ZGxZaHpLZ1l3X1FhVlRobEhvTlRfS090d9IBhgFBVV95cUxOXzBsclBKTE1OWkVZOTVncFllRmFUUE9pYVZqa2pvVkFad1BVaGMxOTJGYk4wNE5LdWEwU2tqa2FyNmNMaVM4OEJiRWFlaV9UZ3hVZFhTUUdHa25YYnB5c2QwVHJ3eVpzLW1Iems0ZGxZaHpLZ1l3X1FhVlRobEhvTlRfS090dw?oc=5",
-        "fonte": "InvestNews",
+        "titulo": "99Compras amplia estratégia no varejo supermercadista com presença confirmada no APAS Conecta 2026",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONG1yTGN6NWJjVXAtc1ZvYXdyYmxQb3lhUDZKWVJ5c3dTSjJIWTl2clpRaklqNkFucUpsWWlqWWh6LTRndERSWjJiU1FjUXQySEh6dHVpV0NPUFFZU2tfYXZTSmJ3b1o5bVJ0bDJvdVYwWEZ5SU83LVpoSzBIcTJQV2ZnQ3NvTlZRWVB1NEdvOGR5c2dUdkxaaTExMUVqc1dlN1JnMUFBWWcxSFVoWVFmYk5lcVNCNF9NRHY4NGgwVHZCYW1Ramtzag?oc=5",
+        "fonte": "Brasil Inovador",
         "data": "2026-11-27"
       }
     ],
@@ -245,10 +245,10 @@ window.NEWS = {
         "data": "2026-11-24"
       },
       {
-        "titulo": "Município de Araras - Desenvolve SP realiza \"Jornada de Crédito\" em Araras",
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjZGFBZXhxZ2l2dnF2RjhxcVJQUWwwTm9oSmxDd0FkeEl5VS1BT3lFbFktckdGOWpOYkFkcEdjdjFSS2FCQ0JfMlVKVm9ULXRO?oc=5",
-        "fonte": "Prefeitura de Araras",
-        "data": "2026-11-25"
+        "titulo": "Confaz prorroga benefício do ICMS para máquinas agrícolas até 2028 e protege capacidade de investimento da agricultura familiar",
+        "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNcGZGeXhNaTd2eENrTG1BMklMbzR5ZUJfVVduV3dZbkhlcGpmM3lheXNyTGIxTVNOc1pkRGJlOGsybTFiXzhWZVNiN2NWLU5fNGR0M25Dbkh6UUVQQXRnYTlaMlFxVzdhTmtuc2h1MUVYQTZjRk4yUDR1Z0pFTC1sbzM0a0lCQ0t2Znh1LXVoMUtGVkJxR0JUZEtQRVJ4YUt6NzlMYnJ6RDJRQXAzSU9zVU1HY3EyS3p2ODBsVlQzaGZjakJEc0haU3NmZVgyTFdkc0RUSGo4TlZVQ0s1clpwWU1TQ19HeExlOEE0LTNVeTl3ekFUQkdJRks0ek12TFVKallsNEpJNDNmb1hrb043cEZGbS0tM0JLc254R29fV2JGNknSAagCQVVfeXFMTzZ6ZmVTVFdvdG43eTREaW1ycmUySmw0bzZxZ1ZEVnY2U29leFhrSDhMSTdNcFZsV0pYQWs3dnpPREhLdC15Q1V3eFZQT25JZmdxcVhQT18xX1EzWTRGeXV3SkVpUlQteUgzVERKZXhpbFhVRWdaRFluRUpaX1BCS2hCU2FyUXplNm9OVUNUajNMT0RSMDZhb1dPM00xbWM3dV9XWG1JcjZjRmszYzRQcWdjTDhtSlVtTlRzYmNKektxOVBZNDFrSkJ0NWdFQmR0NThPY1k1eVpVOTJVMHNmc05IaThUdzQ4TFZYT1ZUM2VaWHdIakFpbEJkcGFyaVU3a2duSWpwc3FTaWEyb2lPY1FCdlEwYTBrRlVwMUdtd05Ra29CTWRxN0Q?oc=5",
+        "fonte": "Notícias Agrícolas",
+        "data": "2026-11-24"
       }
     ],
     "mineracao": [
@@ -285,10 +285,10 @@ window.NEWS = {
         "data": "2026-11-23"
       },
       {
-        "titulo": "MS avança na celulose e amplia investimentos na cadeia produtiva florestal",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdlpNRTF5VlRtQ05fSm9hZHlaMzVYT2dQdG4yWlloZy1mNnc4eU9jZ0hsdEhZUXVwY1ptTnpZT1BxT3d3MGlhVmZua2phMGFtenZ6eEhZd08wcTY5Rl92X3htZndZZXF5OHNtZ2NIUlRzdzU1R2FhQ28tNHUwZjAxNmVjRUxDVnFZSVpCZmxycGZWNUpuM1Z4TF9DVGhPNFRKRUpYS2lFOGd0eFRGdlBxbjVTYU82ZzJiMmZ0bG5DS1ZoY0czLUJkYmpzSjI2MFVPRDFTVUxuQWhGQVo1RGNF?oc=5",
-        "fonte": "Hojemais.com.br",
-        "data": "2026-11-27"
+        "titulo": "Expansão da CMPC deve gerar quase 8 mil empregos no RS",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb0FaWkpNTXdVYzlJV3FkZUpSYl9WMzA2N1FvcldXb0JraktyVlBSOF8tTHFJc1dsVTBBN1lNaEpuQ1pXMHhXN0FMN0llckM0ejZ4dlQ0bEhGRHh5SFVXMmtPS3cxaUtBTGktb3dkR3lVOUNFR2h5Vm11UjdzdlkzMXVyMG1kNURuemMyNA?oc=5",
+        "fonte": "Grupo AMANHÃ",
+        "data": "2026-11-23"
       }
     ],
     "quimica": [
