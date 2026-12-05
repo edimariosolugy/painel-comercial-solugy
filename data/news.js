@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-05T17:49:53+00:00",
+  "atualizadoEm": "2026-12-05T23:54:48+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -10,16 +10,16 @@ window.NEWS = {
         "data": "2026-12-02"
       },
       {
-        "titulo": "Anbima e Mapa firmam acordo para ampliar acesso do agro a investidores",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdEVBeDZOcFJZS3Zqc25VS1VhOXdLVVFDQ2YzTFJSUE82bVl1UUlXNTM1TDNfYmZlWTc3Y2FiWG0xVzIzTVEtUFJicFZKUTlYb3ZkSlpGbnVxSF9oT0pLTk96STloVThvZlJCOXNoWG5Ldm92cXB2OFg0Tml4b3M2VU9VQWpycXcyNE1CQUwwUGZQLTFNWXg4ZDNQVEUzZWxyU0ww?oc=5",
-        "fonte": "O Presente Rural",
-        "data": "2026-12-03"
-      },
-      {
         "titulo": "Brasil aumentou para 8,2% participação no comércio mundial do agronegócio",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSy1QUXhINGQzRmVyblQxZnZmc1liLU51MGNpNVFXVDFlMUZadkExa3JaM2JZdWVjMGI5VWRkcFJVLVQtQnVRdUo4UXE3S1YtU1Z0eUxTTnMtOE5LVG43OHZjSGJZcndQOTFLRVVKRDRIMm9UVmVkNW95WTZzN2FoX1FGSzhSRE1HSjFYRUJSVkxHb1RCclhkYkg1VXdwQkxmbFQyZmhHZDVXYkdBZTU3Mk9fVk1pQQ?oc=5",
         "fonte": "brasilagro.com.br",
         "data": "2026-12-02"
+      },
+      {
+        "titulo": "Pesquisas do agro buscam investimentos privados",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2NGb1A4T3l5UjFrYTJfakxWLXJtdVFtNTBUM1Q4SVFlYkZVc05OQTl3QzVuRGFqN3FyNlNyU2ZEaDZ3cHJEMExDT1hmWnliN3p4aFJoSTZUX2hpcGV5cllrMWpDZmEtRk5Kdko2MVFoaHU0Q2Fqb1Uya1h4VTMwejlUNzdQelpKTjZzVjZ4QWt4MmdKZGtZWkt3S2s?oc=5",
+        "fonte": "Agrolink",
+        "data": "2026-12-01"
       }
     ],
     "alimentos-bebidas": [
@@ -85,10 +85,10 @@ window.NEWS = {
     "cimento": [],
     "comercio": [
       {
-        "titulo": "Grupo TOP inaugura nova unidade e alcança marca de 30 lojas em SC",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTBuWVBqREhQVXdBcHA1RjlrNXRRQlBHQmFOR1BxWlVHYWMyQVB4SVhlUzB1UGVEWWpZOU9QS3gwMUMwbkpjYnN2TU5ERnpyZlNPNE9VUElObWpMck9EM2lZcFAxdkliMlBSblBHelVhVFF2NmJmYkpxMHlQd3hjenVOR3dtODM2M0h3cnlZQ1BYMEN1X3VmcXJVYw?oc=5",
+        "titulo": "market4u investe R$ 500 mil em centro de distribuição em SP",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV0dGYUVUV3JBYVBuOWZuaFpuc3IwUURDd3VRbm9Ec0ZSZ1hXRDkxLXc2eG9CbkZTSkJqcXl2MzRhckRBQ1lxSm9qVFpOX01mVU96dWtnWGFDd1YtSmRJSUVnUTBnZDlWVDZBbXZkU3YzU09uY0ZnMVBYTXNwY1JDb1ItQ294SXM4V0NmSWpMRjJYZWZCTE5JZ3dJX2VZNVdici1kaU9oT1ZGR2d3WFgwWVloWHhRb0xCcFFOekJn?oc=5",
         "fonte": "Grupo AMANHÃ",
-        "data": "2026-12-04"
+        "data": "2026-12-03"
       },
       {
         "titulo": "Fernando Yunes do Mercado Livre no Brasil consolida a liderança logística e financeira do varejo digital",
@@ -179,9 +179,9 @@ window.NEWS = {
         "data": "2026-12-03"
       },
       {
-        "titulo": "Leilão escolhe 17 fabricantes de baterias para armazenar energia elétrica excedente",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjE0SHZtd2VwSFNFLXoycTR4Ui03ZVA2czhSVVhkSU1vMHUtZFNkYk8zMmhFYS1SandBOGFjTmFmUGN0bXhYbkYwbzlmbTk2NC1OdVFMR1c1RmhGVEpNUlpCSFFLTERPdldOTnUtZ1Q2TmR6WEVsOHJESTNNQ1ZpdDJnZVFiMXRJUG1SWk1CVHNIakl5UmxUbXpub3NjWnJQUVZsR0EyWVhURWFfMDVWeEZiU3BTUXdUeUp5VV9WY3pfV3BoQTBCUFo0T3JZR3FYNzBhbkVDS0pyeEFOOHF0blU4LUdRZw?oc=5",
-        "fonte": "Agência Gov",
+        "titulo": "BMW amplia investimentos no Brasil para R$ 1,6 bilhão e começa a produzir X3 e F 450 GS",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQmFvU1dTV3BhQmZHSnpScWgza2otVnJXSG1CWWtuQjFDS0t0T2R2LUNtOHhoSnB6QzREN2c3RXFsV0x2b2JGWkdlVEZjMDZHTi1BSmh0SGZwQm5wb3ZsZWtPcEhmV1QwdC1Ld1Q0emlxVWlwcEJDZjVPNUN3Sm5Jcl9yZ3NVWDd3dWxWRUV0OEZGcFlvdHpoc0Vndk9mNjdVTlJCOVNkdHVleVFYMURrNkFIXzBfeWZXTm1xbEI1RnNZYzludjB6SGVDRHhBb29uQTA4YlBUY0g?oc=5",
+        "fonte": "AutoData Editora",
         "data": "2026-12-03"
       }
     ],
@@ -207,15 +207,15 @@ window.NEWS = {
     ],
     "maquinas": [
       {
+        "titulo": "Maricá recebe complexo industrial de R$ 130 milhões e amplia investimentos em tecnologia e agricultura familiar",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNkVtd3daalBlMHloN1l0MXl3d0FvUl9oN1IydUZ0TVRMX2pxVVJTaEFqRWJGb2hwMW9sVmNRTUw4NEdLXzhKdGpBdWVabWNKUmdmaThDaEh4MnVqTWhZTjVKOTRjMTctak1QVTdxQ0hTcVVFdWFGRUxRRmhXNjZpRDNmTTY3V29pQnFSRWFCZDVzSkxyODNpSTlTNEl5QUpwN1h5TXJLTGl3X1ptbHpxRHg5TlJzZlFRV1NYYkhmby1WampRdER4VE5pYTBNUWQyRWxucHRIRWszQzA5V0JtTWR3?oc=5",
+        "fonte": "Prefeitura de Maricá",
+        "data": "2026-12-01"
+      },
+      {
         "titulo": "Indústria deve permanecer com resultados fracos, avalia Ibre",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWJhOTIzbjRmNjU2aGhPY2ZfQUtQQTROYmpuOHQxc0Z0dDU2WTV3NGNNbThtekpoSnBWTjAwQ2FSWndRNVVSZnJWY25NQVY3eXlZUFZLNmZvNHZBMEhiY2dRWE9DZ0RQYkFBVzNYT2JXWTg5T0JxTFp6M3F5TnhBbVdncGtMYk1vN29hY25MOFI4WkF1bF9JVFJYU283TjQtN28yQ19RQjk1MnVCZVpZNFREb2ItQdIBxAFBVV95cUxNQVVrd2k3anlhNVBxeGlWVkpsU0hta1VWSG1zU25ua0JHX1RLRWZhU1JIRlp3dktnR0o3cmpnSVZTS25DdzZwZU01T0otZmVfSnJEODZhRUdBc2xKQzY5SjRtajBVa09hM0VUV21vUGI5WS0wWDFJX3R4SjJoRzd6bVR5bXFWb3gtamFLLVZqbUN5RnZnWG9QLXN1UGY2aW1CZ0RlQ09DY1BnWm1aeFlUZ2JEdkhmV25WQ3FEcGdyVFFQQjVf?oc=5",
         "fonte": "Valor Econômico",
-        "data": "2026-12-03"
-      },
-      {
-        "titulo": "Indústria acumula quedas e vai a -0,2% em outubro, corta investimentos e ameaça PIB",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOThFR1F2d1N4QkxKcFhTcE1ReUxpVmF2VUZRTGNnMi12R2pyVDJoUS1wZGE5MjhSU3ZEYVloR1JXZDJnSnRJR0NVbG9NTExWLVF5OGtMd0lmaGRFcVRFZlVfUktRYmVvZHRZcVU0TlJIa1JPb2V5UFpzNGQ4STh1d1VxaVo3cHQ3Qk1Wamh4cHREdHNCNWZR0gGcAUFVX3lxTE1CRVhqdFR6ZTFmOHl3enJaVkFHUTZZRkhtcUdXc29sWmV6LWNrS0J4Y2xqcDlHNHhxM1RkVHNDVTVBYXdfOGVuY2JwNEk5Q3JNQXl6bkEzQU1ySkV1aE43M19GTFUtTlZuTDByUzdkelk4QzE4QjJnRGZzbzBYbi1YNU40dFFhTkhUZ3h4UjNlVUFNLWZnaExpSktxRA?oc=5",
-        "fonte": "InfoMoney",
         "data": "2026-12-03"
       },
       {
@@ -293,15 +293,15 @@ window.NEWS = {
         "data": "2026-12-01"
       },
       {
-        "titulo": "Moody's Ratings withdraws Eldorado Brasil Celulose S.A.'s ratings on issuer request | Novembro 2026",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZW5GX1ZORDJLUVplMC05UThHQ01qeDdnSkJWbVpaVkZLV2NJbTFpVkk2YzJtT2NibHVIMTVWVjZyeTFLckFDOGdNSC1hWVFHdkZZNThsX0l3X185b2luZERlMFQ0eGJ5WFRIWEVZUXdLMDdLZE9SdjVyODBxeFhSTm80b3FaekhFTVpqVno2Y3hEbHpqSmtUdA?oc=5",
-        "fonte": "XP Investimentos",
-        "data": "2026-11-30"
-      },
-      {
         "titulo": "Corte em incentivo fiscal pode encarecer leilões e pressionar tarifas",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOFkySURZTlpnNVJtNVl0bk1KWkpDYUhZVFlwa0dGdkdPNW45UXdodXY4VlU1c21vTHU1UVVpeUNrTl8tTG5XRkw3aFJsWEN2S3hHT2VFT3ZPVkVSY3hGNXZYY1RqQzE3LWY1SVphMXJWY1FXemUtNnphOGdDX1FuZTZoOTZ4Q3Z1MGEzeFZDRDNSYnMyUk5EZ1V5RjU0c2pJQjczLUN3NWk?oc=5",
         "fonte": "CNN Brasil",
+        "data": "2026-11-30"
+      },
+      {
+        "titulo": "Moody's Ratings withdraws Eldorado Brasil Celulose S.A.'s ratings on issuer request | Novembro 2026",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZW5GX1ZORDJLUVplMC05UThHQ01qeDdnSkJWbVpaVkZLV2NJbTFpVkk2YzJtT2NibHVIMTVWVjZyeTFLckFDOGdNSC1hWVFHdkZZNThsX0l3X185b2luZERlMFQ0eGJ5WFRIWEVZUXdLMDdLZE9SdjVyODBxeFhSTm80b3FaekhFTVpqVno2Y3hEbHpqSmtUdA?oc=5",
+        "fonte": "XP Investimentos",
         "data": "2026-11-30"
       }
     ],
