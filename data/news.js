@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-05T00:44:54+00:00",
+  "atualizadoEm": "2026-12-05T17:49:53+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -10,16 +10,16 @@ window.NEWS = {
         "data": "2026-12-02"
       },
       {
-        "titulo": "Crédito rural: para enfrentar a farra ruralista",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUUFxN2JhLW5zZ3hyejZ1OUwyYzdZVWpTS2ktZUIzN0RLWG44MFAwZ0ZCNmY2OEQwNkxFY0VtVngzbWtaT3EwWUxRcy1sNVdVMzRCUWtYX0R1U25reEJFMTNZS2poRDNRMWdFUmdPdlR2ZUxBdW5JdXdXLS1jUWplYkhfdlBXWVowTWZROFhhLWV0NTQ?oc=5",
-        "fonte": "Outras Palavras",
-        "data": "2026-12-02"
+        "titulo": "Anbima e Mapa firmam acordo para ampliar acesso do agro a investidores",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdEVBeDZOcFJZS3Zqc25VS1VhOXdLVVFDQ2YzTFJSUE82bVl1UUlXNTM1TDNfYmZlWTc3Y2FiWG0xVzIzTVEtUFJicFZKUTlYb3ZkSlpGbnVxSF9oT0pLTk96STloVThvZlJCOXNoWG5Ldm92cXB2OFg0Tml4b3M2VU9VQWpycXcyNE1CQUwwUGZQLTFNWXg4ZDNQVEUzZWxyU0ww?oc=5",
+        "fonte": "O Presente Rural",
+        "data": "2026-12-03"
       },
       {
-        "titulo": "Pesquisas do agro buscam investimentos privados",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2NGb1A4T3l5UjFrYTJfakxWLXJtdVFtNTBUM1Q4SVFlYkZVc05OQTl3QzVuRGFqN3FyNlNyU2ZEaDZ3cHJEMExDT1hmWnliN3p4aFJoSTZUX2hpcGV5cllrMWpDZmEtRk5Kdko2MVFoaHU0Q2Fqb1Uya1h4VTMwejlUNzdQelpKTjZzVjZ4QWt4MmdKZGtZWkt3S2s?oc=5",
-        "fonte": "Agrolink",
-        "data": "2026-12-01"
+        "titulo": "Brasil aumentou para 8,2% participação no comércio mundial do agronegócio",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSy1QUXhINGQzRmVyblQxZnZmc1liLU51MGNpNVFXVDFlMUZadkExa3JaM2JZdWVjMGI5VWRkcFJVLVQtQnVRdUo4UXE3S1YtU1Z0eUxTTnMtOE5LVG43OHZjSGJZcndQOTFLRVVKRDRIMm9UVmVkNW95WTZzN2FoX1FGSzhSRE1HSjFYRUJSVkxHb1RCclhkYkg1VXdwQkxmbFQyZmhHZDVXYkdBZTU3Mk9fVk1pQQ?oc=5",
+        "fonte": "brasilagro.com.br",
+        "data": "2026-12-02"
       }
     ],
     "alimentos-bebidas": [
@@ -50,15 +50,15 @@ window.NEWS = {
         "data": "2026-12-02"
       },
       {
-        "titulo": "BMW começa a produzir X3 no Brasil e aumenta investimento para R$ 1,6 bilhão",
-        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVTlMVjlGNXNxck5aQUZXdTYxZkctS3dJbGZtbVpub0ZTYmZkM0w3S1ZmMHppOE4wZFRMU3pGeDYwN0xJdGx4eDZDRVFqd3lMV05US0ZsV3pqWkh6MWREQlRtRDRnQnRIOGYwOGpud1lkU3ZsTDRfOVhMQ0EtOWxhbC02VHFpS2Vpa1F6ZzM4Smw2NmhwZEI2OWROd24yczJGRXFkbVFDUVhjNmtPVm5VMzdzaFlLUl9VUU5WTmE0Y25LaW5KWmFtVjV5RnRzYUR5S0x0Wk0zNnpkbWloTHJJWGZjY0_SAfMBQVVfeXFMT25BUTc1eXhEdU56TzlhczFEYnBUNHIwUDhYZDJ5bFdMQzRiZFlfMmY4YjJ2ckVWSUljU0ZUQ0FSeF9xMEdJTzdrXzBWdWlPUTJqWWhKcHkxbm9FQjM3eXpUTHdNSWdVWnFzOGxtek5SaExzRXpFMGw3VDNObkVjMnVHNzJfOXlFcWJ2UFpCV3NqRTBnMjE4YTh1cU1EN18wNG5nOWtjZmJFRUQ4V1Zock5JOHdvSjBxczRHdUdHRTVHREdZSDVaRzd6RmJvSVlRcURWRTZaUG4zcHc1NjZtb2haWXFqc2x3NGtRcHNiZmtlOUx3?oc=5",
-        "fonte": "Autoesporte",
-        "data": "2026-12-03"
-      },
-      {
         "titulo": "Polo Automotivo do Ceará completa um ano e alcança marca de 10 mil veículos fabricados",
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMW1MVERxTU1iTnQ0MXBSV09kQXFnNW5leWE2MTg0TmVnRkFJN1A0ekM0dldldmFsVmxqMl9tZ1FhZWQzSkp1aGJOWno4UEF3S2RTREFrWXlsUTZOSVV1LWRHMzBTRmxVUWZBLTNEUXE3Q1A0QlFJa2pjcGIzcjI2RDFCc3hSN19paDF4VkQ5X2tta1V2RmhSaEdEWVZwOGltNkx0S25rWlRYZW4zYVlrZTdkc3p2amJ0ZVhBaE93?oc=5",
         "fonte": "URB News",
+        "data": "2026-12-03"
+      },
+      {
+        "titulo": "BMW começa a produzir X3 no Brasil e aumenta investimento para R$ 1,6 bilhão",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVTlMVjlGNXNxck5aQUZXdTYxZkctS3dJbGZtbVpub0ZTYmZkM0w3S1ZmMHppOE4wZFRMU3pGeDYwN0xJdGx4eDZDRVFqd3lMV05US0ZsV3pqWkh6MWREQlRtRDRnQnRIOGYwOGpud1lkU3ZsTDRfOVhMQ0EtOWxhbC02VHFpS2Vpa1F6ZzM4Smw2NmhwZEI2OWROd24yczJGRXFkbVFDUVhjNmtPVm5VMzdzaFlLUl9VUU5WTmE0Y25LaW5KWmFtVjV5RnRzYUR5S0x0Wk0zNnpkbWloTHJJWGZjY0_SAfMBQVVfeXFMT25BUTc1eXhEdU56TzlhczFEYnBUNHIwUDhYZDJ5bFdMQzRiZFlfMmY4YjJ2ckVWSUljU0ZUQ0FSeF9xMEdJTzdrXzBWdWlPUTJqWWhKcHkxbm9FQjM3eXpUTHdNSWdVWnFzOGxtek5SaExzRXpFMGw3VDNObkVjMnVHNzJfOXlFcWJ2UFpCV3NqRTBnMjE4YTh1cU1EN18wNG5nOWtjZmJFRUQ4V1Zock5JOHdvSjBxczRHdUdHRTVHREdZSDVaRzd6RmJvSVlRcURWRTZaUG4zcHc1NjZtb2haWXFqc2x3NGtRcHNiZmtlOUx3?oc=5",
+        "fonte": "Autoesporte",
         "data": "2026-12-03"
       }
     ],
@@ -76,20 +76,13 @@ window.NEWS = {
         "data": "2026-12-01"
       },
       {
-        "titulo": "Setor de bioenergia pede manutenção de 32% de etanol na gasolina",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZE5PelowY0dlQTBMX2M3Z0hLZW5ocXQtWjM1cjBlUzZMNzZnTXp3Sm9GTGRUMkYyb0IyazJpaUo5MjZsTW1uWDNQQjFsMUd3bElVMU81ZWE5al9oZW5xbk56RmlpZFJhT3c2OVluQlFBSjZPeEJNNm9kd0l4QVFCTE9SbUtLSk9XSTUyZDFvdTR0YnlYZktnNVJtamRUU016MGJDRGpnVlRGZTg?oc=5",
-        "fonte": "Campo Grande News",
-        "data": "2026-11-28"
+        "titulo": "Promessa de usina de etanol atrasa e põe à prova atração de indústrias no Pará",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd2ZiSXV5aVBKMDVDcGJ3WTZXX2VFZnpIMmFyN0gyVlZ1TzNZRlQ0Zi1pR29ib2VmcllRZExIYnVLSW5RbTg5Q3pmcnZSNDZ3Mi1hUjVDUGNNT2xCUXdJQktuZFFybC1iNmtNRWJ3bTc2UHZ5V0dzUkVJQ21CMGxRN25GTTZFQ3pDZ0JZc2NNd1FHVDN2YmFfSXhxd0p4M0hOMUxXaGRGVnNTcGphcDJlM1VnSWZwdURKaGVmbEJ5MlI?oc=5",
+        "fonte": "Coluna Olavo Dutra",
+        "data": "2026-12-04"
       }
     ],
-    "cimento": [
-      {
-        "titulo": "Desenvolvimento de materiais e tecnologias de construção adaptados às condições de solo frágil no Delta do Mekong.",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPell3cS05a1ZWZkVVamZGOGl0RzRLdUxwZGxyWHUwd3JwNkFyRWVVVEk1Q25TMHRKSHJGajdzZFY2SEljUGVEMFZ5Uk9NZXZXeTJuTjJzTEZMcjlaV3UzVkp2S0NiajJEM1ZsOUtJRU1fTmJZbXZQWTFMWXFxOC1uSDJtWFlVTlR6Z0g5MERvU1FtcVBOMVplaldfdHZBREk3bjZieUNfc0RJaGxOaTl3WW9XaDVmMml4NVQ0?oc=5",
-        "fonte": "Vietnam.vn",
-        "data": "2026-11-28"
-      }
-    ],
+    "cimento": [],
     "comercio": [
       {
         "titulo": "Grupo TOP inaugura nova unidade e alcança marca de 30 lojas em SC",
@@ -98,24 +91,24 @@ window.NEWS = {
         "data": "2026-12-04"
       },
       {
-        "titulo": "Mercado Livre tem o dobro do market share da Shopee no Brasil",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjJJVmdxTGxJMHR6TEpxV0JJdnAtUGt1dG50VkwtYjc1LUg5U21jdm45a3Zyb1ZtSzJlNWRFVmlzRXZHTkhkTG80V1BoT3I2RW5BRk5hMGlON1dHSTc2aUo3b3RxNlBlU0JRWl9JN0VNRGlMcnA4eTFVU1lFNXJwejVqaGdfVk5sQUtSOGhFSS0yWktFYlRFSlROeUpEYy1zNHE0V3k0VFlEeFlw?oc=5",
-        "fonte": "TV Sim Brasil",
-        "data": "2026-12-03"
-      },
-      {
         "titulo": "Fernando Yunes do Mercado Livre no Brasil consolida a liderança logística e financeira do varejo digital",
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ1Y3V3czYkFlamk5V0hETmFOOWRUbDVtODFLRE1tZ1NkVndZaXdvd2N5dDNxeW8zamJoZTdKR3BScnVBZnJHbVMxdWwtNXlBXzVaQ2xuYXdfUnNOMlNOYVhmcUlKSmVSQ2wyVDNIYXhTdUdZX3loZ0xqZUE3NHctQ1BFX3J5TGoyMmh6TjRpc2lxRGJXN2pZZGtyR0ZtdW9YdXhKeUZ6YmFMWHlvbTMzeElSMGh3RHhKTWxiTms2emRkMGUteTZyUnI5UWd5Q3FN?oc=5",
         "fonte": "Brasil Inovador",
         "data": "2026-11-29"
+      },
+      {
+        "titulo": "Mercado Livre tem o dobro do market share da Shopee no Brasil",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjJJVmdxTGxJMHR6TEpxV0JJdnAtUGt1dG50VkwtYjc1LUg5U21jdm45a3Zyb1ZtSzJlNWRFVmlzRXZHTkhkTG80V1BoT3I2RW5BRk5hMGlON1dHSTc2aUo3b3RxNlBlU0JRWl9JN0VNRGlMcnA4eTFVU1lFNXJwejVqaGdfVk5sQUtSOGhFSS0yWktFYlRFSlROeUpEYy1zNHE0V3k0VFlEeFlw?oc=5",
+        "fonte": "TV Sim Brasil",
+        "data": "2026-12-03"
       }
     ],
     "energia-gt": [
       {
-        "titulo": "Com investimento de R$ 234 milhões, nova linha de transmissão fortalece infraestrutura elétrica no Norte do país",
-        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdThhUnJ6cXdLejc5ZF8tLXpmLWhBMzRJTWZqVjdjSzQ5QkZveDR4WGVleE9Cd3lwUlVvUjJYT1ZaM0ZIMVp5TEpQSEozdUlObURvUXFHaFBLVFAzZDVHWGFpeDBSOWZNcEp6QTFDZXFwZWl0YlVRa1ZSdXBsNDlrZDNVUHZJdjRhdWp1cUhxa2ZjMHhkalYtRG9sZWtGUkViYXlNZUlvaVl2QlpOOEZSZVRBV0RVWmh0TnB5MEl3SnE2d1BfQ3NnN21KU2R2T181YVFFZWlTQWI0Y0RKTE45bFpqNVdHZXNnX1dWVnV0eE1pdzlnZmNwQzBQYXRtQQ?oc=5",
+        "titulo": "Primeiro leilão de baterias do Brasil impulsiona a indústria nacional com R$ 14,9 bilhões em investimentos",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeERfSHN2RlJURmRXNlNwbXY0TkRlbVdIQ2hWSHhUSjdKalJibzkzZTBTcHZDMWZkZldNaDVqSjdwWGNabEk5NW9LZ1EyNnNrajdkNTdaczlwZ0lGcXdUbnhtanUzMXVUZ1Jja2EyM3MwUDVXT0FuZGZ3ZGJBYVpGWmdKd0xOYjFGR2VsMzc4VEl3OUF0UElIWElubkJIWjdmekExUi1RWjVHZ3pvaFVBeHowUTlLSm5NQks0ODJGVTlMT1dYbGxqRjhLUThmMGgxS2ZUaTBBMlFZWXdzc2QySXp6bC15T3VNZDRUMkljVlAtVTBaX2VB?oc=5",
         "fonte": "GOV.BR",
-        "data": "2026-12-01"
+        "data": "2026-12-03"
       },
       {
         "titulo": "Brasil atrai R$ 20,4 bi em investimentos em leilões de armazenamento de energia",
@@ -138,16 +131,16 @@ window.NEWS = {
         "data": "2026-12-04"
       },
       {
+        "titulo": "Brasil pode gerar 92% da sua energia elétrica com fontes renováveis até 2050",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc3pIbEVQMHllY2w4cXppT3M4X0ExM2RsLVRZY3g2dzhqYzhuSzZEbXp5ck9sUzRqakxGZURmTjZJVkd5Tmc2STdBOVo0eUpUQloxUm9TOVRxcnZXb3pSbFlOMnIyM2V2MHRQYk8wLVlDMmIyV0NNLUV1VUg1M3FibFVOLVdzcTZ6dU1XR0hCT0ZRbG5QbkZvMFNxVEJJY2txNllUR1I1ZFRxN25VcWJRZi1R?oc=5",
+        "fonte": "MegaWhat",
+        "data": "2026-12-02"
+      },
+      {
         "titulo": "Com R$ 250 milhões captados, empresa de energia solar alemã fará investimentos no Brasil",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeU1hZktDZlNWSU55eTl2VGYza2lIclVnNGFBRzZNUmFnNkYyNDVZQlAtQkhGR3prOEcxZWNONDF1TVlpVEVXcG9ZcFZfMlpDbXFfYlRUdmpURl9OT1pzN0p0ci1KZTJTSTVCdGNsenZWd0ZuMEhCQnBFZjQ3Mzc2TFoyQWhweU56MlBSTDEzNXZqS2VYdnBMajlDRHY2VWRCNkJoOF9DWXhVZVhIYS1YbXVHV2I?oc=5",
         "fonte": "Exame",
         "data": "2026-12-01"
-      },
-      {
-        "titulo": "Setor de energia solar prevê alta de 70% no armazenamento por baterias",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMWx5c2FwLUFEUU9SbWpVV0VvdUR2ZUtXVTBOd3F5dTRFdFp3eXMzbkFLMzJUUkNzWWg1RmNQS3RCT2x3ZEhSeWhyQ1pnbDdUMFpyRi1ZSzFnaTV4Qm1nQi16eUhRMU9QbWZUUmdUbHg3RzZNT2RrTnhWN3lBR3RnZkVocFE3clJkblQxbnZ6WTlGb2tkV1p0elJhamlJd0ZKQldjc0xsU01XaDMyd21z?oc=5",
-        "fonte": "Monitor Mercantil",
-        "data": "2026-12-03"
       }
     ],
     "epc": [],
@@ -186,9 +179,9 @@ window.NEWS = {
         "data": "2026-12-03"
       },
       {
-        "titulo": "BMW amplia investimentos no Brasil para R$ 1,6 bilhão e começa a produzir X3 e F 450 GS",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQmFvU1dTV3BhQmZHSnpScWgza2otVnJXSG1CWWtuQjFDS0t0T2R2LUNtOHhoSnB6QzREN2c3RXFsV0x2b2JGWkdlVEZjMDZHTi1BSmh0SGZwQm5wb3ZsZWtPcEhmV1QwdC1Ld1Q0emlxVWlwcEJDZjVPNUN3Sm5Jcl9yZ3NVWDd3dWxWRUV0OEZGcFlvdHpoc0Vndk9mNjdVTlJCOVNkdHVleVFYMURrNkFIXzBfeWZXTm1xbEI1RnNZYzludjB6SGVDRHhBb29uQTA4YlBUY0g?oc=5",
-        "fonte": "AutoData Editora",
+        "titulo": "Leilão escolhe 17 fabricantes de baterias para armazenar energia elétrica excedente",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZjE0SHZtd2VwSFNFLXoycTR4Ui03ZVA2czhSVVhkSU1vMHUtZFNkYk8zMmhFYS1SandBOGFjTmFmUGN0bXhYbkYwbzlmbTk2NC1OdVFMR1c1RmhGVEpNUlpCSFFLTERPdldOTnUtZ1Q2TmR6WEVsOHJESTNNQ1ZpdDJnZVFiMXRJUG1SWk1CVHNIakl5UmxUbXpub3NjWnJQUVZsR0EyWVhURWFfMDVWeEZiU3BTUXdUeUp5VV9WY3pfV3BoQTBCUFo0T3JZR3FYNzBhbkVDS0pyeEFOOHF0blU4LUdRZw?oc=5",
+        "fonte": "Agência Gov",
         "data": "2026-12-03"
       }
     ],
@@ -214,12 +207,6 @@ window.NEWS = {
     ],
     "maquinas": [
       {
-        "titulo": "Maricá recebe complexo industrial de R$ 130 milhões e amplia investimentos em tecnologia e agricultura familiar",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNkVtd3daalBlMHloN1l0MXl3d0FvUl9oN1IydUZ0TVRMX2pxVVJTaEFqRWJGb2hwMW9sVmNRTUw4NEdLXzhKdGpBdWVabWNKUmdmaThDaEh4MnVqTWhZTjVKOTRjMTctak1QVTdxQ0hTcVVFdWFGRUxRRmhXNjZpRDNmTTY3V29pQnFSRWFCZDVzSkxyODNpSTlTNEl5QUpwN1h5TXJLTGl3X1ptbHpxRHg5TlJzZlFRV1NYYkhmby1WampRdER4VE5pYTBNUWQyRWxucHRIRWszQzA5V0JtTWR3?oc=5",
-        "fonte": "Prefeitura de Maricá",
-        "data": "2026-12-01"
-      },
-      {
         "titulo": "Indústria deve permanecer com resultados fracos, avalia Ibre",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWJhOTIzbjRmNjU2aGhPY2ZfQUtQQTROYmpuOHQxc0Z0dDU2WTV3NGNNbThtekpoSnBWTjAwQ2FSWndRNVVSZnJWY25NQVY3eXlZUFZLNmZvNHZBMEhiY2dRWE9DZ0RQYkFBVzNYT2JXWTg5T0JxTFp6M3F5TnhBbVdncGtMYk1vN29hY25MOFI4WkF1bF9JVFJYU283TjQtN28yQ19RQjk1MnVCZVpZNFREb2ItQdIBxAFBVV95cUxNQVVrd2k3anlhNVBxeGlWVkpsU0hta1VWSG1zU25ua0JHX1RLRWZhU1JIRlp3dktnR0o3cmpnSVZTS25DdzZwZU01T0otZmVfSnJEODZhRUdBc2xKQzY5SjRtajBVa09hM0VUV21vUGI5WS0wWDFJX3R4SjJoRzd6bVR5bXFWb3gtamFLLVZqbUN5RnZnWG9QLXN1UGY2aW1CZ0RlQ09DY1BnWm1aeFlUZ2JEdkhmV25WQ3FEcGdyVFFQQjVf?oc=5",
         "fonte": "Valor Econômico",
@@ -230,6 +217,12 @@ window.NEWS = {
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOThFR1F2d1N4QkxKcFhTcE1ReUxpVmF2VUZRTGNnMi12R2pyVDJoUS1wZGE5MjhSU3ZEYVloR1JXZDJnSnRJR0NVbG9NTExWLVF5OGtMd0lmaGRFcVRFZlVfUktRYmVvZHRZcVU0TlJIa1JPb2V5UFpzNGQ4STh1d1VxaVo3cHQ3Qk1Wamh4cHREdHNCNWZR0gGcAUFVX3lxTE1CRVhqdFR6ZTFmOHl3enJaVkFHUTZZRkhtcUdXc29sWmV6LWNrS0J4Y2xqcDlHNHhxM1RkVHNDVTVBYXdfOGVuY2JwNEk5Q3JNQXl6bkEzQU1ySkV1aE43M19GTFUtTlZuTDByUzdkelk4QzE4QjJnRGZzbzBYbi1YNU40dFFhTkhUZ3h4UjNlVUFNLWZnaExpSktxRA?oc=5",
         "fonte": "InfoMoney",
         "data": "2026-12-03"
+      },
+      {
+        "titulo": "Mercado de robótica humanoide no Brasil: regulação, investimentos e produtividade",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUHN1OVdmcUZoRHNBS1NoQm1YUHVoRmFEYklNeDY1eEtOdjV6UXVCSFNOYzQtLWhuOGF6ZkZtZUFhVE1QQ0tPSEJLUjMzRjAtVU1jck9EUlYwNmpVMmVYRy1ybG9oZFhKV2J6cnZpMW1DQll0UUNIRHlUUnl1TndkaDhBNE1wWkdqV1o4UXJIR1FnejNuVS1jOU1nNzNoaXZEV2ZuUjY0ZXpid0JVT3ln?oc=5",
+        "fonte": "Brasil Inovador",
+        "data": "2026-11-29"
       }
     ],
     "mineracao": [
@@ -274,8 +267,20 @@ window.NEWS = {
     ],
     "quimica": [
       {
+        "titulo": "Dona de mais de 20 marcas e 2.500 produtos, indústria mineira recebe aval do BNDES para investir R$ 58 milhões na modernização de suas fábricas",
+        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSVpCNFR3b1F5YkpCb3RIaDB0dXNTWUFueUtyUDcxcmJjQWxGZEk2cGhrblFEelBGcnFmbHhPLUltX2lNblVGTEdxMXBURHYzOFNNQnBkanZtOGhTV2RYSV9RYnpQMFE0S19FTnpvRzlya25zNDlUeFItTW5aeDg2UG40cmM1RGlYQmZMSzUxc3V0THFvTTdjVUZXaThURWh2blNWeE5TQ1p5bk5QZV80SUhZS1lEWTZ5YUt1enlKNE9RZWNiaW5uUTczbE55SEJfUjM1UU1iZTI5TTM2NHZzY0RqaE5WaG9VTFF1TmxGTkNPYTU1NWdnREtEM1dsSEZsSnBwRHFMclhXM0tV?oc=5",
+        "fonte": "CPG Click Petróleo e Gás",
+        "data": "2026-12-04"
+      },
+      {
         "titulo": "Quase seis anos após sofrer com a falta de oxigênio, Manaus inaugura fábrica de R$ 150 milhões capaz de produzir 60 toneladas de gases por dia",
         "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOeWZxenh3WmVRQ0xUNUxtTGhZSE1lVzUwS1NoOWoyVmliUU8xaGlDMEtFd2duYUhDMU9GYV84bkJXbnlWSXpaNkJrWkhNZ29CRHgtS2FkLWRUbUQ5cmlzRlZ3bE5hYVpGNWMwbXJmcmhUN0JPVmkxaDJod0NzdVpsN0oxekw0YVlNSDcwdzRtQzJBRjZzY3JfY3FXbDdhM0VEQlN0Rk4ydzl2RkxXel9QVEtOUU5QU0R2anZfTlN0NWhqQ1U5OWpxTjYtdXY5STlfblJ0VzNReFg0X0hGR245WjF6V1hDQ1YxSXpzTDFlbmpPWVRlYTZSbnNzZ2ppNVVNa3FzX0dhbVR0R28?oc=5",
+        "fonte": "CPG Click Petróleo e Gás",
+        "data": "2026-12-04"
+      },
+      {
+        "titulo": "Com investimento de R$ 120 milhões, indústria paranaense instala fábrica de freezers e caixas-d’água no Espírito Santo e prevê 600 empregos",
+        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbnU1eGFPR3NJaUdsdVZzby1SMFhwSnRFcEZYX3FPRkdMN1pFOHMzQm1MOTNGcy03UlNDR0dFZHpOWGVxbXhBNE9zMGh4cHBDelJRaGNjOU9uN1A5QThwRFN3SDEyWU9GUVRickh6cU8zb3EwNXFLT215WldlZ0M3cGREbjA4T3YyM19TdGY4emQzSWRObEFxT0ZvOGt2QUdyaTF2aVdhejEwZTM5bUk4djA4Zm1XRWNGblppcjVKcDNBZk85RHZqanpEd0U1eDJmSXB3U3NubUNFdGh3MU5kZFdzYkQ0WjJFTmJjejN2RU12U3pFUlNCbHRrbFJvSmE2cnFDdi1R?oc=5",
         "fonte": "CPG Click Petróleo e Gás",
         "data": "2026-12-04"
       }
@@ -288,15 +293,15 @@ window.NEWS = {
         "data": "2026-12-01"
       },
       {
-        "titulo": "Corte em incentivo fiscal pode encarecer leilões e pressionar tarifas",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOFkySURZTlpnNVJtNVl0bk1KWkpDYUhZVFlwa0dGdkdPNW45UXdodXY4VlU1c21vTHU1UVVpeUNrTl8tTG5XRkw3aFJsWEN2S3hHT2VFT3ZPVkVSY3hGNXZYY1RqQzE3LWY1SVphMXJWY1FXemUtNnphOGdDX1FuZTZoOTZ4Q3Z1MGEzeFZDRDNSYnMyUk5EZ1V5RjU0c2pJQjczLUN3NWk?oc=5",
-        "fonte": "CNN Brasil",
-        "data": "2026-11-30"
-      },
-      {
         "titulo": "Moody's Ratings withdraws Eldorado Brasil Celulose S.A.'s ratings on issuer request | Novembro 2026",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZW5GX1ZORDJLUVplMC05UThHQ01qeDdnSkJWbVpaVkZLV2NJbTFpVkk2YzJtT2NibHVIMTVWVjZyeTFLckFDOGdNSC1hWVFHdkZZNThsX0l3X185b2luZERlMFQ0eGJ5WFRIWEVZUXdLMDdLZE9SdjVyODBxeFhSTm80b3FaekhFTVpqVno2Y3hEbHpqSmtUdA?oc=5",
         "fonte": "XP Investimentos",
+        "data": "2026-11-30"
+      },
+      {
+        "titulo": "Corte em incentivo fiscal pode encarecer leilões e pressionar tarifas",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOFkySURZTlpnNVJtNVl0bk1KWkpDYUhZVFlwa0dGdkdPNW45UXdodXY4VlU1c21vTHU1UVVpeUNrTl8tTG5XRkw3aFJsWEN2S3hHT2VFT3ZPVkVSY3hGNXZYY1RqQzE3LWY1SVphMXJWY1FXemUtNnphOGdDX1FuZTZoOTZ4Q3Z1MGEzeFZDRDNSYnMyUk5EZ1V5RjU0c2pJQjczLUN3NWk?oc=5",
+        "fonte": "CNN Brasil",
         "data": "2026-11-30"
       }
     ],
