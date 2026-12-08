@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-07T22:37:01+00:00",
+  "atualizadoEm": "2026-12-08T08:03:22+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -104,9 +104,9 @@ window.NEWS = {
         "data": "2026-12-05"
       },
       {
-        "titulo": "Custos pressionam transporte refrigerado a buscar eficiência em 2027",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHBJQTVsREtjYU1ZZmhTamE1ZVlKM20tOWlGREx0eDVabTg2eW5CTXpYNEZvSWRJNlNkYU5OTG5ZeDZtYjVKRWZfRGxPX2F0WnZJRU5kZXVtWVpzSzR5aGVuNVkwdl9IOVhsNVhfNWpXOXZ3dWVVS2J2UEliSXQ2eXRTVXBqS1ptazQ3b0Nja2lMTDFTZmJaa1ppUW5KMG1YdWNLQXRjM1NCWGk1Zl9uOHdhTQ?oc=5",
-        "fonte": "Transporte Moderno",
+        "titulo": "Integracao entre RCS for Business e Google Maps estreia no varejo brasileiro com solucao desenvolvida pela Blip",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYkZXd3VMSlZGLVJZMTlLM0dQR2Y5S2xONnpuamZ0dHZZaG55Wmc3V1hsNU1PSm4zNjBHdmYzWFdqaGlxaUVKMGtBWHhoWEhqemJ4ckdYV0dpZHFkWVhpX2pSV0t2ZEY5RElfdGpwa283eG1oVGZFSmtLOVQteHpLbzJIZXZWdE9IdzU0QzVQRDd2SmVWMGhaVzZoa0hlT01oMnE0dEFNNGQyWm5hQTRYdzl5RHJRT01telJVc3o0YTZpYXFLbnZCVzFqbG9HX2MyN3V2dXg1bEtTZw?oc=5",
+        "fonte": "Brasil Inovador",
         "data": "2026-12-03"
       }
     ],
@@ -132,12 +132,6 @@ window.NEWS = {
     ],
     "solar": [
       {
-        "titulo": "Brasil pode gerar 92% da sua energia elétrica com fontes renováveis até 2050",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc3pIbEVQMHllY2w4cXppT3M4X0ExM2RsLVRZY3g2dzhqYzhuSzZEbXp5ck9sUzRqakxGZURmTjZJVkd5Tmc2STdBOVo0eUpUQloxUm9TOVRxcnZXb3pSbFlOMnIyM2V2MHRQYk8wLVlDMmIyV0NNLUV1VUg1M3FibFVOLVdzcTZ6dU1XR0hCT0ZRbG5QbkZvMFNxVEJJY2txNllUR1I1ZFRxN25VcWJRZi1R?oc=5",
-        "fonte": "MegaWhat",
-        "data": "2026-12-02"
-      },
-      {
         "titulo": "Brasil atrai R$ 20,4 bi em investimentos em leilões de armazenamento de energia",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcmFwRHJsUDQwa1JMRm4yZ25RWnJkMTNfR3UtTW9EQlNMdXBJLUJsSFRwNjBJOUNUNkVpZnNFQXVVb3FseDRQR0R1czJpZU1rQl9ISUE2NU1Ra1B0Rl9TaF9Rd0RxVFRFb2RSZGp3Z0x1dm05U0lvRnEwSnlQWlhySkRvemM5WDktNmVZOW9jc2RXckFkUFV4anA2QXNObURSemRoTmZrOXBTNWZ5MUx2QkljYTNsbjFQenA00gHPAUFVX3lxTFBZZkJ3NFpyYzJibmp2cUI4T2NjRGhOcjRIOFVTNVJheUpuQVdCaEZaZ1B5OEI4WmIyUjkzd3F1dHNFajBLU1RUdUlGODBJTVJnT1VJdXVVY0ZQNFprRUxORDNtNXFNVHp0enNYU25HYnVicGF4RXBzNDY1VGpzZzRqYmhpenl3dzlycFp6LTJUUExKZGpGT1IzOGlvR0FGUU5IMFlKQTZkT2ctZGtTaFdIVGVpZXRfaUhwYzAyVGxYekh5ZGNic3dQYm9MZFRYcw?oc=5",
         "fonte": "Bloomberg Línea Brasil",
@@ -148,6 +142,12 @@ window.NEWS = {
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeU1hZktDZlNWSU55eTl2VGYza2lIclVnNGFBRzZNUmFnNkYyNDVZQlAtQkhGR3prOEcxZWNONDF1TVlpVEVXcG9ZcFZfMlpDbXFfYlRUdmpURl9OT1pzN0p0ci1KZTJTSTVCdGNsenZWd0ZuMEhCQnBFZjQ3Mzc2TFoyQWhweU56MlBSTDEzNXZqS2VYdnBMajlDRHY2VWRCNkJoOF9DWXhVZVhIYS1YbXVHV2I?oc=5",
         "fonte": "Exame",
         "data": "2026-12-01"
+      },
+      {
+        "titulo": "Mercado brasileiro de energia solar deve encolher 34% em 2027, diz setor",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdG1xNW90cXpWNXRFQnFmbkdSdlBEdnczT2dmTlVhenNJWlZucnJrXzBpN0FmUXhvRWFqTGpfOVZXOTE4X213VmgwUjZ2MlMtM19VbTVIaTlPcWxBLTRXN01DZDh3TlcycWMxaHROek9xVXp4QlpDNlhDWTkySTJjTWNUMGpiNHFYSC1rTTNpVElReW1ROTZXaEprQkFhV25BbGcxVElTYjR5V2hhZm0tZUdpVQ?oc=5",
+        "fonte": "Poder360",
+        "data": "2026-12-03"
       }
     ],
     "epc": [],
@@ -159,16 +159,16 @@ window.NEWS = {
         "data": "2026-12-07"
       },
       {
-        "titulo": "Melhor investimento em saúde pode evitar 739 mil mortes no Brasil",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BaTJ2MjF5Q1B0TWg3TGJ1b05oUXZZa3N5LUVRMEJpem5iN3RyTlBWT2JZUVdIaFFsMTV3LWV1RHJja3FkeWpPZHp5NllPaDU4RnJjX3ExbGlNZkJuWWVuZzlB?oc=5",
-        "fonte": "Medicina S/A",
-        "data": "2026-12-03"
-      },
-      {
         "titulo": "Em três anos, NIB supera maioria das metas previstas para 2026",
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMU91UHVjSVlDZlk1bFZaeWhjZ0QtLW8tTVo4a2lZc1JzNXRpLUQ4WWx5WlZ4SFROOHJoMG1DNmxCY1lDWnpTLVZ3a0h0U3FHM2JxTUU4a25KTDRnam43QXFpZ2ZldlRVdUNndk1yajdxWm02aTZ5SVI3cVdSb3FtUVEzbG8yWGpNTHZZSHBNelN4c2dTM1YxUTNxdUMybnJ6MVBFMnA1UUs4MkFoYkZnS19uWFJDNmZmRWlha0Z2c0s?oc=5",
         "fonte": "Governo Federal",
         "data": "2026-12-07"
+      },
+      {
+        "titulo": "Melhor investimento em saúde pode evitar 739 mil mortes no Brasil",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BaTJ2MjF5Q1B0TWg3TGJ1b05oUXZZa3N5LUVRMEJpem5iN3RyTlBWT2JZUVdIaFFsMTV3LWV1RHJja3FkeWpPZHp5NllPaDU4RnJjX3ExbGlNZkJuWWVuZzlB?oc=5",
+        "fonte": "Medicina S/A",
+        "data": "2026-12-03"
       }
     ],
     "fertilizantes": [],
@@ -180,15 +180,15 @@ window.NEWS = {
         "data": "2026-12-01"
       },
       {
-        "titulo": "Em três anos, Nova Indústria Brasil atinge ou supera 80% das metas que miram 2033",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGJvMzFhdDlMQXNkNE5ndnRRejNibXdSTFpmbm93bVdaVTBJRFpkZFZhWkllZ0doRzdSTUJ1VHR5SWxXdlVFWnpsemstcFBBN2dILXZLQjQ0WlQ2NlE0R0lWcUd0c3pkWU1YNUtjUTJPVjJyNTRrVGRzX0NPOW9DV0p3ZUZhMmpoU0xwWTN3aGd0V3Joc3N2UXNheHpIckIySllhbklPRW9xR0k?oc=5",
-        "fonte": "Agência Gov",
-        "data": "2026-12-07"
-      },
-      {
         "titulo": "Indústria química que investir em ciência receberá incentivos do governo; medida busca impulsionar o setor com pesquisa e inovação",
         "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUXZyZ0lVZEJfdjFsY2xuNmVZaDJDWEhBWkp5bUM0cFZuUnVaR3ByZk5pNHhFTmNIM1pmeFVBVllYd2RQNFNUby1BaktXdWRHYU40bkIyZC1uQlU1V05wQmJJbDdSLTRTRE9iQnB2ekVaS2JiLVZ3X2xBbTVMa05ZSG5ZekFoMGhncW84TG5MbWVZY1RNUE1CbmRuYTdEbW9NeHplTWtpYXAxR3lJa2ZpTEE3SHhQVFRnMXljOFYxWVBBMXlzN0Q0WHpYV0pHbjdRSmg5cms5NW5NUXl2RlRFX05qa1R5dEhfZkZQM3FSc0hhQ1d6Tk5vcEh2aw?oc=5",
         "fonte": "CNN Brasil",
+        "data": "2026-12-03"
+      },
+      {
+        "titulo": "BMW amplia investimentos no Brasil para R$ 1,6 bilhão e começa a produzir X3 e F 450 GS",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQmFvU1dTV3BhQmZHSnpScWgza2otVnJXSG1CWWtuQjFDS0t0T2R2LUNtOHhoSnB6QzREN2c3RXFsV0x2b2JGWkdlVEZjMDZHTi1BSmh0SGZwQm5wb3ZsZWtPcEhmV1QwdC1Ld1Q0emlxVWlwcEJDZjVPNUN3Sm5Jcl9yZ3NVWDd3dWxWRUV0OEZGcFlvdHpoc0Vndk9mNjdVTlJCOVNkdHVleVFYMURrNkFIXzBfeWZXTm1xbEI1RnNZYzludjB6SGVDRHhBb29uQTA4YlBUY0g?oc=5",
+        "fonte": "AutoData Editora",
         "data": "2026-12-03"
       }
     ],
@@ -200,7 +200,7 @@ window.NEWS = {
         "data": "2026-12-02"
       },
       {
-        "titulo": "Área do Porto de Paranaguá é leiloada por R$ 25 milhões",
+        "titulo": "Movecta amplia inspeção de cargas reefer para até 800t/dia em Itajaí",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQczlabU1mcnppZnZ4anFRMUJVTVVtT280WEhIbHR5a0M3YXJabzNTdjhwWWlEX2pBTzRoUEExbUpEc2ZJMjRvajNqZGxrWHhpaUtsWFdhNWFwYmtISWo4aHVSNEtBX2RmQmtLVjczU2lPVzFIVVBLcTkxdTVtYjVScHgzTHMtYVhiNzBGQjE1QjFYTENKc0VjcHFfUURObWlyNHRqYWZqRDBpOHFoY0lQU3pNeUZBZHc?oc=5",
         "fonte": "Portos e Navios",
         "data": "2026-12-07"
@@ -220,16 +220,16 @@ window.NEWS = {
         "data": "2026-12-01"
       },
       {
+        "titulo": "Indústria deve permanecer com resultados fracos, avalia Ibre",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWJhOTIzbjRmNjU2aGhPY2ZfQUtQQTROYmpuOHQxc0Z0dDU2WTV3NGNNbThtekpoSnBWTjAwQ2FSWndRNVVSZnJWY25NQVY3eXlZUFZLNmZvNHZBMEhiY2dRWE9DZ0RQYkFBVzNYT2JXWTg5T0JxTFp6M3F5TnhBbVdncGtMYk1vN29hY25MOFI4WkF1bF9JVFJYU283TjQtN28yQ19RQjk1MnVCZVpZNFREb2ItQdIBxAFBVV95cUxNQVVrd2k3anlhNVBxeGlWVkpsU0hta1VWSG1zU25ua0JHX1RLRWZhU1JIRlp3dktnR0o3cmpnSVZTS25DdzZwZU01T0otZmVfSnJEODZhRUdBc2xKQzY5SjRtajBVa09hM0VUV21vUGI5WS0wWDFJX3R4SjJoRzd6bVR5bXFWb3gtamFLLVZqbUN5RnZnWG9QLXN1UGY2aW1CZ0RlQ09DY1BnWm1aeFlUZ2JEdkhmV25WQ3FEcGdyVFFQQjVf?oc=5",
+        "fonte": "Valor Econômico",
+        "data": "2026-12-03"
+      },
+      {
         "titulo": "Indústria acumula quedas e vai a -0,2% em outubro, corta investimentos e ameaça PIB",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOThFR1F2d1N4QkxKcFhTcE1ReUxpVmF2VUZRTGNnMi12R2pyVDJoUS1wZGE5MjhSU3ZEYVloR1JXZDJnSnRJR0NVbG9NTExWLVF5OGtMd0lmaGRFcVRFZlVfUktRYmVvZHRZcVU0TlJIa1JPb2V5UFpzNGQ4STh1d1VxaVo3cHQ3Qk1Wamh4cHREdHNCNWZR0gGcAUFVX3lxTE1CRVhqdFR6ZTFmOHl3enJaVkFHUTZZRkhtcUdXc29sWmV6LWNrS0J4Y2xqcDlHNHhxM1RkVHNDVTVBYXdfOGVuY2JwNEk5Q3JNQXl6bkEzQU1ySkV1aE43M19GTFUtTlZuTDByUzdkelk4QzE4QjJnRGZzbzBYbi1YNU40dFFhTkhUZ3h4UjNlVUFNLWZnaExpSktxRA?oc=5",
         "fonte": "InfoMoney",
         "data": "2026-12-03"
-      },
-      {
-        "titulo": "Empresa de intralogística prevê investir R$ 80 milhões em equipamentos para ampliar atuação em Goiás em 2027",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeUNfajJDZnk2NTdKZEI2RWpBM0JHRWtsMGRNTlVGWWRPR0VIZnRZTnpyZG4taGM5WmRTWnY4SzJyeFBZTzNnMmJ1TG0xcWtad1NyQ19rYmpLTjF6bzMyTER1aE9rVkdELWpibkh4M1BzOHhwNlNKQkdwQTdnOEJFelhuMHJGREowZExnd2JFdHozVk1pRGJkd0pTWVBMM29jYzNGY1l2T3drSDY4VVZmanhrODFFek9ZeF9jZDRPMmx5YndabmJaMUhqeDBpbjZ3X0xEcWlVanc0QWxmTk1Ib1NWQ0ptbHZWMW1MbG9LV2w4M2s0dXc?oc=5",
-        "fonte": "Jornal Opção",
-        "data": "2026-12-07"
       }
     ],
     "mineracao": [
@@ -240,15 +240,15 @@ window.NEWS = {
         "data": "2026-12-07"
       },
       {
+        "titulo": "Mineradoras com terras raras no Brasil se reúnem com EUA após avanço de PL",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaTdFcEpkT0VyMkVBUzJzMlIweDZHM2FVQ2o3MlFfWFVwRHAzTUNLb2lzRjZEVWx1UHNwR0NraEp4S2FJWW53MTZYdlYxOWN5blVsTmJmTlRmcU1QUURyRjd5OU5pVDJGWWZIV242Y0NlWkZWQVpfaVhPejJ5NjFQR2hIcTF5XzNpYnk1d0xpVW9PN2liU1V2X2tNS3FmZGhDWVVtSXdMaGNFaDZhUFBj?oc=5",
+        "fonte": "CNN Brasil",
+        "data": "2026-12-05"
+      },
+      {
         "titulo": "INTERNACIONAL | Minerais críticos entram na agenda de defesa global em Londres",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVFVrM1RjZ3Baa0ZURWRxNDA0WnFZbmM4dWc0XzdzOUNSNTRYYXd2VG5kWS1iNUVmM0FTYllMWE5fZXN4azdFYzVqOGhyT3BZRzhUYUZrUHBSa2FhbTdpMGxZVkkxY2lTNmhzbWI2b0pPWWpOd2xoRXQxZGk4VUJyNEo3NmdEeHdRNFdCcWJLRG9IX3dCSzlEcEZhTkRRWVA3VGc?oc=5",
         "fonte": "Brasil Mineral",
-        "data": "2026-12-02"
-      },
-      {
-        "titulo": "Agência da mineração afunda enquanto Brasil disputa mercado global de minerais críticos",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbjRaTWYtbXAxTy1McEsyeWlHMjlCRzl0WTVwaUIwXzU1OFYwdUx1TEhGbTNHUDh6OWFHMG5ab1pyU2lFNW9fT01yUFRPdUVES3ctTE51YWl6ZS15RGxqak9ra09QMi1sU3RRMkdrVWluVVJ0bHgyZlN1bjFFdUV3RGRuMzZRZlQwbXU3MjRPTUE0MDMySGZ0ZHdKSGVZQXhuODUyRDBoWFVCdVc3NGFvX0RGOTRnQ2NMU2NUNg?oc=5",
-        "fonte": "NeoFeed",
         "data": "2026-12-02"
       }
     ],
@@ -266,13 +266,19 @@ window.NEWS = {
         "data": "2026-12-01"
       },
       {
-        "titulo": "Gigante da fabricação de papel fecha fábrica após 30 meses, mas mantém complexo de 90 anos em SC",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTkRjbEltMFB3MG90VFRLdEJOMkdzMlg4NkRETm9EU0ZkZUJMblo1X19OXzZ5X0R2ekNYVTFncXJacDNmZlhOb3M5LUxzemhzZi1wUmpSWkJKbnZrc3RVNGVSSzVkOUtoeV9BTzZZbkNLYmVLaVVoZl9qRm1ldjQwQWFyWmpYSWVja04tRTkxVE1OVUdNWmxLeHNieFdhYVpBMFo2VlFCVVNOS1h0U1BBbldLaUhBVzhxSjc1N0dxMWh2cDY2WXBHQ1FpQWx5M0hKYmc?oc=5",
-        "fonte": "ND Mais",
-        "data": "2026-12-03"
+        "titulo": "Riedel: obras da Bracell provam que MS é ambiente seguro para investir -",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXlKMm9MbFN1cjJ3TGNsdEU3dk52MGZNd1p2TXVVVU9GVnQ2d1dHNUdaRk1qMmFBT1B1eHVnT2NmYzhxTkw5NkxYcHlDMmU2T2VuQW1zODNGd3dmU3lVemNaRjdWc0FMZ0ZzTE5JQU1kN0ZFS0xzY0R6c0c2X1lfS3d4Ti0wbGhMUWRscDhYUGM3T3BiN1o2RTFwQjMxQXQ5RGc?oc=5",
+        "fonte": "Folha de Campo Grande -",
+        "data": "2026-12-01"
       }
     ],
     "quimica": [
+      {
+        "titulo": "Mercado de cartuchos dessecantes até 2035: embalagem farmacêutica e ar comprimido impulsionam o crescimento - Notícias e Estatísticas",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcXByY1ItOTlmZVRqSzVhUTYtYnlCX3Z4S21zOXBCaUZqTmNJdlFoMXpOemc5T2V6dzdQQkM0NGR5VmwzWTZpbGhGeFo3cjdiV1RvSWRpUGdKSHRYV1VsM0ZOSHhHb3BZc0p1UGFNOE5LY2V5MW9ESHpfOVhySXF3aW14ZlR4VUE5bXhfVDRlWm84SzZSVmRpRmN6MTZBU1ZXaUM1U3lKbTFBb3BDazNSTl9HQUJPYWVWaGlUVTExVnhKOFNJbmRMdGI0X1pMdUtVUUduN3lwbmg5OEFJOHFFUHBn?oc=5",
+        "fonte": "IndexBox",
+        "data": "2026-12-07"
+      },
       {
         "titulo": "Dona de mais de 20 marcas e 2.500 produtos, indústria mineira recebe aval do BNDES para investir R$ 58 milhões na modernização de suas fábricas",
         "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQSVpCNFR3b1F5YkpCb3RIaDB0dXNTWUFueUtyUDcxcmJjQWxGZEk2cGhrblFEelBGcnFmbHhPLUltX2lNblVGTEdxMXBURHYzOFNNQnBkanZtOGhTV2RYSV9RYnpQMFE0S19FTnpvRzlya25zNDlUeFItTW5aeDg2UG40cmM1RGlYQmZMSzUxc3V0THFvTTdjVUZXaThURWh2blNWeE5TQ1p5bk5QZV80SUhZS1lEWTZ5YUt1enlKNE9RZWNiaW5uUTczbE55SEJfUjM1UU1iZTI5TTM2NHZzY0RqaE5WaG9VTFF1TmxGTkNPYTU1NWdnREtEM1dsSEZsSnBwRHFMclhXM0tV?oc=5",
@@ -282,12 +288,6 @@ window.NEWS = {
       {
         "titulo": "Quase seis anos após sofrer com a falta de oxigênio, Manaus inaugura fábrica de R$ 150 milhões capaz de produzir 60 toneladas de gases por dia",
         "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOeWZxenh3WmVRQ0xUNUxtTGhZSE1lVzUwS1NoOWoyVmliUU8xaGlDMEtFd2duYUhDMU9GYV84bkJXbnlWSXpaNkJrWkhNZ29CRHgtS2FkLWRUbUQ5cmlzRlZ3bE5hYVpGNWMwbXJmcmhUN0JPVmkxaDJod0NzdVpsN0oxekw0YVlNSDcwdzRtQzJBRjZzY3JfY3FXbDdhM0VEQlN0Rk4ydzl2RkxXel9QVEtOUU5QU0R2anZfTlN0NWhqQ1U5OWpxTjYtdXY5STlfblJ0VzNReFg0X0hGR245WjF6V1hDQ1YxSXpzTDFlbmpPWVRlYTZSbnNzZ2ppNVVNa3FzX0dhbVR0R28?oc=5",
-        "fonte": "CPG Click Petróleo e Gás",
-        "data": "2026-12-04"
-      },
-      {
-        "titulo": "Com investimento de R$ 120 milhões, indústria paranaense instala fábrica de freezers e caixas-d’água no Espírito Santo e prevê 600 empregos",
-        "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbnU1eGFPR3NJaUdsdVZzby1SMFhwSnRFcEZYX3FPRkdMN1pFOHMzQm1MOTNGcy03UlNDR0dFZHpOWGVxbXhBNE9zMGh4cHBDelJRaGNjOU9uN1A5QThwRFN3SDEyWU9GUVRickh6cU8zb3EwNXFLT215WldlZ0M3cGREbjA4T3YyM19TdGY4emQzSWRObEFxT0ZvOGt2QUdyaTF2aVdhejEwZTM5bUk4djA4Zm1XRWNGblppcjVKcDNBZk85RHZqanpEd0U1eDJmSXB3U3NubUNFdGh3MU5kZFdzYkQ0WjJFTmJjejN2RU12U3pFUlNCbHRrbFJvSmE2cnFDdi1R?oc=5",
         "fonte": "CPG Click Petróleo e Gás",
         "data": "2026-12-04"
       }
