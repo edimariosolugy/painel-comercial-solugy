@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-12T02:16:06+00:00",
+  "atualizadoEm": "2026-12-13T00:58:55+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -10,16 +10,16 @@ window.NEWS = {
         "data": "2026-12-11"
       },
       {
-        "titulo": "Investidores dos EUA buscam novas oportunidades no agronegócio mato-grossense",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN205ZV9Gc0xJd1gzdUxia3FISmZPTVhYYmJEUjNrZl9jNUdIeE8wMkRxbzUxM3FOcjR2M2JJODY2S21ZUHU1ZXQ2VGV3X01Qd1ItVGdVS3BvdGVNUXU0aE5Vb2gwcXd6aXE3Q1NnWGhVOTNpMl9XT2lLaDJEQ0pkUFRpaFVkOEtsMnJnZ2pJVTFFdmxrWjdaNWhzbmZ2TmF2ajdITjZ6OWNvWUxVblV6RA?oc=5",
-        "fonte": "Portal CNA Brasil",
-        "data": "2026-12-09"
-      },
-      {
         "titulo": "O avanço de fundos como o Mubadala sobre o agro brasileiro",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBONF8zMnJuVDF3UE1fX2dLa2FoMy03c2p5US0tRF9ZYmd1Sk9yYWRmVDdtXzI3bUttQmgwSEljZVQwaUdlNWh6MTRZdFJjaVdNeWVGUk9La1hMNzVJM0llWlRaX251Tl9pMnd5ZGVxNEhpZ19peXNIYk5BYldKemfSAYQBQVVfeXFMTk9BeUJDS0dLY0lCMjhSMmxYdFFjYk1mLTE5T29NVkFSdGNZTWktYWJqeXBiYVA5dlFDZlVGZ0ZGMmloZjFEcEFDTE5UT2lyX05tZno4aTY3dzdydzBLVGZORFZlYjFFWUswSzF0TjZVZnJvaG5rZXdaWVFFeUo2U2w5LUY0?oc=5",
         "fonte": "InvestNews",
         "data": "2026-12-06"
+      },
+      {
+        "titulo": "Extinção de fundos de pesquisa em SP pode afetar competitividade do agro",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONVhJcllmMFdwRUVWeTVpNVVBa0xJbVNFOHdZMUkyUHNyZERJQkx6UzhMOXRvbDVacGdDRkFyQWk0ejVFUWxUaFppbzJmenViS1A0cm1teHpnZVBKQzM0Vk4tZnVhMVFnS1c5OXhWenFrN3poeFNsNC13Rjh5a25YLWR5Tzk1ZllrTFFQeHA1VlZ4a0V1YXA2aVllU1ZTT01hU3RMb3dSdm5fcUVncVU5WGY0cjhPNlB2YWlDU0VOeVhjcFhBekNB?oc=5",
+        "fonte": "CNN Brasil",
+        "data": "2026-12-07"
       }
     ],
     "alimentos-bebidas": [
@@ -85,12 +85,6 @@ window.NEWS = {
     ],
     "comercio": [
       {
-        "titulo": "Nesta terça-feira, 8 de dezembro, em Curitiba, o Grupo Muffato inaugurou o Super Muffato, com a nova identidade visual da sua bandeira do varejo 📍 Confira a matéria completa no link nos stories. #GrupoMuffato #SuperMuffato #Curitiba #VarejoAlimentar #",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BN0hkclZWVXNpN1h0YXFpRXNmeWtVQUVuTEhGekljR0dVUEJQT2cwMEJQLUF3YUpKenRWVW5CUmotR21UX1VCcWpuQ3V2c05ZUkE?oc=5",
-        "fonte": "Instagram",
-        "data": "2026-12-09"
-      },
-      {
         "titulo": "PepsiCo prevê investir R$ 3,3 bilhões no Brasil até 2030 e coloca país no centro de sua estratégia global",
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZFFwaENkSUlvTnVWbXdKQThZWnBkU1Rha2lnNGx5a2lmN1hXdDlQM2RfWkg1SmpNOXBWU08tODdBM0NlRFVFZXQtVmV2ZXludGREc2ZwQ0RJTEp1UHFuc01PVm9OMkl3RXdUWlphRXU5SWJzSEl5TVp4QU1yMGF6QzFuYVNKcHRnTU9FeFp5S1RRdXNIajB6QzBTT3MzYzV0TkFkMnZ0NHJ0Qm5UOWYySkJhT1N1a1FDQjJMZmVYU1A1YWRYRi1VeHh4cmkyNDZfMGhR?oc=5",
         "fonte": "SA+ Ecossistema de Varejo",
@@ -100,6 +94,12 @@ window.NEWS = {
         "titulo": "Kohler transforma loja de Brasília em Studio e amplia aposta no varejo de experiência no Brasil",
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc2lNZ3AzSmJTdnlNOGVMZFZ1d0kxdXRMaTdkdWNCWkU0UElod2xYVTEtYk1KTG1GVkFkZ09ETEl6dkx5VktteUhJb09oZzlaUDBVbVlENmx3N0tIT2xBMkZHUHdaRXBzYndyb2RPX2E1Q1dUVURoeFVfYmJBNEFNSEZPaVIza25YVF9UN0VPcG9oc0FxMXRLNF95aENJMnFMcjFqcUo2b2Y1VkdfNjFHdVFjblE1cnQxd2lLcFN2aVBKekdkQ1l6VlR4aXM?oc=5",
         "fonte": "ABC da Comunicação",
+        "data": "2026-12-09"
+      },
+      {
+        "titulo": "Obramax inaugura duas lojas no Distrito Federal com investimento de mais de R$ 300 milhões",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeWNGWkNNdE8xMnp5Zlc2VDRmZlE4WXlfVnBzXzdkelRQakRWWGttdVNsd0Q0cUg0QWRpbVl2bFVWV25zRDZSbnpURmlsVmd4TEs2REVYN0hLY0hDVHNuaC1naDBKR3JBREZTWjR1MS14RzZMZjVtTG9sUTRSZFZlSDQ4eVJlLWFmbTJ5U1EzSzVfU3dHdFdHaTNLOHRxUEJqVnh4MjJISDBXdF96Mjh0T1I5SG1xMnFwaTBIU3JlUkE3clVMLWJrcmdaQnZjRFc0cFhOajh3?oc=5",
+        "fonte": "Sala da Notícia",
         "data": "2026-12-09"
       }
     ],
@@ -171,14 +171,20 @@ window.NEWS = {
         "data": "2026-12-07"
       },
       {
-        "titulo": "Deep Tech Indústria abre novas chamadas para startups em parceria com a Biolab",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM01HWkpTWS11MUZfLUlBSHdJY3JnU3NvanI2MmpLOVdJSWRZdFc1c1hmWWRnQnhWVzV5ZnY0ZUtsLWZmRDV6bkx6R0FDVlZRbFFjdWVtSjYwWVNIcUk4T0F6TFBtTVppekJteHFqaENhTkc1NkxwZk00c3ZYNlZiclk2WXJLYTRjS25pV01pTGRldW9DaEZmenpEbzZEQ3RSM1VKekRaMnJUeFVSZW12MV9ObEZLN3p3TnBTcG43QUZtSXlLMWdCckxoNmtSUGMyMFpfbnR1cDk0QlR2cS1QNEQ5NVAySkk?oc=5",
-        "fonte": "Agência de Notícias da Indústria",
-        "data": "2026-12-08"
+        "titulo": "O império do Mounjaro: Lilly aposta alto no mercado brasileiro",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVjRGZ05WN295SHZ6S3g2WXVjSHNJNGJVZ1RmcEhiQjZuUXE3WmdRckdWWWpGcnFDMVlqS0w0N3ZDSnltZEJkZTBPXzZUanhtTzRiOHd6SFF3eG1MWEVOdU5vUFQwM3IzRExscUVzWWRMNFF3dDY0MkZ5YlVoMWVjRGFkZktILVJRb0J2ZVdRMUZuTkFvV3VLdk55RVJCek1ZUHfSAacBQVVfeXFMT1NMdVBpMDJuWkRrZEpDZEJ5a3AwUE1NaGRSd1JsMmIwX3FnQUsxUTE0UjNoM2U2NlFCa2pYUEhHODNUS0phV0ZoVEY3X19VdG53UWtWNkM0Vl9rY09fYWdXZHUwVVp0QmIyUGxHeHlQX0hSVkdvd2ZzYVhqYWRvSFVOYlh4NjFZN0ZtQmZFVS1FQ0p4RXhMTDhGODY2Tml4dGE0N1pLWEE?oc=5",
+        "fonte": "InfoMoney",
+        "data": "2026-12-12"
       }
     ],
     "fertilizantes": [],
     "industria-geral": [
+      {
+        "titulo": "Na próxima semana, o Ministério do Desenvolvimento, Indústria, Comércio e Serviços deve publicar decreto com próximos passos do programa Mover (Mobilidade Verde e Sustentabilidade). Na minuta do documento está prevista a cobrança de 25% sobre a",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WdVpVVjdieFJuRkZTUFJHWVBBQjZPVFBLZnh4eWxJYlUtb1Y2bWtPSENNRzBxdEVNNEMyOFNjZF9JTUI3N253M2w3QWxGU3NKckE?oc=5",
+        "fonte": "Instagram",
+        "data": "2026-12-12"
+      },
       {
         "titulo": "Reforma tributária vai pressionar caixa da indústria de defensivos no Brasil",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2hSQS1jSlhJR0ZuZEVkb09rbkp3R1BfUkZaZ1NyWUdZczQzWFZMRFZ5U1hkTWFvMGk4eF9Kc1EyZmVNTlBqZkEwSW81WkMxZm0zaTE2bnB5NTN1amI4cHFwRjh5OUR0SmVRa1lhdXN0MDlacllEUElSeldES01QWlRzSTVRUFNLVk9pZUQ3aHlqR3pUSEFsTnAwQWlocW5oRE1RMzRiUjB2dVM5OHY2UzM1Mmo0Tkw5Rmpz?oc=5",
@@ -186,16 +192,10 @@ window.NEWS = {
         "data": "2026-12-10"
       },
       {
-        "titulo": "BYD planeja investir R$ 11,3 bilhões em fábrica de baterias em Minas Gerais",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2NvS25PSnJyWEwtWjRITkNoOU1wTnFmZEM1OENmOHJDcG84enYya2pjM0RZell5YnBoMHJuRk5LZzNrakd6ZHRjVVV6ZjB2M2ZoZnRBWTl1SGU2Ti1HVGl3RzM2U2puZHRGSnd6aFVkdjFrSkFSVVpFbG9ZSmFqQnJ4RHpOaUh1bzlIU09fRFhGaVFSRm1xcFNZSmVjQVhpZ1dCSlE4NVU3cUhOVDZPRg?oc=5",
-        "fonte": "Portal Viu",
-        "data": "2026-12-08"
-      },
-      {
-        "titulo": "Fábrica de aviões em Guaíba será erguida em 2027; empresa já investiu R$ 150 milhões",
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTWJOdmlLTkVhYmprTDZkc054ODdTTlRZWkJ2LUZ4dWNENUpUVHhtc3ByaFd0b3dtVzVOakVVMmlOVHA4d2hXcElLT3JFSDBmUVZIWFJhMVZtLW5hbV9NT0tWNFdLSkhvM3N6YVhfU1QtUUFrSlhsLU1TOERydjBjcm9ubjdvZVZMczRmTGN5eE5kVTAybXRXSkl1RkdlNVFzU01wTlB6WmVzNXJ4ZzBDNnplSDNnaDVTM0xha3RSZlZYcDNtakdDZElXTWdzVm9SdHhZQmdLUk1CdGRfbldhRzZIUEd5MXpoMk9YUlFqaXZoNVpXdllLTXY2T1F5M3MwZ2c?oc=5",
-        "fonte": "Jornal do Comércio",
-        "data": "2026-12-10"
+        "titulo": "Fiep participa da inauguração da ampliação da fábrica da Hitech Electric",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYVR3Sll0YnRaMHJUZzVzRFVSWWdBZl9nbEFLdTlIRGtfUEN3LTNOazl2bkxfNm16NGNHWVNTYXhCQmFCZ1J4WTk1Z3lwRmRHc1VjeGF4emVudjE0YkpiRlVodXJpYnpDaFdWbnFTa0FCOTFDbnRwSFpJMm02aVBXd3V0ejBDQmtFb1Z1VEJPZGFQV2pxQm40M1FCMmZFWGtwZDZR?oc=5",
+        "fonte": "Agência Fiep",
+        "data": "2026-12-12"
       }
     ],
     "logistica": [
@@ -232,19 +232,13 @@ window.NEWS = {
         "data": "2026-12-11"
       },
       {
-        "titulo": "Entre a alta e a queda do dólar: como o Brasil pode transformar volatilidade em competitividade?",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPalZLVklGS05Cb1JtRXFSaEZIZ0RJbXFyV2ZvX211NzIzaVpFcDVUVlcydTZiX0ZBQndkWDhIblJqNlEzbzE0OHEwc1BFWjc1NTY5X09SMXkyTHdkUU1kd0JyeVFkR0xoTDhxWkFta0k2eXNoMkxuOG5ERkYyWHNEbGNaZWNJU296Y3BQS0JwQVI4RmNGQ3FRQnFEY09lejlwcmN0V3VRV2JidXdyVXFBSWZIcmhPOEk5WVZlcUlaOHdGalptd3N1SGx5ZmNSZVdiWER4TGp2a3NlS3lCSldXdTFhVWl6SGc?oc=5",
-        "fonte": "Gazeta de São Paulo",
+        "titulo": "Dados industriais são ativos estratégicos para a competitividade do Brasil, por Anita Dedding",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRzZVQ1VTa1Y3a1FMUnZqOTM3c0VieHhMam5tRHNGT0FUVVdMaUN4b1dqbWxkeDh3cmdOalp6dWM4QWRDLTJSNWhQb2xrRGJrQjNXVjZueVFfTXRfMVEzUGlsV01oOHJIU2RqM1Z1Y2xnZG1rVEo3dEEtRm45cVNxc0cwby1YSmYtR1Q2Uk9UczZJM1NJeU9laVBTZnJueWw4YkNjRmVnZHBNdVdJMjhnbWN4cEhlWm41VG83VzBkV3ozOGNTcVBxelpzUVo2MG80Qkg3RldTSk5WbmlpRGp3R1c2YTg?oc=5",
+        "fonte": "O Otimista",
         "data": "2026-12-09"
       }
     ],
     "mineracao": [
-      {
-        "titulo": "Brasil tem nova aposta milionária para minerais críticos, mas existe um desafio para além das reservas",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRTVdDb0VCX1pPeWFFV2ItTjYwYnFJelFvQkNxYjhBQkJMRzJrMzRZZnEzS2FuNEhKQS11RG1rc3EtUVloYl9vMEVNTHpzRWNSbEFtbGw1V0taNGM4TE9WRVV6TVp6cVVVc2d1Xw?oc=5",
-        "fonte": "Revista Fórum",
-        "data": "2026-12-08"
-      },
       {
         "titulo": "Fundo de minerais críticos levanta R$ 400 mi no 1º closing",
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSnVFQk51alllbGozSTFRTnpFbngxa1F2NFRsekw3cVlrQjExWnNtaXF4M1dxYkI5SkJ1STJQOGI3dXdVNGY1WmE0QWZJTnBhZVRUbnJrbTJJdkpLOGRLU3YxS043aXlDWVJtOGVieTF4RDJSWWdqczJfbTBzWGZjVnplczFkYnNtNUhjS2doWXlDYTA4NUMtSW1RMVJ6dERTZk85X2FMZFdqZ19EYm9lTFpESQ?oc=5",
@@ -252,10 +246,16 @@ window.NEWS = {
         "data": "2026-12-07"
       },
       {
-        "titulo": "Mineradoras com terras raras no Brasil se reúnem com EUA após avanço de PL",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaTdFcEpkT0VyMkVBUzJzMlIweDZHM2FVQ2o3MlFfWFVwRHAzTUNLb2lzRjZEVWx1UHNwR0NraEp4S2FJWW53MTZYdlYxOWN5blVsTmJmTlRmcU1QUURyRjd5OU5pVDJGWWZIV242Y0NlWkZWQVpfaVhPejJ5NjFQR2hIcTF5XzNpYnk1d0xpVW9PN2liU1V2X2tNS3FmZGhDWVVtSXdMaGNFaDZhUFBj?oc=5",
-        "fonte": "CNN Brasil",
-        "data": "2026-12-05"
+        "titulo": "Brasil tem nova aposta milionária para minerais críticos, mas existe um desafio para além das reservas",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRTVdDb0VCX1pPeWFFV2ItTjYwYnFJelFvQkNxYjhBQkJMRzJrMzRZZnEzS2FuNEhKQS11RG1rc3EtUVloYl9vMEVNTHpzRWNSbEFtbGw1V0taNGM4TE9WRVV6TVp6cVVVc2d1Xw?oc=5",
+        "fonte": "Revista Fórum",
+        "data": "2026-12-08"
+      },
+      {
+        "titulo": "Primeiro fundo de minerais críticos do Brasil capta R$ 400 milhões e mira R$ 1 bilhão",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTXZXR1paWlN0QlF2aklIRnVMZm51T2lrTUdmTXBfck9JaXdTdjNxR2JRQ3ZMbHJmRWNsR1FMWHl2eWFTYVVycmJEdkdTd1dRMWJBSnk5akNrazVFdTgyMFNmdXM1R0Q5LUZUZXRmdzBvTFhpSlNyUEgxSHktRFBSU0RXdzNPY2FnRVoxSzdFZnE4VU9OeGhCNXdVSVhUZkM2MnFoSFJSdUppVzlKOFp0Q0tsYlUxWmJyQ0E?oc=5",
+        "fonte": "Exame",
+        "data": "2026-12-07"
       }
     ],
     "papel-celulose": [
@@ -272,10 +272,10 @@ window.NEWS = {
         "data": "2026-12-10"
       },
       {
-        "titulo": "DP World mira 2,1 milhões de TEUs em Santos e avança para virar terminal multipropósito",
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU2dHOENEdEEtT0RnMEloRHRKUEhzd1BWZnEzVlZGRUVFYVJMODhDSWl6N2I1WHl1aVgwMUg0dS1UT3Q2VGFwLVVXWVJHRVo3R282RThoQW1pM0pEZVFHbXpaLXlVaDJvTk5zNm0yT1pzTkkxSFFxclBSbTRrQXFBdTNSVzNVYUlXbHJMS0o4Vk9xalVuOU5RRmJHQXZzMjRwdzV4dGJlVmlGR19xdG8xX09DT2ZwbTZESTc1eF9oa2lKLTRDOWMwUGpVbmNjMTdsUjNpZ3A4VXFRWnVF?oc=5",
-        "fonte": "Tecnologística",
-        "data": "2026-12-08"
+        "titulo": "Quimtia foca no mercado de papel e celulose buscando ampliação de atuação no Brasil",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX1FGc1ZBbktVcnBCS2duQnBZNlBZWlVhbWFhRTc3TUpJdjVoUjI3RlNwOXZkMUV4WDFHSjdCZ1NNcjlTTVJPc1lveFE4aVlmT2ppLUw2Y3UyOUFuYkpIeV9yZTVyY1M2TjlSVzZpQkhUTzk4UXA3SWpIYm1idWRfU3NPdkxHNkxueWN2eVprZFVlSG9HWkJLYVRPbmszb0pFN0NCSWRHUTdEazMzckdfYlYtelhQRTBybnM4Vm9DelVoQUQyeXdV?oc=5",
+        "fonte": "Gazeta da Semana",
+        "data": "2026-12-10"
       }
     ],
     "quimica": [
@@ -292,10 +292,10 @@ window.NEWS = {
         "data": "2026-12-11"
       },
       {
-        "titulo": "Mercado de cartuchos dessecantes até 2035: embalagem farmacêutica e ar comprimido impulsionam o crescimento - Notícias e Estatísticas",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcXByY1ItOTlmZVRqSzVhUTYtYnlCX3Z4S21zOXBCaUZqTmNJdlFoMXpOemc5T2V6dzdQQkM0NGR5VmwzWTZpbGhGeFo3cjdiV1RvSWRpUGdKSHRYV1VsM0ZOSHhHb3BZc0p1UGFNOE5LY2V5MW9ESHpfOVhySXF3aW14ZlR4VUE5bXhfVDRlWm84SzZSVmRpRmN6MTZBU1ZXaUM1U3lKbTFBb3BDazNSTl9HQUJPYWVWaGlUVTExVnhKOFNJbmRMdGI0X1pMdUtVUUduN3lwbmg5OEFJOHFFUHBn?oc=5",
+        "titulo": "Mercado de armários para armazenamento de cilindros até 2035: conformidade de segurança e demanda industrial impulsionam o crescimento - Notícias e Estatísticas",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONlRaN0tUTjhHRHp5bHBsVjB1M3dlTGdyQllQSG1ibzdrUG10dWI4NWk5a21nb3EwRWM1YjZhVkliYWhGbGJXVzJUbGJocGo2blU3NjZMLVhiVkExMU53ZmtMeW9kNzZzUEl2eXBNcUhQQUc1Q2N1cldNRlpHa1ZJbVBYdy12R2kzT0RsZzdBbGpoTThGaHE2Zmp5QlNyMmk0dWVJUW8wTWVIOTk3UjNnU0hQempfdHpHbVM0MTJhYlY3bHNzSy1jSWVKM3UwVE95SzZhWnZqS1ZrWHo2WWdkTU8wSXhXVC1N?oc=5",
         "fonte": "IndexBox",
-        "data": "2026-12-07"
+        "data": "2026-12-11"
       }
     ],
     "saneamento": [
@@ -312,10 +312,10 @@ window.NEWS = {
         "data": "2026-12-10"
       },
       {
-        "titulo": "Mercado prevê forte concorrência em leilão de saneamento da Cagece",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGRNeW5wN3ZWdlZWN1U0VmZFWlpIUGFIbTZEQjVITXp3bDdMZ2xoUFBycXJPUXQwZjd1Yk9LVnNab29Yd1BmU3hVMjI3QVhrcktROC1tMkhyQWdJczk2eW04bThWQW54OGgzYkQxckMyYmNZeG55MVFWMVFVWXdvNG40VkVaUmNpV0oxdlhmeU5qV0Fsb3pubm1hczN6a1NaNEZv?oc=5",
-        "fonte": "Vero Notícias",
-        "data": "2026-12-10"
+        "titulo": "PPP de esgoto no Ceará terá licitação no dia 16 e prevê R$ 6,3 bilhões em lances",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ213X1dKUzNjUm9tNlpuamhPVzI0d1BwTkdNc016bzVzeElVbTk2WXkyaEpOWDNfX195b3Bib1lXaDZqbnZTcnIwMFRwb24wYlp6LXNfTlZnLTY2ZldtVVNkTHR1dGtKWXFhcEl5dElVNXAxRzNZNTY1SGpJelpFaXBqSUdaYllmZ05DY2Q5NjdMRzZYRE9zNFJUUUxMOVVvMkpZczhncUtIZWZaUHM1Q0VGdGZzZEM4dS1zVl9XcnhMYUo1NGJJa2otdS1yRFRx?oc=5",
+        "fonte": "Movimento Econômico",
+        "data": "2026-12-09"
       }
     ],
     "siderurgia": [
@@ -328,10 +328,10 @@ window.NEWS = {
     ],
     "odontologia": [
       {
-        "titulo": "CFO alerta para impactos de resolução da Anvisa no atendimento odontológico do SUS",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSnpEb1RJeWczWE91Vkg3Z0NuQWZONlVwdG54NXZONURabzc2akpTS0VVTHdnTkN5NjNRUkZPaUFtMF8yeEYwTEZSYkR5SzJja0xoTzZHdXBQSUFMTHROT0hHM0lCMTJDd19QYmg1M0pMalJBckE2OWpPYzBWVkMzYlBmM08xcHg1Z0x3Y3NOUTFwYW1JZThmUlB2cHRKQ2ZuUXJZdTlyenFvbDhIMGFaeERaNkJvYTAwTEgxb1lMWFN1Z2VmSmxZN01ZZw?oc=5",
-        "fonte": "Portal do Holanda",
-        "data": "2026-12-07"
+        "titulo": "CEO recebe novos equipamentos e investimento de R$ 70 mil para reforçar atendimento odontológico em Primavera do Leste",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORUcyOW1OUmQ4dFV4ZnRrX0tSYWtOdUlneGNnOFZfTnA2eGE2bjdBbkRDZnhpNmw5VjJHX21YSzZHODF5a0VqUzN2WFdlSl9rV3NqQmg4YUdfeWRtYXJMN3drQWJMV2NnLWJzd0ZMRjVZMWR0cFJvQnVodkE0alcyaWpONzh4S1l5ZlNwV0EyZGMyRzBkQ1ZXb21LSzlWNHU4Zmd0emV4WmwxcjZXOFB3OXJyVkc4Wk9OQ3VVNTEtZm1rZHlzR0ZrQjR5bHJycEc0aFJIRFpOOUNtelU?oc=5",
+        "fonte": "MOMENTO MT",
+        "data": "2026-12-12"
       },
       {
         "titulo": "Mercado de produtos odontológicos para cães no Brasil: Tamanho, Tendências e Previsão até 2035",
@@ -340,10 +340,10 @@ window.NEWS = {
         "data": "2026-12-11"
       },
       {
-        "titulo": "Mercado de Sistemas de Escaneamento 3D Intraoral até 2035: adoção do fluxo digital impulsiona o crescimento - Notícias e Estatísticas",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQzhUYk1aczN6YTdpbmRDeWhrQzV5OGlvMFVSdDcxM1RjUDJSbl9OT21sMzhyWW9YWlhCOElzekY4UGdvd2Y3NGRKeUJqZ1U5V25tZmRmNU5FVVR0d3hZRWkzU3k2LXNxWmoyWkpVV0lXa3ZmRW8xSXdNd1llZ0laN0hRUnFYdng5TXFjZDVwSURrQkhkNmYyMnZSckk2WjlRaWhWUHBTdUlMMFpmYUZjSXJoOFMxWWttWnYwNFZYOFhHazlNZEQyd3FR?oc=5",
+        "titulo": "Mercado global de esterilizadores a vapor de bancada: Tamanho, Tendências e Previsão até 2035",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVml3ZW40TkVqV29qRXU3cVNRMzROMFdJSmFJT3lRWWJtdmhKak1yWXR4eTNad2xoZTU3LWRjNkxLb1RsdWV1eElzX2d2dDJuUlRkbjVpWDJJY3M1YzEtSDYzdVlzY0NLdHhJcS1BaWR6ZHp4Q2ExcjY3UmdJTWN2end1cFJDNlN6NEdMc3RGSmppelZaOU52YW9sekswS0hWRmhXdXVHNFFtbi1nLWx2UXMzV2hrVnpkMXVnRHhJZzd0UHl3dGpmckM0dTAtM3RVNmJ1OU9GLVdveUE4cUZfQUZtc2Q1MUcz?oc=5",
         "fonte": "IndexBox",
-        "data": "2026-12-09"
+        "data": "2026-12-11"
       }
     ]
   }
