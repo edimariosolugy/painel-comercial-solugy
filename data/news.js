@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-19T14:54:30+00:00",
+  "atualizadoEm": "2026-12-19T19:01:28+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -10,25 +10,19 @@ window.NEWS = {
         "data": "2026-12-16"
       },
       {
-        "titulo": "Brasil amplia acesso do agronegócio aos mercados internacionais e diversifica exportações",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNEtUWTlWdGdyS0xqSjA0Yk5CVjU5N0ROMnBTV1JVOVh6RW1fYTlBQzNqc1JFSFhsSllub19VTmNmZl9VbGltOTZhTDcwakMzakJ6WWQybWJmTk9vbkxuTlBIMTdCcWYtUGNEUjY5UGVLSF82YXV3Y0dISGpFY3daTW85QUlMUUVMTWdWVDVORXRzY1Fpbk1zSWVaaF9IeXlOaUc1WnZtMWlYRDF2cjU4SDZ5VGplUEt1V0tHWklXNFEtUEdPcDFNamx0cHRpa1N0SzFlZjNjYnJKZkE4OEN3YnFVcw?oc=5",
-        "fonte": "Governo Federal",
-        "data": "2026-12-16"
-      },
-      {
         "titulo": "Inovação e tecnologia como caminhos para superar a crise do agro brasileiro",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOU5yN3hCTUlRZkM2SXM0TE82bldOTHZuVU9BMUpoVlp4RWhSZkVJb09sQTB1Y1V0RUJQN2JGODRMazd5eTZtbFpIUFdPUUN0aGFhTjRhTXdiaE1tVjNxdDN0YnpzR0dEX3NwanZJRnBiM1RGMm5fczFuY3pxRkNyNUoxcS1NVG9fdlY0VVNIT1dkaW9sejZzS0JtUXRJc0FYTnhFUXBkcExCYjQyTTctUUYzTUNBTGFrcWhn?oc=5",
         "fonte": "brasilagro.com.br",
         "data": "2026-12-18"
+      },
+      {
+        "titulo": "Agronegócio não pode pagar a conta fiscal do Brasil",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbmJON242b1lvQ09uTzBMRDBiX09qUVEzdFdRYm9TdjQzeGRoRTBGR3ZWODB3Qlh6RXRPUjVQanpoYjh3RHk5NXNYS19UbTZncGgxRmotUnFzR0ZZek1VVTFRZUJ0QTdUUWVhY2FvSFpfZHdwaFZfS2piT2ZVVlFEdnpRX0NRSk5ZYVVPN2JZNTR4TGdTdWcwdWltek9KSXAzb3Y4Y3dPQ05WVlJEd2N6TUVBVHJ1SXNKdmF0YTE5U25ZbGs?oc=5",
+        "fonte": "Agrolink",
+        "data": "2026-12-17"
       }
     ],
     "alimentos-bebidas": [
-      {
-        "titulo": "Indústria de alimentos e bebidas cresce 5% na Bahia e atrai investimentos regionais como a Império em Alagoinhas, aponta FIEB",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTWJ0RnpOVUxrOGs4MGx0bkV2Z2hubXhGMXVIeGpnd1JmTmJmcWt6SlNiRjlUQTI4S1ZwTDZoU2FiRGRlRVJ1bGgwZ21aNzNmMm00azROLVRsMGJlZDlGZFdOcURPWF9RMElMcVlyYmxKMnZKc1lVVGNzdGJNNnlTYU1BaV96RU03VC1lNGtldjJlaGJQLXRKQWhCXzlKMEhkMnFzWmZWOWxFWkZrTkwxb0VMS1Jna1VWbk15ajhZamRidDB5U3JMek00cDVGVXVpdjZnQTdXZEM4SncxYnF2czFjcllNcXZMb0ZV?oc=5",
-        "fonte": "Política ao Ponto",
-        "data": "2026-12-16"
-      },
       {
         "titulo": "Bahia aprova projetos com previsão de mais de R$ 4,4 bilhões em investimentos",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT0FRNl95SGNuSG9yMlMtY25HVzFrU3I4NVRJSDJ0cjgwcEp5dk5UUFR0dFlCdWtfSXlnRkRodTVTQjZLSWVjeGVWT00zbmk3ZndtMFdxSkY0UVZZemhmS2x1RElsdXp3WUpHMWc5bDVwc1RMMlpKeUlQYUM3YlRDbkhxTEl4enN0T1FUZjc3ell6V2w0Y0pBSHo5aWd6NWdXX3hhZVJHejhFeHh4VTFoZlF5cjQ1WENKX2VuWkdUWDRvTmR3UTdod09lWnpsUQ?oc=5",
@@ -36,10 +30,16 @@ window.NEWS = {
         "data": "2026-12-18"
       },
       {
-        "titulo": "89% dos Brasileiros Consideram a Cerveja parte da Cultura Nacional, Diz Pesquisa",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcm9PdlNqSlZ4T3hmNjU0bUdZMjVPenRwNmFLMzZIaXpGcGVpVmpJal94aGtiTVRLZ1NNUklwa2J5dTBRTGhNdTRFR2lNUWN6XzJiN1RubldIcmJ3NjBsQkowY1RNS0JJcFZhYlJOckZfLWExNnBPWjUycy1fb1F4UmdKb0I1Ti1lQUhHVFhSZlFJVWN4bmZ0R2ZQcXE4T0F0Q0pDNW04UkV2VlhCSnFfR05aLUNLVWRFY2lZUS1PbUJXUQ?oc=5",
-        "fonte": "Forbes Brasil",
-        "data": "2026-12-14"
+        "titulo": "Indústria de alimentos e bebidas cresce 5% na Bahia e atrai investimentos regionais como a Império em Alagoinhas, aponta FIEB",
+        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTWJ0RnpOVUxrOGs4MGx0bkV2Z2hubXhGMXVIeGpnd1JmTmJmcWt6SlNiRjlUQTI4S1ZwTDZoU2FiRGRlRVJ1bGgwZ21aNzNmMm00azROLVRsMGJlZDlGZFdOcURPWF9RMElMcVlyYmxKMnZKc1lVVGNzdGJNNnlTYU1BaV96RU03VC1lNGtldjJlaGJQLXRKQWhCXzlKMEhkMnFzWmZWOWxFWkZrTkwxb0VMS1Jna1VWbk15ajhZamRidDB5U3JMek00cDVGVXVpdjZnQTdXZEM4SncxYnF2czFjcllNcXZMb0ZV?oc=5",
+        "fonte": "Política ao Ponto",
+        "data": "2026-12-16"
+      },
+      {
+        "titulo": "\"Indústria de alimentos da Bahia cresceu 5% em 2026\", afirma Vladson Menezes sobre desempenho acima da média nacional",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT3lSalhvRVFHV0JuVmdCWEJDSGhDNTE2Sms3akV6V3JucXdSM240WmJ2eE1YT0xkcU5sZWJtUVNpWnN1QXlMUVRFZmgxalNvQkQ2cXBMLXR5M2pwT2hSTWdzMnlyQjY5cW55MFpaZGNVUTBNUDlQMFQ5enhqT0NQd0hJUHZXbmg4RHRycXZJZXBQZDY2MkFlaC03MFVGUDN2TVI3Z29Ma3Q3N0x3Q095Xy1HU1RYeUR2SDV3ZTFpazRJYWJEUERuUU9kR190Sm9FSzZYRkZUeXZXSG9QMWJBYmo3b1FqZw?oc=5",
+        "fonte": "Classe Politica",
+        "data": "2026-12-16"
       }
     ],
     "automotivo": [
@@ -62,26 +62,7 @@ window.NEWS = {
         "data": "2026-12-14"
       }
     ],
-    "bioenergia": [
-      {
-        "titulo": "ANP autoriza operação da primeira usina de etanol de milho e sorgo do Piauí",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNFZvOHJiZ3dHN19mV2l6eTlpdDluUGdrZ0tNSWNFXzVvWTBOcHo5QUpPRnFuVElrc1NVM1M4cFU4ZUU1U2gxM0pYODE0MHhkSXJnNDI3Y1JESlAxYmJVcEtLM1NWMkZQakVMWDAzb0RkdGdQUFZjQ0Nkc0RzUVJkNmRVcXZEWWFMY3V1c2FlZVY3VXFmbWpfNm16QkdoQTRyS2FCYTl3WU1kcFRFMXc?oc=5",
-        "fonte": "NovaCana",
-        "data": "2026-12-16"
-      },
-      {
-        "titulo": "Quando bioenergia, tecnologia e uso da terra reposicionam o Sul Global na transição energética",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmNXYUZ5eGZYSk1YTjhWd2dYVTB3dGVQX3VkQmRXS3N3OTlZV3N4aUdKR3VMTWxfZGJPR0g4blBiZ1RCdElPcm1SWndFNTgwZW14UGlpM1ZwUU1fYkhjNmFPdlIwTFRkQTV4YkhrcnhMVk51ZXd2ZmdmcnhlVlRkVUJHWTdxalRGTHRHN1FBT05td3dRQWRLOVBVbkZjUTY5Tm4wMU9BZWRqcGJnTlNCcDlIVWhlME9nVjhTcFJhYUFqaklLSS1kMjJEVEh6UUMwY3c?oc=5",
-        "fonte": "eixos",
-        "data": "2026-12-18"
-      },
-      {
-        "titulo": "Brasbio recebe aval da ANP para ser 1ª a transformar milho e sorgo em etanol no PI",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPanFlakRNWmYzZE9Fa29KS2tpYWwwM21qZWdhUGFOajdYYmpKLUprZWR4dVQzWnRPa1ZUT1RUcllTNUNKUXE1N2dxM2hIb254S2ZGRWNOVDFzQ2ZudzJWdnRGM3VIcGVaR2lncEVOYmw0b0JzelpqcXBMZ2ZWVGhPSElRSmp1X0Q1U29TM2Q3dVFLMXNvWGNabUUtaTZTMjNGY0pRWlViRDI3WEpsZlZVdEZIaHN5cDFwXzh5bTdsZHBZbHlVc2VINUI0bG9fNTd4QWVOXy1Kcw?oc=5",
-        "fonte": "Movimento Econômico",
-        "data": "2026-12-16"
-      }
-    ],
+    "bioenergia": [],
     "cimento": [
       {
         "titulo": "Os aditivos para concreto de última geração da DEC tornaram-se a escolha confiável para muitas centrais de concreto.",
@@ -110,15 +91,15 @@ window.NEWS = {
         "data": "2026-12-17"
       },
       {
-        "titulo": "Condor investe R$ 50 mi em novo supermercado em Ponta Grossa",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZm1RcFRnVFEtV2M3QjlpTElqazdiMmIxZmtFU3Rfa2JhU0dlSzFIbkVlV3BmVFVwU2RPSEU2bVp4YW5KaC0tWkZCUVpBOGpwQWdyaXRqNENHQkZ2blVCRDFfbEZ6dmxHbFpFRmRXdFZFanQ3bUZhcXZJSWxZZ05uMUg5dlg2VjlKZUMycUJoaG85VDJNT0wzY2d3WQ?oc=5",
+        "titulo": "Condor anuncia sete novas lojas para 2027",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KOF9sV0xneE81ZkgyUWRGSkNFMHFkdHBGN09LOExJdXY2dkJKTGdpSVpGTzFKWlBveTd2bTB2b19zQU1EZEJNT2NZdGlJRnhjcWR5ZHVLMDd0T3JnN25zbzlrdnhvLWhOWEdnYlFvNEotZFlDb3pfNWk3cw?oc=5",
         "fonte": "Grupo AMANHÃ",
-        "data": "2026-12-14"
+        "data": "2026-12-16"
       },
       {
-        "titulo": "O Bistek Supermercados inaugura nesta quarta-feira (16) a sua 5ª unidade em Florianópolis (SC). Localizada no bairro Itacorubi, a unidade conta com investimento de R$ 20 milhões e aposta no conceito de loja da vizinhança, mais compacta e com mix de pr",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cEU3QU1JWHFzUEYzUkVZa0pYemg4ZHFXNWZUbkVFSjMwRUZrV01QTU1vM00wSThvSElJekZjY1oxVEdWM251dkpoQmVUUE5DYkE?oc=5",
-        "fonte": "Instagram",
+        "titulo": "Com investimento de R$ 25 milhões, RedeMix inaugura nova loja em Salvador (BA)",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTkVRLWM0M2ZVZllTUUNncTBjTzMzYnNSUGJQdnNBZ2RWOXU4LXM0dHRMUkMwTDNnYnBCYllSbXpYMGJUekdkS2dYNGtId2lxdVZnLThpdzFSUVhheGJoRGNJYUgyZFZ2UjRwbFZiX1lpOTE3TU55UHZuUFRDenJyeDJTNTR1WmdDWlpnbk1HcmxwU2tEdWQwVHJxYndwMEM4RG5kQWtfTTI4cU43amc?oc=5",
+        "fonte": "Giro News",
         "data": "2026-12-17"
       }
     ],
@@ -162,14 +143,7 @@ window.NEWS = {
         "data": "2026-12-17"
       }
     ],
-    "epc": [
-      {
-        "titulo": "Argentina Inframerica vence concessão de 11 aeroportos no Brasil com investimentos de R$2,1 bilhões",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQXZOZjUwNkVzVkxmY2RKZUtZaUtsV3p0bnloQ3NQRVMzeGRPSXIwYkFSamRLeVl3S2ZUMlJGQ25iczVlcVozbEpzSVJjM2pGc0VFTGo4eHBNdm95c3NhNlZvS0VYY0hHNklfczJHQnBGSVdLU2EyUVR0bThlNEd6QnNldmhiY3pydUt5SlFaSTRxaTk3YV9rTE1EUFJDbU1hOEtWcG0wb016aVNRbmtIRkppcWIwckJIWDI1czhVdkc4MFlMQXNJbFZvQzRWUFB1R1E?oc=5",
-        "fonte": "BNamericas",
-        "data": "2026-12-18"
-      }
-    ],
+    "epc": [],
     "farma": [
       {
         "titulo": "Soberania sanitária: longo caminho à frente",
@@ -191,26 +165,7 @@ window.NEWS = {
       }
     ],
     "fertilizantes": [],
-    "industria-geral": [
-      {
-        "titulo": "Na próxima semana, o Ministério do Desenvolvimento, Indústria, Comércio e Serviços deve publicar decreto com próximos passos do programa Mover (Mobilidade Verde e Sustentabilidade). Na minuta do documento está prevista a cobrança de 25% sobre a",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WdVpVVjdieFJuRkZTUFJHWVBBQjZPVFBLZnh4eWxJYlUtb1Y2bWtPSENNRzBxdEVNNEMyOFNjZF9JTUI3N253M2w3QWxGU3NKckE?oc=5",
-        "fonte": "Instagram",
-        "data": "2026-12-12"
-      },
-      {
-        "titulo": "Como fazer inovação industrial sem grandes investimentos nas fábricas",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbl8zZWRfdlRkYkZMZ1pQZTVfcEFXZnlDVFhBZFhvRFBhak8xY191S2lCZU52V1VLUWpMaDA2aWVYR0dNemZzQ2RSVVpMWWlkeHdYS0JqU3FzUnF2aUVYaG9URzB4ZE5rdVZsUDcwcmFJNXpocjVmcFdBUXV1MWNxSHFKdWN0MVNVVUJ4cU5SZjBHXzJOakZoOFZ5M3Y?oc=5",
-        "fonte": "Exame",
-        "data": "2026-12-16"
-      },
-      {
-        "titulo": "GM compra fábrica no Ceará e deve investir R$ 1,4 bi com foco em eletrificação",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbkV5RVpxbU12Y25NNWJ6bzQtcW8tS055YS1pcW44TFVQUHVUaHN2VmVGUUVvR2tTMjBTMnNRR1A5TDFJREc2QzZINkJXUHdybUoxcUJrbkpvNEdVcEpNeTdkVjZ5VTB3MVNTaHRidVBhME5JaVNDeUYyRHZsajhjM21WQW9TRzhNeTFVSlVLcjdjTWxhSUc3YVE2S3AwZVNjbGZsVlh3cmFEdWxYRlhOMTk5SHVoZ0dNaUVHZNIB0AFBVV95cUxPYU01bXliRW5ZbzNGckZCSHlSaDd4V0RTalFveDV5cldSS3hEdlBPZFZMNkhEc0NnZzdkRWFQYjdfdDJxNGNLUWVIeU5rM0dSRGFzcG9xdUU5bWdZTHZPcmtBdmo0eU5yV3dNS3RTOV95ZkJhMHo3cnFJNFF4RDhfQjhkQjZQQ3JwRUJ0TkQ2TlAxRXhTYmoyR01oQ1MzNGk3MFdkT0ozekRNWS1BbC1HX0hrOF9ZQXFDR2V2eEFrSUZQbDZRWUFhTmc2ZUdiY3BW?oc=5",
-        "fonte": "Bloomberg Línea Brasil",
-        "data": "2026-12-18"
-      }
-    ],
+    "industria-geral": [],
     "logistica": [
       {
         "titulo": "CONTEÚDO PATROCINADO por @patriainvestments | R$ 1 trilhão em investimentos e um novo olhar para a logística brasileira!⁣ ⁣ O Plano Nacional de Logística 2050 propõe transformar a infraestrutura de transportes do país, com foco na redução de cust",
@@ -251,26 +206,7 @@ window.NEWS = {
         "data": "2026-12-17"
       }
     ],
-    "mineracao": [
-      {
-        "titulo": "Bahia concentra um terço dos alvarás de pesquisa de terras raras no Brasil — Agência Nacional de Mineração",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVUJydl80ai1yeV9NVFNTMnVUZU9SRHpXZ3NlN1F5ZExvY2ZuVXZUU2ktTFFES0VxSEpPZ0hDa28td0lFakpyLVhoV2FENnZzMjhUT1NwZnVzXy12aFh1eU45aEdiMGlhMzBwc0xtazJreUFoYWY3YW9VUExHUFp4SnZmMFE3S3ZXbDJYLWhpdzd2VkJfSUZjbnRsdHdJX2YydnRmZHFWSmdrX1cta1kxNEwwTXYzZ3EycGFtaHhn?oc=5",
-        "fonte": "www.gov.br",
-        "data": "2026-12-15"
-      },
-      {
-        "titulo": "Brasil, México e Canadá planejam atuação conjunta em minerais críticos",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb01zZHNPTW1rdGhRdHY5UXRwZGJqQ2xFUUxkbVNqN1A5bEYybGJJSWtRYWRKVGQzX3VLYURGd3M4dUM5RDl1NWZtZFFFd1NRVHlDLUVzWWUtYVZNRWJ4U1k4cXRQNDhEaUFBWkVGT1g3OGgyZFZDeXJwYTFuSWZ3blJBbnFKRVdCajlmUGwxUmVDNGpYV1R5WVg0TVZNYWNpN3VMUGJacXNBSzZP?oc=5",
-        "fonte": "BNamericas",
-        "data": "2026-12-17"
-      },
-      {
-        "titulo": "ANM e Abin assinam plano para proteger o patrimônio mineral brasileiro",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUzdQUjJxbmVMMjk3U01aS2JwUGpISHZVUUVYRzFJQ2hLVXpGRmRlRjh4MXlMWTc5MFk3SjZtS3lFZUhybXVBVFg3cktnbmh2VXpnSXJ6b2MxNU5KVWUxZjRyelJFa3RhM3JoSnY2VEtmXzZDUkVYT1J3aXRLa2dfYll6MzNtbjJXV01DX0xOTkktY1YyMzVFV0RIMGRRb3JkN05oelBKUW93ZFdvamp2djNYV0EyaTg?oc=5",
-        "fonte": "Agência Gov",
-        "data": "2026-12-17"
-      }
-    ],
+    "mineracao": [],
     "papel-celulose": [
       {
         "titulo": "Na Suzano, cautela para o curto prazo e \"caminho da Índia\" no longo prazo",
@@ -321,6 +257,12 @@ window.NEWS = {
     ],
     "siderurgia": [],
     "odontologia": [
+      {
+        "titulo": "Demanda por luzes para consultório odontológico deve crescer até 2035 com modernização para LED",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZjlER1lLMXdMaVlrMGdQeU56SmM0eWd1UkxGTTVfYmdRMzJTQS1ZdlhxWWlmMnpDaDVwbGJyaVdJMzRJX1pxeVAxVVkybDVoTW9WSEZCUjFXRWJxem5WWVBjOFhheTNPb1paNkdSS1l5ZFpnNHYtZzVSbnpRU01aN2MwbkszZWE0T1k1UVFPX2hfSkxYMWhsRGVlcEhPV1FwTDZqb0pXSmdzXzlwQWRjaE5uUF94YmkzLXo5enRRT1Z1NWJLOEpERHpNZTFEdFBGdnhJ?oc=5",
+        "fonte": "IndexBox",
+        "data": "2026-12-17"
+      },
       {
         "titulo": "Mercado de microscópios cirúrgicos odontológicos até 2035: demanda de endodontia e implantes impulsiona o crescimento - Notícias e Estatísticas",
         "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUWdkRHNGZ1hwaHZFbmNycUZQc0RLMzVUV0VtV1FnZzJHeF90S1NLcXBaQkpSb3ZMVFdhT2I1UHlscy1ib3Q0Y05VR2lyS3pwTHZsZkhWYU02dVZremZEc1d5NzVIYkZwbWk3RERwZktlMzI4Znd4RGVwRENWeC1seUV6c2RKNklpWkw0QUgtcEEyRGJLM0ZBMG5ka2trcmt2My1tWmFYcGp2RUZVeExzdlZpRmRyLVA2bUswbm5uNWoyTUJkaGotZUN0SUhIb21Nd3NYQUJ4enhKZDFLWVZscS1GajZKZC1BMk9rZkRDOA?oc=5",
