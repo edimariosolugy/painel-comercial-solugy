@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-19T22:51:20+00:00",
+  "atualizadoEm": "2026-12-20T01:44:12+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -16,9 +16,9 @@ window.NEWS = {
         "data": "2026-12-18"
       },
       {
-        "titulo": "Agronegócio não pode pagar a conta fiscal do Brasil",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbmJON242b1lvQ09uTzBMRDBiX09qUVEzdFdRYm9TdjQzeGRoRTBGR3ZWODB3Qlh6RXRPUjVQanpoYjh3RHk5NXNYS19UbTZncGgxRmotUnFzR0ZZek1VVTFRZUJ0QTdUUWVhY2FvSFpfZHdwaFZfS2piT2ZVVlFEdnpRX0NRSk5ZYVVPN2JZNTR4TGdTdWcwdWltek9KSXAzb3Y4Y3dPQ05WVlJEd2N6TUVBVHJ1SXNKdmF0YTE5U25ZbGs?oc=5",
-        "fonte": "Agrolink",
+        "titulo": "CropLife Brasil propõe ações para destravar inovação no agro",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSERIdFNxTkd1NHV1V2ZweTMyejJkcFJObTRRV2JWMUliR3FtV3VxTWpldWoyNmdKTmZDOHJPRVprcmxrMVVxZVFyYTVqdjkyMFNVUFBEVHZiMVd5NWVyVmg3X2ZsSldwbXZSUHdsSVlHLUQwNjRPNTBjTXE2eHZKelViR19EeVBieGNBMVFNTXVEUEhLNW5kNEJWUzd4RHNuM0NtY3dDeXgtc2tILUNN?oc=5",
+        "fonte": "Poder360",
         "data": "2026-12-17"
       }
     ],
@@ -30,10 +30,10 @@ window.NEWS = {
         "data": "2026-12-18"
       },
       {
-        "titulo": "Brasil, Canadá e México: uma Nova Geopolítica dos Alimentos na Era Trump?",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbFVXNXVnbGtJdjFwOWM5MFMxQ1c2eGxnTnBOSFJPVVhiV3lKTVlNYzh2bjBPWEM3QjBCY2hkc19BbGpMbmxWc3FCWnFma1pEZl84ZHFpaUptb2tFbkwzQWdTNFgxZHNjaU9QV3dyVHo1YWxDQ2gtdU9GOHMzd3hyZkoxRFAtRU1PRjIzWjZZRVVNTVpBOVctdVVNeFNsU2lyZjNESjJZaUEzWGJRNXNNVVllVQ?oc=5",
+        "titulo": "89% dos Brasileiros Consideram a Cerveja parte da Cultura Nacional, Diz Pesquisa",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcm9PdlNqSlZ4T3hmNjU0bUdZMjVPenRwNmFLMzZIaXpGcGVpVmpJal94aGtiTVRLZ1NNUklwa2J5dTBRTGhNdTRFR2lNUWN6XzJiN1RubldIcmJ3NjBsQkowY1RNS0JJcFZhYlJOckZfLWExNnBPWjUycy1fb1F4UmdKb0I1Ti1lQUhHVFhSZlFJVWN4bmZ0R2ZQcXE4T0F0Q0pDNW04UkV2VlhCSnFfR05aLUNLVWRFY2lZUS1PbUJXUQ?oc=5",
         "fonte": "Forbes Brasil",
-        "data": "2026-12-16"
+        "data": "2026-12-14"
       },
       {
         "titulo": "Fim da escala 6x1 desafia operações do agronegócio e da indústria de alimentos",
@@ -50,16 +50,16 @@ window.NEWS = {
         "data": "2026-12-18"
       },
       {
-        "titulo": "Compra de peças chinesas por montadoras sobe 45% no Brasil",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmpoYzBScWJNbFdBdjJoM0c0NE9FRWVSTUtheDJjM1JVRF9YMnRvM3lDTjRHT2h1NktvZzZrbTl3ZVJrSDVLTWViWFk1SjVsSXA3ckt4aER6aDE1NXRvSkVaMmxkS1cyRWJwUXZnVmhLRUc1azFwMGk4ZEZ4R041WUpUZE91c2ZZb0hVYkx1N1hjb0NubVFSSGh1cjNOQWsxVkppUUlpMktqdzB3QmxXelI1U3RBZTJnR0QwY1pR?oc=5",
-        "fonte": "TV Sim Brasil",
-        "data": "2026-12-15"
-      },
-      {
         "titulo": "Impostos sobre carros vão aumentar e fornecedores temem por seu futuro",
         "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbzh3WnJrNFk0aklpTEhZWDU5Zlh4WXBUckdMSFVFcE5QOGlFMS1ESC1JSkVoY3lzQmVxS0Y4RHJvSmwxVzVSRmhPcjJIODJfNnNCenhWMTdydHJQcDcySGxxeHA1aWd2YS1xQ1dFWGNWcU1ra3VLM0QyUGQ2TU4tOHhlVVRXV01NRGJZNG55bm5UOFFJcFRtekc1TlMwU2lqeFN2MjBEdHFrNU5jMGRxVmg4MEh6YjhMX0RSalkzZlNlc2Exc3lMcjZhTTVPbjJxY1dwekhSLUIwazdudWhSR291VjN1bjQ?oc=5",
         "fonte": "Terra",
         "data": "2026-12-14"
+      },
+      {
+        "titulo": "GM compra Polo Automotivo de Horizonte e investe mais de R$ 1 bilhão no Ceará",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2IxVU4xb280TFZiR1pZX1dOOWg2bHVlWjlxd1RBY2lBdlNZYUd4bEZOVGstVVQzb3RjUkZOT0JBM2FDWGRvamhuY0RYUmdhc3FwR19ySjY2eGRYZGJqamc2ZHJkbVU0N3RBUUpBRFdhVlFWcklKLWRhLTE1alFTQ1NUZU5DZHl1Z2R5U2tzWE9vTUZrTG8xbzhmNXRBOUFyY2xQWHJWV0NYNFdTY19idWh5WlVjN0pXZ0N4eGtnMjNLUWphMmtDa1h3TVlFRFNKQVVzWi1R?oc=5",
+        "fonte": "Diário do Nordeste",
+        "data": "2026-12-18"
       }
     ],
     "bioenergia": [
@@ -225,9 +225,9 @@ window.NEWS = {
         "data": "2026-12-18"
       },
       {
-        "titulo": "Portos: os desafios da última milha na logística mineral brasileira",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbEJWNlI5TXBqbkxSY1lXVHI5VmticGlHc2Y3cmNoVkF3ODJQUVVQNmo5eHVIcVdFMjlxTzJfQ0l0TlJkT0o0Uk13aVRFUVRPVklhZ3VtMEhkdXZNeFVsOTdRUWpWV3hhcFItcTkxZERmZ2JyREIxM2F3WWxrSjlpbkN4S0ozZG5xT1ptdTFZSGlRUVBTUlRfMWY2R1dEemZzRzE0M3lfT25ZQkNjTWfSAa4BQVVfeXFMT2xCVjZSOU1wam5MUmNZV1RyOVZrYnBpR3NmN3JjaFZBdzgyUFFVUDZqOXh1SHFXRTI5cU8yX0NJdE5SZE9KNFJNd2lURVFUT1ZJYWd1bTBIZHV2TXhVbDk3UVFqVld4YXBSLXE5MWREZmdickRCMTNhd1lsa0o5aW5DeEtKM2RucU9abXUxWUhpUVFQU1JUXzFmNkdXRHpmc0cxNDN5X09uWUJDY01n?oc=5",
-        "fonte": "InfoMoney",
+        "titulo": "Brasil divulga detalhes iniciais do plano de concessão de ferrovia de quase 2.000 quilômetros",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVUgxMm80MTdwQkhTampMQTFwQUZCaDJuTzVXQWE0YkhpY1RvOFVCWm5raXYtWExsSldrNkoyazJXalZBREJMWFQ0UjlBMjF3Nm85X0pkX1FvQ1dCOWx4NzRYUEpERjhUQlhKRmR6S3MtZWxsZUNYVk9WejdLdFo1eURmSWplLUNCeE43aFI0X2lxcG5zQ2llQjRQXzZpc08xS241WGZ1R29zRm5BcTZWLVdpbjNaa3UwdTVJWWd2QU5nclp6NTZxazB5MA?oc=5",
+        "fonte": "BNamericas",
         "data": "2026-12-15"
       }
     ],
@@ -293,6 +293,12 @@ window.NEWS = {
     ],
     "quimica": [
       {
+        "titulo": "Linde, odisseia de 101 anos: a história da maior empresa de gases industriais do mundo",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ0JieDgwUmxrelZmNWp4Z3FmT21JM29UR1dPUnYzVS1HNzJ5M2pVVzlGVDRYeXNVUGR4Y2c4YmJBTnpKZW9CNVphMXg0YXBLcmJNRWl1bjZILTQzeTl5SU0wS19ZX1JLR1lMdXZ2VkxmWjQyYUdzNUpwTzdtWW9CNmp4dDIyZW4ySmtoM9IBkgFBVV95cUxOLWVaQjE0RGhfWFV0dzFFY1ZtVGVNMW1pQk11azExWUdsZjFPX1dyc3F6djBoZmJPcUUyX1dFeXNnSWNZeTVvZEtLYWVqY2txcXNxeFdTRXBKWnFuSm5mVjIwdVIzUm41Mk9yQWxfVm5nZUxxZExsRmtpTnI4YlVLUDAxS3pWcGlhakR1ZE5BTDJRdw?oc=5",
+        "fonte": "Nord Investimentos",
+        "data": "2026-12-19"
+      },
+      {
         "titulo": "13 projetos industriais recebem contratos de diferença de CO₂ do Governo Federal",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLXRyQllTQnFfc1hOal9HNjFaSEhpWC1uSHBuME5hT3hENTVkVFFPOWU4eEZUX1MzdXlsUWRQdS15OXEzMTh1RG5VZnFVbDVfVVZnUmxKa3VNWWVyWnBsY1FzN09UREZKNUNyaVBnRmFQTmhDeFk1SmhONHpLeGw2X01sazB5RmtOcDlkWXc3VzA5Tk9EVktzUk9Lc2REN3VHTFNUSjg0bzA3U2hxaUg5di02b0NqZ1Jfak4weEI3NVhlT0RYUkxuWm5wZw?oc=5",
         "fonte": "chemeurope.com",
@@ -326,6 +332,12 @@ window.NEWS = {
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZjlER1lLMXdMaVlrMGdQeU56SmM0eWd1UkxGTTVfYmdRMzJTQS1ZdlhxWWlmMnpDaDVwbGJyaVdJMzRJX1pxeVAxVVkybDVoTW9WSEZCUjFXRWJxem5WWVBjOFhheTNPb1paNkdSS1l5ZFpnNHYtZzVSbnpRU01aN2MwbkszZWE0T1k1UVFPX2hfSkxYMWhsRGVlcEhPV1FwTDZqb0pXSmdzXzlwQWRjaE5uUF94YmkzLXo5enRRT1Z1NWJLOEpERHpNZTFEdFBGdnhJ?oc=5",
         "fonte": "IndexBox",
         "data": "2026-12-17"
+      },
+      {
+        "titulo": "Mercado de microscópios cirúrgicos odontológicos até 2035: demanda de endodontia e implantes impulsiona o crescimento - Notícias e Estatísticas",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUWdkRHNGZ1hwaHZFbmNycUZQc0RLMzVUV0VtV1FnZzJHeF90S1NLcXBaQkpSb3ZMVFdhT2I1UHlscy1ib3Q0Y05VR2lyS3pwTHZsZkhWYU02dVZremZEc1d5NzVIYkZwbWk3RERwZktlMzI4Znd4RGVwRENWeC1seUV6c2RKNklpWkw0QUgtcEEyRGJLM0ZBMG5ka2trcmt2My1tWmFYcGp2RUZVeExzdlZpRmRyLVA2bUswbm5uNWoyTUJkaGotZUN0SUhIb21Nd3NYQUJ4enhKZDFLWVZscS1GajZKZC1BMk9rZkRDOA?oc=5",
+        "fonte": "IndexBox",
+        "data": "2026-12-14"
       },
       {
         "titulo": "Dental Connect reinaugura loja em novo endereço no Vieiralves, em Manaus",
