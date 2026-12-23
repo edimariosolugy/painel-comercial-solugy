@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-22T21:50:30+00:00",
+  "atualizadoEm": "2026-12-23T01:59:48+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -10,25 +10,19 @@ window.NEWS = {
         "data": "2026-12-17"
       },
       {
-        "titulo": "Agro brasileiro corre contra o tempo para cumprir lei da UE",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRHh4ZUJ5QVp3VmZmNkowYVlpUjUtWUM2TFBFMHdNRTYwVldhaDE0SWdkcGFiLTlxeGJWZmthak5TUl9NQlEzNDlJY0NGQmUzcWRIZTVTckpQcW1uOEJtZXU2aXVkX050b0hidUxLb2RGYU1HWnl2VDUtTl9WYUo0QWlDYy1tYWRXanc4enZFbFljNnFpU0Y0UWpReHlINGNjYVRvdjRpMA?oc=5",
-        "fonte": "Capital Reset",
-        "data": "2026-12-21"
-      },
-      {
         "titulo": "PT, o exterminador do futuro do Brasil?",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOckdVMjNFM2JIWm91SlRDOUJfSkVMVGhHUVRmNjU4dTdBY2tDTFNLS0J0bmRva29leWdRWlNDVG1KUGVTcUxRQUtwT2RBZm1uUW9KNDl0Z2pnVE9kaEVDMEVzLWx5VTE3SzRBV0twMldNeDFPNXFHeHNQdW9fMVEyZkxyQkhacUw3?oc=5",
         "fonte": "brasilagro.com.br",
         "data": "2026-12-18"
+      },
+      {
+        "titulo": "Cooperação Brasil-França abre espaço para investimentos em biotecnologia agrícola",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWnlWMmZYaHhSVy1ZekdZV0lDd0R6eHpGX0NoN19hYXppMEZVc1ZNX090TFVGVEJSQW1pZmpCbTJaT2xHd0phTl9xaHNiTDhrS0R3NnJPQjREVmVELVQwdFJlUFh1Q05mRU81NGFkSm5JUkdNdkJLV3BIS19wUkZTdE1LbmZfZDJ5NGpaUDNneWRuSm5PUG5jWmpDYnlCMmxVUzY3SFd0NWZVWUlZYUViT3QyZ1N0VjA4cDNEX1ZEUDE4R1FLM1IyS3hkUUlxNXU2ZVg4NXlmQnpBaDNhak8tZUc5WHhLNl9lTXc?oc=5",
+        "fonte": "Portal do Agronegócio",
+        "data": "2026-12-17"
       }
     ],
     "alimentos-bebidas": [
-      {
-        "titulo": "Portugal quer ampliar presença de empresas brasileiras na Europa",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUUFJaUZxa0FoNVI1aUpBNVkyTDFyQlMyQ0R5ZzlYZnhiNURfQ1Z2dTdlUnhPaVg3NWo5bEJhM28zWTVsUUJEeVVUWE02c0Y1TEYwaWd0MC11U0toWnFPSkJIWFJ0NG1WTFNvbmlRRml4RTVrRzZZYXBucHlWS3ZfU2t5aVlnaFBINjltUk9aZ1RtUVp2OGl2cjVMMWwtYklH?oc=5",
-        "fonte": "FecomercioSP",
-        "data": "2026-12-21"
-      },
       {
         "titulo": "Última do ano: Bahia aprova projetos com previsão de mais de R$ 4,4 bilhões em investimentos",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeDZmUndIRXY1TW1Ga0F3X2IzSUsyN3o3WkREWkNEYWFfQjM5djRkdTRodEZCYk5nMUY2SUVHOFpBYWoyRDVydEJPNi0xRDlZaG5jYVZmRGtiZTk5NmFWUERBQXgtVHdIdG9Fb0paTk5ud1dLWFk2R1dOMU84V2dWMWNJWmRNQXhOaUFJQ252UWFRWXlkTGZzZzJGam0yOGlRZzRLcVZodlc5cGYzVTNEWTM2N0thT1lpRjlheVUyUERZdw?oc=5",
@@ -36,9 +30,15 @@ window.NEWS = {
         "data": "2026-12-18"
       },
       {
-        "titulo": "Como a Bunge sustenta a 2ª posição entre as maiores do Sul",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWjVLMkhEV2t2RlNmRWxKMGp3LW9IdC1KdFlmS000VU1mMlVDcFlkcUpYeGtMc1EyQU9WcDNpbXczV3lXM2ctRHRlTlhJMGFTV09ZN1pNUjZZclIwOG5qQkRPdGFrVFh5OVkxaVhNZzRtZUFESlBvNUJtZmhDekRLSEh2U3NKVFJqT0ZRLUxXM3dxTkJtdXlEMldwTWUyMWQxYTBIWVZJX21FQm93eTEyRnpac0E2V0x3b2RDMmdkX0ZtY19mSmptbWFGMDZNOTRudkZvc2FzZw?oc=5",
-        "fonte": "Grupo AMANHÃ",
+        "titulo": "Cidades do Paraná ganham novas fábricas com investimentos bilionários em 2026; veja onde",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGdkNkM0QVBLMjZmdlV3MjBGTmRvWXFXMmo4QWp6M01udEdZcjVzT2NhRk4zTHU4S1RGam9SbXNOVmZuaEZDYTQtb185TzUxRXJZVmJma0hlTEpic2Q5OUdxcXk0cmRXcUwzSXZpLUxRZmhqTkFMdFVaQ04xX255MDBYSnR0bTVNamRwTkpnbHpVU2tOcC1vSW53VGF1RlA0Tk93U1pEakNxRXNWdVkySEVXZW5VaGwyOENKVy1n0gHDAUFVX3lxTE5oMnpIeGlFYWJmQVZqLVJvUlVRZGFOdjdENFlPb0szdXg5bFpCRmN3RGFnT1ZxTnRlaXFXam1qR0NqWml2a2p5ajVwOHh4M2RTZUlTSF9HOUw3M19vdHVrT2l2V3UweFNUVDQzN2FUM0NYMWRrWEE1Vk1KUnBYbEFTNElxMk9aYktqVTJDeWRJTTFORTlkWEFYMmlFLVdYLV9LRmJqcjNXQ0c2R2JpclNsQjRGTkdpT0VOeDJUMjRxbW5IRQ?oc=5",
+        "fonte": "GMC Online",
+        "data": "2026-12-21"
+      },
+      {
+        "titulo": "Alta Energia mira R$3,5bi em projetos elétricos na América Latina",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQnRuY1p5N3VubnI5ZzVFZTMtbnR2VWFmVzYyQWNEQTdtdlR5b3VWVk0zM1NSWjhDMGEzb3Jqek42bVZXTWtEcENWa0Q5c2JWVFd6S3p1MjJMdE9NZHlsbFd0V0V2cGdPc2xOcE4tZ0RYSnJ3aUt4aHNKUXEyOUNaRDNQX0JLR054ekNiZFBwX3RaNENFUTB2QlM1Rk9nT1FEVUJtOWV0VnQ?oc=5",
+        "fonte": "BNamericas",
         "data": "2026-12-22"
       }
     ],
@@ -65,7 +65,7 @@ window.NEWS = {
     "bioenergia": [
       {
         "titulo": "FS dá start nas operações de nova usina em Mato Grosso com investimento de R$ 2 bi",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMmU2ME10RVFSZlM1VGYxTXNkdkswajZoMFdzUFZXZlgwUldRdEwtRy1aSlZFaUthMGVzOEsyWVlnX3dwOUs0Q25RZnZZNndJWENUZWtrbXlYS1EzdDhHbEVfTkpFQkhkTXlfX3l6S09kMEljZDh4bGNSRGpxRlkyd2Y2ck9FR2xIQ2kxMWJNeEdETTdfeHN6TVZEZEpjSHV3bDF6NzNpUnp5eXlhOXp6RWYtUQ?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGF0Q0dXZzBYaVliSS00dTNQSTJrRlNveXN6cm9pbjNEV0NTazVYRm5FYWhRaXBQYXlyQnJ1NVZlRThEUUxkSXMxdHJFRGV0aDZXRS1rT213SVNrZTMxc0E0UlhvSWc1Ym5RNzkxT1A1V2ZmTWZZVUxwT1VzLU5jRjFSVlpHZWMxSmtVUG1hWTZ6SE4xZm81dDE3aFpad0I4T1VMdHNlQXF5QWVpd2RUWjlR?oc=5",
         "fonte": "AgFeed",
         "data": "2026-12-22"
       },
@@ -104,16 +104,16 @@ window.NEWS = {
         "data": "2026-12-17"
       },
       {
-        "titulo": "Unilever investe R$ 1 bilhão em fábricas de Cuidados com a Casa no Brasil",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTmFTd1VNblVnWEU1b1J1R0dLelVSVWMxX05BUGRVcVJ2WFIwS1lPc1o3dkZjWF9KOG9BUDBsV0doTVBFZmdtSWtRcFFpNDFJNjhpT0czd2kxQlhaU1JZS0VQcTRWN2lCRXdDa2ZoZV9NWUtGdlVBTGhOQlYtR2l5SER1bmxVSjQwWmEwblBWSVZGUGtXNkpfUVM0ZHc5ZURhS256R3RYcWFENGFsWnVObVRBdw?oc=5",
-        "fonte": "SuperVarejo",
-        "data": "2026-12-21"
-      },
-      {
         "titulo": "Expansão industrial: o que novas fábricas e CDs mudam para o país",
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRXRISWwwX2FwcnJIOVljcmVUZE1SOERobHMxVG9acU9VTUk5NUc0eDV4VlRVeFVhVTNTUWVIUWZPbnQ3M0hNRXNNYmVuU01NOHFEQkhSS1ppeTFKenZVdmZIY2RDQllGSmJrS0REUDhGM2FtUTc0TnZSV0s0cjlpMHN3VV9CLTVaWnBVbC1qVlJKNDZMSmRjd1JVVUlFVVFvZWZwcFdMNTBKSnZMeVgtQ2gzVjFLenJkdW8zTExfZ0pTNkU?oc=5",
         "fonte": "CNN Brasil",
         "data": "2026-12-17"
+      },
+      {
+        "titulo": "Unilever investe R$ 1 bilhão em fábricas de Cuidados com a Casa no Brasil",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTmFTd1VNblVnWEU1b1J1R0dLelVSVWMxX05BUGRVcVJ2WFIwS1lPc1o3dkZjWF9KOG9BUDBsV0doTVBFZmdtSWtRcFFpNDFJNjhpT0czd2kxQlhaU1JZS0VQcTRWN2lCRXdDa2ZoZV9NWUtGdlVBTGhOQlYtR2l5SER1bmxVSjQwWmEwblBWSVZGUGtXNkpfUVM0ZHc5ZURhS256R3RYcWFENGFsWnVObVRBdw?oc=5",
+        "fonte": "SuperVarejo",
+        "data": "2026-12-21"
       }
     ],
     "energia-gt": [
@@ -150,9 +150,9 @@ window.NEWS = {
         "data": "2026-12-17"
       },
       {
-        "titulo": "Energia solar alcança 80 GW no Brasil; Absolar projeta queda nas instalações em 2027",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHJvYkdON0xaVjBoYXlQWUNKY2UtT1l2MjNxWi1Ba3RVT09KR0FrSnlwaFlFWFRpUy02OElZY1pOaU1OWnhKUVlFbF8tbDZ3cGVUQXNmUTRQeWtqeGFiRDZqLUJpSlpTQU95WmxXNU9UTFZzTktnZUIwU1ZlS0w0Vk8waE1rYU9qQ2V1OTZ5dTUtcmRZcTd2QldyTGRiaDFESnNLdmZRb1hyZFZSdlFHQw?oc=5",
-        "fonte": "eixos",
+        "titulo": "Energia solar bate 80 GW, com 28% de participação no País, mas ritmo de crescimento deve diminuir",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN1BVcnNwbkJsRzlMUlo3Wkd3cjFPZ0U3TWVVckh6Q2pwdWNSRE84Yjc1N0R3RndYaUZuUjc4N3ZadFI3Rk4wR3psOWhZT3V0NUd6X2FUY0hkc0dYMmpTUDUwSERJNXR6a2tpcVNXZlI1TlF4akpGb09UMGk3S19Wb21JMWtRdWFUaU9Ib0dfcDZRSWd6XzhERXUzQXRrUU45NzZtY2NZaDB3MTZwYzN3TlpEVFhzY28wR2dmTi1ZZE00TFByQVVEOXA4QdIB0AFBVV95cUxPaFNGY0YyM0ZKc3o1cEdKNXI3ZVRXRHIzOXBkc0VNTEl0Z0R4bG1GenhrVVRGZGFobzUwRy1NX05uTkFRYUtnT1NvVHpNY2drUmJqOGZpMlRXdERTNGpaLTAzT1BqbnBNWFA3QjZGUlNTU2Q2aHNLU2ptRjBCck14ZTdHM01BTC1mdzl3Q2dyS3F6Q2lfZ3dYdDZ5OWFDMkFOOVQydGRkUVRoUU0xb0lVRUVadXBfNnFpakc0b1k5SzJvS2kyZS1WQmFJNF9tYncz?oc=5",
+        "fonte": "Estadão",
         "data": "2026-12-22"
       }
     ],
@@ -172,10 +172,10 @@ window.NEWS = {
     ],
     "farma": [
       {
-        "titulo": "Soberania sanitária: longo caminho à frente",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM19ZVDRmbmljRk0zMXZiWEwzOHpiaF83dTQyeU9ZOVVhZVN3dU5xSEFuNWVyMXNpYWw4VXhYSHphNlhITGFTQXBHeWV4OUljMndmVTFoMGpHNUJPNnFFRTdxY2x2a3J3MkxEY0hkODRyc3djRGFPN292U0EzdWFKT05TRUZjd3M?oc=5",
+        "titulo": "A árdua luta pelo medicamento brasileiro",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZmh2LWFXN0VFbVExQkhvWUtsR1R3VXBGMkQ4em1ZZ1NIQ2pYTi1IYUloeXdmdnZZNXE1YTc3ZnpLY3p0Q2Y1eTZ0S0E1OGR1VDkzX2pHeklsbFg1S1BOU1h5WXR6OWpOcEFXWmdER1F3eWNZSE9RZUhXaVJfdE9VRG5KUk54eEFBRmxmS1Z2QQ?oc=5",
         "fonte": "Outras Palavras",
-        "data": "2026-12-17"
+        "data": "2026-12-22"
       },
       {
         "titulo": "Retrospectiva 2026 na saúde: os principais acontecimentos que marcaram o ano",
@@ -253,16 +253,16 @@ window.NEWS = {
     ],
     "mineracao": [
       {
-        "titulo": "MINERAIS CRÍTICOS | Projeto de R$ 10 milhões da Fundepag e do IPEN lidera seleção da Finep",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWM3dlczMGk3d25pN21ETnNsOU1YTDNmVHMyRFVlSDNmZkxHN0YyNko4YWRzb0pRcUNkeGJJMUhfZ2JUSDJVeUdPRHJkd2FuZ2Y1akJxTTdUaVZsRHc3WDh6VFQxakx2MFpKLTBKcEpNclNVZ1A3VmxSd3M1MXlvOHpwbG4xYUhtM2ZwYUNwdGFvMEpINFdZVlA3OTJLTjRDR0lzVXZCaVJKb28?oc=5",
-        "fonte": "Brasil Mineral",
-        "data": "2026-12-18"
-      },
-      {
         "titulo": "Brasil, México e Canadá planejam atuação conjunta em minerais críticos",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb01zZHNPTW1rdGhRdHY5UXRwZGJqQ2xFUUxkbVNqN1A5bEYybGJJSWtRYWRKVGQzX3VLYURGd3M4dUM5RDl1NWZtZFFFd1NRVHlDLUVzWWUtYVZNRWJ4U1k4cXRQNDhEaUFBWkVGT1g3OGgyZFZDeXJwYTFuSWZ3blJBbnFKRVdCajlmUGwxUmVDNGpYV1R5WVg0TVZNYWNpN3VMUGJacXNBSzZP?oc=5",
         "fonte": "BNamericas",
         "data": "2026-12-17"
+      },
+      {
+        "titulo": "MINERAIS CRÍTICOS | Projeto de R$ 10 milhões da Fundepag e do IPEN lidera seleção da Finep",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWM3dlczMGk3d25pN21ETnNsOU1YTDNmVHMyRFVlSDNmZkxHN0YyNko4YWRzb0pRcUNkeGJJMUhfZ2JUSDJVeUdPRHJkd2FuZ2Y1akJxTTdUaVZsRHc3WDh6VFQxakx2MFpKLTBKcEpNclNVZ1A3VmxSd3M1MXlvOHpwbG4xYUhtM2ZwYUNwdGFvMEpINFdZVlA3OTJLTjRDR0lzVXZCaVJKb28?oc=5",
+        "fonte": "Brasil Mineral",
+        "data": "2026-12-18"
       },
       {
         "titulo": "ANM e Abin assinam plano para proteger o patrimônio mineral brasileiro",
@@ -273,16 +273,16 @@ window.NEWS = {
     ],
     "papel-celulose": [
       {
-        "titulo": "Menos investimento, mais caixa: por que a dívida da Suzano pode cair R$ 8,5 bilhões",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUUyVm5NOTNDWmVXdU5FVXc3QURuZGgtSFRQRmc2Q2JDN0FPQUNlRmtuaEdoclY5ZFZaRmtMSFBPOEJ3RUVwUXF2UjdvLXdXSW5hX3lodk05Tkd2T1RaaEJqa0dlM2tYYzhsaXY0RWk3eHJjM3cxLVVSTVF3d2tMWmxqLUowZ2pIYlBWQ2c2aVBqMjJ4UnpCMXRDYnZnNzlTcmRxUTR3?oc=5",
-        "fonte": "Exame",
-        "data": "2026-12-19"
-      },
-      {
         "titulo": "Suzano Reduz Investimento para R$10 Bi em 2027",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXRPNVJFTThONFh1OE4xa01VZU1XazBZZGpMSXRPYTdFR0p5Ul93Snd2THRLS3J2T3hFUkJTby0zM3I1MG5LVG4xTjFhaG9mVklQV0xNSWdublFTeWdXSTRuaDl2VmIxeDU2VHFwMl9iNG83c2NKMEd5RkhBMnQwR0JncC1NWUU4TjZBQU5vbHNQUQ?oc=5",
         "fonte": "Forbes Brasil",
         "data": "2026-12-18"
+      },
+      {
+        "titulo": "Menos investimento, mais caixa: por que a dívida da Suzano pode cair R$ 8,5 bilhões",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUUyVm5NOTNDWmVXdU5FVXc3QURuZGgtSFRQRmc2Q2JDN0FPQUNlRmtuaEdoclY5ZFZaRmtMSFBPOEJ3RUVwUXF2UjdvLXdXSW5hX3lodk05Tkd2T1RaaEJqa0dlM2tYYzhsaXY0RWk3eHJjM3cxLVVSTVF3d2tMWmxqLUowZ2pIYlBWQ2c2aVBqMjJ4UnpCMXRDYnZnNzlTcmRxUTR3?oc=5",
+        "fonte": "Exame",
+        "data": "2026-12-19"
       },
       {
         "titulo": "Suzano (SUZB3) prevê investimentos de R$ 10 bilhões em 2027, queda de 11,5% em relação a 2026",
@@ -294,6 +294,12 @@ window.NEWS = {
     "quimica": [],
     "saneamento": [
       {
+        "titulo": "Brasil tem fila bilionária de concessões em 2027, mas regras, juros e impasses podem travar o ritmo",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcHg3X1E5Q2Q1eFl1eXU3YlJGMTdOV3QwY2FEX25FNk5NUjJYSUtKanQwUXo3aUMycHJCRjhXUl9sRDlGc0FjaWFXOXpxendWR3FXaVY4alp0cThTNWhrc2ZCbEozTTlwZTFnZU84SUc5cnQ2b0JsTlhST2JldWxPM0xZOFI0ZGlYSUxXWUFWVjVCQ3Q4ZGY4Q3Mzb0RTczlWVHd6Mlloa183dkxYZFJjcUp6UFJvcVN5SXdvaEdCRm5iejU4VEFiNE53?oc=5",
+        "fonte": "NeoFeed",
+        "data": "2026-12-22"
+      },
+      {
         "titulo": "Saneamento tem R$ 57,6 bilhões em novos projetos e atrai mais investidores",
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaUVlQUxlS0VSeE5lT0J6ZFlXa2FJU1JLUWxaNU1pYlA5cXlZdWE2RzdlMmJtNWhYLWJpYVFHcHVOR0hTLUllZUx1RW5YLU55d1planIwRUJHY0RrMGpkY2ZlZHJFdTQ3ZXR3N3FIcm50dkppY0FBLW5XeFdIU1M5eUJfdlpjWTh6a0JzXzA2VEluWC1mYS1oOEtzdzNVYUVPOFJtaWtvQmJfTEZXZ0Nzd1E4NXk1WWhMMWc?oc=5",
         "fonte": "brazileconomy.com.br",
@@ -304,12 +310,6 @@ window.NEWS = {
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLTVWNkhsYVpDVzZYZzFNaGp3blNkMlZwZ1ljZk42MlZtTlR3R2NBY0tFbEowcW9YX095MGRWbnF2eXcxUFcxTFh6bjdHVHNvNFVSU1hXZy1Dc2JSTVdTaFFpZGVkMUJkdUxXeUtjQlFkYks3a3E4ZkdzOVNtNDVxcWRGWlNOZHRORHctNFdrV1E2T3NZaEp5R203UEpEY20talFlYWtKcUtxS3BuVDVEZkFOUkVMVG5PcTlqSlFR?oc=5",
         "fonte": "BNamericas",
         "data": "2026-12-17"
-      },
-      {
-        "titulo": "Brasil tem fila bilionária de concessões em 2027, mas regras, juros e impasses podem travar o ritmo",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcHg3X1E5Q2Q1eFl1eXU3YlJGMTdOV3QwY2FEX25FNk5NUjJYSUtKanQwUXo3aUMycHJCRjhXUl9sRDlGc0FjaWFXOXpxendWR3FXaVY4alp0cThTNWhrc2ZCbEozTTlwZTFnZU84SUc5cnQ2b0JsTlhST2JldWxPM0xZOFI0ZGlYSUxXWUFWVjVCQ3Q4ZGY4Q3Mzb0RTczlWVHd6Mlloa183dkxYZFJjcUp6UFJvcVN5SXdvaEdCRm5iejU4VEFiNE53?oc=5",
-        "fonte": "NeoFeed",
-        "data": "2026-12-22"
       }
     ],
     "siderurgia": [],
