@@ -1,12 +1,12 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-24T16:12:25+00:00",
+  "atualizadoEm": "2026-12-24T21:52:34+00:00",
   "itens": {
     "agronegocio": [
       {
-        "titulo": "O agronegócio não pode ser o vilão da conta que o Brasil não consegue fechar",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQemNnQmU3R0JJV3FxY3JWRmdNeFZSMkFmRDExd0Qydjc4UUJHN3MwRVBsWFFIdmhPWFZFZGRLS3l1dEZTcFBoNEV5MzB5SDNBMUJ1ejgyb3dUbXB0Z0w3UmFPRkwybkxKRzM5eWx4UG9mN2JoVGVmczRjZGI5NzY5X0JUeTZ0Z29Sc2VNOVg3c0lQMkN5bXVXY3E1eFYwNW1wejVHcVZ3?oc=5",
-        "fonte": "faespsenar.com.br",
+        "titulo": "Agronegócio não pode pagar a conta fiscal do Brasil",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbmJON242b1lvQ09uTzBMRDBiX09qUVEzdFdRYm9TdjQzeGRoRTBGR3ZWODB3Qlh6RXRPUjVQanpoYjh3RHk5NXNYS19UbTZncGgxRmotUnFzR0ZZek1VVTFRZUJ0QTdUUWVhY2FvSFpfZHdwaFZfS2piT2ZVVlFEdnpRX0NRSk5ZYVVPN2JZNTR4TGdTdWcwdWltek9KSXAzb3Y4Y3dPQ05WVlJEd2N6TUVBVHJ1SXNKdmF0YTE5U25ZbGs?oc=5",
+        "fonte": "Agrolink",
         "data": "2026-12-17"
       },
       {
@@ -84,10 +84,10 @@ window.NEWS = {
     ],
     "cimento": [
       {
-        "titulo": "Mercúrio no cimento: projeto na USP busca reduzir emissões e CO₂",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95OElGUGlncllzS2xxWEZ3LTV2cTZjbnNuZ0xXeFN6cHFsQTl0RW9RZFkwMFJ6enZqNlJQbGloYVhXTlN1MGJOOEJ4UF82ZkJwcXhuSDdsa2l4dTY2emtrN2gtSkRheUNTdzhvM3F2NlJnVHJMMmc?oc=5",
-        "fonte": "Agenda do Poder",
-        "data": "2026-12-22"
+        "titulo": "Com a aceleração dos investimentos públicos a partir de 2027, quais grupos de ações relacionados ao setor de materiais se beneficiarão?",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaG1aV1lBcmhqSEtGdVhHZ0hKSW02Qzg1WGJoMi12YTI1NlVBYzZrclZINFlWMGZ0X1JYRFlUMFZLNUlfWkJmaEdJX0QxZWFwM0JpR3lZdXc1NGZNZTRpVmdBYWZBNDdWdFV2b0tDY1lWbEt4cHhoU3Y4a3pzaXcwb3E3NFpPaVN1UDd0LWJtYlZSY0NGdkE?oc=5",
+        "fonte": "Vietnam.vn",
+        "data": "2026-12-24"
       },
       {
         "titulo": "Ouro de concreto: a aposta egípcia para erguer Gaza entre escombros e burocracias",
@@ -110,10 +110,10 @@ window.NEWS = {
         "data": "2026-12-21"
       },
       {
-        "titulo": "Expansão industrial: o que novas fábricas e CDs mudam para o país",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRXRISWwwX2FwcnJIOVljcmVUZE1SOERobHMxVG9acU9VTUk5NUc0eDV4VlRVeFVhVTNTUWVIUWZPbnQ3M0hNRXNNYmVuU01NOHFEQkhSS1ppeTFKenZVdmZIY2RDQllGSmJrS0REUDhGM2FtUTc0TnZSV0s0cjlpMHN3VV9CLTVaWnBVbC1qVlJKNDZMSmRjd1JVVUlFVVFvZWZwcFdMNTBKSnZMeVgtQ2gzVjFLenJkdW8zTExfZ0pTNkU?oc=5",
-        "fonte": "CNN Brasil",
-        "data": "2026-12-17"
+        "titulo": "Luciano Hang mostra bastidores da operação logística da Havan que percorre o Brasil com mil motoristas: \"Crescendo com qualidade\"",
+        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNXhkTGM0WXRWbEVEN05VdmJhUHNmenBfLU1GeTI3bXVmX2g2bWtCZVdqTUswdFlSRjM0UHcxMTJzOHVuM3dyWWpZSXV1SldEM0FOM2NUTlFnckliaHlxcTltWE0yVkF0d0ZXQkluc01zQVdwNmZ3TWxKX2c5Qnk5Yms0MlhsNXk4MkMtS1VMaVlRXy1mcUdkSXVmVUdHNFFjelhHSXRUcUowY0xiZ0c2bVhTbEhyaFV0LVdiUjR6NVNpLVdSWVB6RXZBZm16eEVjdEpsZ1ZqWDQxdzVTaEVZVHNzeFlYcko3ekwyMzlQLURZTnZHLXc?oc=5",
+        "fonte": "NSC Total",
+        "data": "2026-12-23"
       }
     ],
     "energia-gt": [
@@ -130,10 +130,10 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "SDE discute novos investimentos em energia renovável na Bahia com a CGN Brazil Energy",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcHdGdk9aVEFsSU1TWnB5TzJtcERhRWU0eWlGMnlSU2hFeWpHcUpCNlJjXzhEbm5ZNG9DdjUtZ0NrRzV0NmU1Z25FNlNlMEJVRXVhTTZmNUNwLTNqUUtTNHFKVkR2N3E5V202a0xlRU9rVEFYdFR5bzlYaUswMkZoUkQ5SVNhTzcwRElBNngtMWNJOTdJNjF5WU8zMHAxMWllTFVoeWZMVENxWkNKdXFqOXpLTGtILUY3OVBFU1AzbUZCdUU?oc=5",
-        "fonte": "ba.gov.br",
-        "data": "2026-12-18"
+        "titulo": "Cortes na geração de energia renovável travam novos investimentos no Brasil, diz Camila Ramos, CEO da CELA",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM2drVEJWak9Ha20wZzV1TXloVVhFVlR3bXYxd1NsdTFobzlkUE9ENTBtQUdtZGlsSVRMMlFRU3VUdWtGaFBWMUJWaFhfV3JPLUlhQld6bG5tYlhBbWlNaXYyaUhpQkFzeGwxN3FXQkhPblpHaDR3b0ZHSjQ1OEFiNkVyeXEyZnBNTldzenJxQzRGbWpESEl5bjNEVWxiYVpuR3k3V2tLR0l4blFRdkczdXZTdE1NSTgyanBzcE5jLTRielhaMnFkaVlPQ1AzYzgtWXlwVjNLWmRBLURoQWl0OVd2VjVoVnc0LWZTVXR2Y1Z4UQ?oc=5",
+        "fonte": "Times Brasil | CNBC",
+        "data": "2026-12-23"
       }
     ],
     "solar": [
@@ -144,15 +144,15 @@ window.NEWS = {
         "data": "2026-12-18"
       },
       {
-        "titulo": "Mais que energia: eletricidade conecta pessoas ao futuro",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1VjR0tKcWlreEtwN2ItUHBXdE9zdklEVXlTSzdsak1pNTk5WkR6My1xcjNkbjNIbGlqWlFYRzctbzlOb0VockJ6WHlLSTJlbE44ZVdqQmlqOUlUWGFlSko2Zl92R1NnM0tvaGxrWHA1WDFGTWZUU0pYODE0dTAxOWZLMWE1cS1Sc2prRXkwUUExWEpV?oc=5",
-        "fonte": "As Nações Unidas no Brasil",
-        "data": "2026-12-17"
-      },
-      {
         "titulo": "Energia solar alcança 80 GW no Brasil; Absolar projeta queda nas instalações em 2027",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHJvYkdON0xaVjBoYXlQWUNKY2UtT1l2MjNxWi1Ba3RVT09KR0FrSnlwaFlFWFRpUy02OElZY1pOaU1OWnhKUVlFbF8tbDZ3cGVUQXNmUTRQeWtqeGFiRDZqLUJpSlpTQU95WmxXNU9UTFZzTktnZUIwU1ZlS0w0Vk8waE1rYU9qQ2V1OTZ5dTUtcmRZcTd2QldyTGRiaDFESnNLdmZRb1hyZFZSdlFHQw?oc=5",
         "fonte": "eixos",
+        "data": "2026-12-22"
+      },
+      {
+        "titulo": "Energia solar bate 80 GW, com 28% de participação no País, mas ritmo de crescimento deve diminuir",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN1BVcnNwbkJsRzlMUlo3Wkd3cjFPZ0U3TWVVckh6Q2pwdWNSRE84Yjc1N0R3RndYaUZuUjc4N3ZadFI3Rk4wR3psOWhZT3V0NUd6X2FUY0hkc0dYMmpTUDUwSERJNXR6a2tpcVNXZlI1TlF4akpGb09UMGk3S19Wb21JMWtRdWFUaU9Ib0dfcDZRSWd6XzhERXUzQXRrUU45NzZtY2NZaDB3MTZwYzN3TlpEVFhzY28wR2dmTi1ZZE00TFByQVVEOXA4QdIB0AFBVV95cUxPaFNGY0YyM0ZKc3o1cEdKNXI3ZVRXRHIzOXBkc0VNTEl0Z0R4bG1GenhrVVRGZGFobzUwRy1NX05uTkFRYUtnT1NvVHpNY2drUmJqOGZpMlRXdERTNGpaLTAzT1BqbnBNWFA3QjZGUlNTU2Q2aHNLU2ptRjBCck14ZTdHM01BTC1mdzl3Q2dyS3F6Q2lfZ3dYdDZ5OWFDMkFOOVQydGRkUVRoUU0xb0lVRUVadXBfNnFpakc0b1k5SzJvS2kyZS1WQmFJNF9tYncz?oc=5",
+        "fonte": "Estadão",
         "data": "2026-12-22"
       }
     ],
@@ -245,10 +245,10 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "Luperi: Se o problema é oferta, por que desestimular investimento?",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXlabXYyWXpnZkhKVDVfei02MUViRHRUeGJLdGlVMnN0QVhLQVRWMmFDOUlYQjc1bE1NOHMtdHc2U0NyeHlkYWRyRTh3Uldub213VnlhZVhIQ0VWR1ZWcDRiTk8wUmFiMjVPMFhubi1HeWdxNHRFYkdBTzNvU0h3aFB2amIxalZ0MW5jMHlYaTdsbGhsNWZVeEpxMjFLdw?oc=5",
-        "fonte": "Jornal GGN",
-        "data": "2026-12-24"
+        "titulo": "Juros altos: alternativas de crédito do BNDES para pequena e média empresa",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ1ljN2UyME8wMUlZaEZSNXNZWjAyYlVpOUZfM2YyVUtSTFJqbnM0cHRTMGt0M2hfMzFaM3dQX29aSTYwTThGVTF6bTlfaHBuR0puTGdIQjM3Z1lzYVJDV1RVZHZmc2Z6MlFWWElHR2ZjQ2p3LW51MTNOb2FSTjdIb0ExOXI5b1hHZEhhT1pMT1pEVWItcHdNY0RhS1Z4NGRISkp1bWlWY0p3dlhqNDB2OWt2cXo3M0RET0tZVmd4WEM3RHNYdU1mQ0pGRm83SG1VWWc?oc=5",
+        "fonte": "SBT News",
+        "data": "2026-12-18"
       }
     ],
     "mineracao": [
@@ -259,16 +259,16 @@ window.NEWS = {
         "data": "2026-12-23"
       },
       {
-        "titulo": "ANM e Abin assinam plano para proteger o patrimônio mineral brasileiro",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUzdQUjJxbmVMMjk3U01aS2JwUGpISHZVUUVYRzFJQ2hLVXpGRmRlRjh4MXlMWTc5MFk3SjZtS3lFZUhybXVBVFg3cktnbmh2VXpnSXJ6b2MxNU5KVWUxZjRyelJFa3RhM3JoSnY2VEtmXzZDUkVYT1J3aXRLa2dfYll6MzNtbjJXV01DX0xOTkktY1YyMzVFV0RIMGRRb3JkN05oelBKUW93ZFdvamp2djNYV0EyaTg?oc=5",
-        "fonte": "Agência Gov",
-        "data": "2026-12-17"
-      },
-      {
         "titulo": "Serviço de inteligência brasileiro passará a monitorar operações com minerais críticos",
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2xzRUkyaGlRekdYYXYxTXVwZkVoQkJ2Z1EtTUE5cUo0WEdSbXBMSGdWeHAwNzktNXBheUtBUEl1RXk0R3VUUDk1TlFlS2IzZW03OENOUTJSWTZ2SXM2Njk3bm9wdURxaU9rbGNXUjd6SGZPQXIyeGlmejZBd0ZuVDhpbDRzcHgyeGttYjh4MV9sS2l0WTdLYllKTkk2dUQwNjNqM21nNmFjMXkteHgxQzdYV0c0Z0E2a2RHbUItZGI3Skk?oc=5",
         "fonte": "BNamericas",
         "data": "2026-12-23"
+      },
+      {
+        "titulo": "O que é ‘lítio verde’. E por que ele afeta uma comunidade em Minas",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzJvd2RUYTQ1aEptektvMjdybS1qNXo3Z1pxVFF4Nmd6TF9RTnBBZVM1SVBZdXRZUnJWYTFtT2puNFNtMzkzZlZmX3lzUFlJMjRRUUJudUVXbkZteVpIQk9maUVoMjQ1QmpRMWtlTGFnUFJfSnBybWxZOUtmb3ZUSVA1Q1h5M09hdGhZT290c0dfdG43a0tsWm5n?oc=5",
+        "fonte": "Nexo Jornal",
+        "data": "2026-12-20"
       }
     ],
     "papel-celulose": [
@@ -307,16 +307,16 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "Saneamento tem R$ 57,6 bilhões em novos projetos e atrai mais investidores",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaUVlQUxlS0VSeE5lT0J6ZFlXa2FJU1JLUWxaNU1pYlA5cXlZdWE2RzdlMmJtNWhYLWJpYVFHcHVOR0hTLUllZUx1RW5YLU55d1planIwRUJHY0RrMGpkY2ZlZHJFdTQ3ZXR3N3FIcm50dkppY0FBLW5XeFdIU1M5eUJfdlpjWTh6a0JzXzA2VEluWC1mYS1oOEtzdzNVYUVPOFJtaWtvQmJfTEZXZ0Nzd1E4NXk1WWhMMWc?oc=5",
-        "fonte": "brazileconomy.com.br",
-        "data": "2026-12-17"
-      },
-      {
         "titulo": "Setorial Setor Elétrico e Saneamento | Dezembro de 2026",
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMnVrdDRKRmJPaXpyOWpSZ1h0T0pwSUxpb1J1ZDlQemhXY0ZvaTRPeTdiajAyY01GNmxjc0xOOEpwOGVzTnp2ZlZpNG96YXFWdXRzRndkSHdkeXFUUFJIbkxUY2Q5dHRSVDBZaE5CTGxuTTdlc09rb0ZrVWpXTk12d3JxR25qWHNsc2pkYkZFRmQ?oc=5",
         "fonte": "InvesTalk",
         "data": "2026-12-18"
+      },
+      {
+        "titulo": "Disputa judicial impede nova concessionária de assumir saneamento em Andradas, MG",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNzB5ckpBSVFRa2FySnM3S1BYem9MVmRNRmtqckYwWm5wdVNPOVVDWXVidU9pRW9yVGF5QmxCR1NWSEJlcXRvQ0dEb2xRblBCTkRscUtNdXRnLTRGY0ZBLVlJbTJvOUo1cG5rU1FYcTU3TElDZWNjMzFLUjZ1TjhHRzBtdnU0WkpCQkQ2cTl3RjVsTFlNZ3Z2U3ExdFptTEVKOFQwcHpoRWplSVF3QUxYS0xWRXViSkFDazZ4SG56NHZvVWhTdTlsVWlVMjFONVdrSERaVUhkNFlsUdIB6AFBVV95cUxPWGpuWXJaa0FfOVUzSUpKX1ZWNnprM1NRYzc4Tlk2YjM4d3d6VjBsdHYxbzVmYWRONzVRNDhWaW5OT0J4bER3QWF6am9QZkVTelo0a0FyeVZyZ20zamJCTUd1Yzc2alVueE5lWTYtZkhLSWhQSjR2aVNMSU16eUF3b0VuQWZXeU9OLWljM2haek9WN3V1bUZ0S2M3bzdsdENPa2xYQU05WXBFX2JVNjNMdHZITXJ3N0hLdTlLenJMYUluVXBiVGtxcWRlMDJYYVExS3hFQWNSQlZndHE5VEYwVkNPdHg2aEst?oc=5",
+        "fonte": "G1",
+        "data": "2026-12-23"
       }
     ],
     "siderurgia": [],
