@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-23T21:51:36+00:00",
+  "atualizadoEm": "2026-12-24T02:18:23+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -118,16 +118,16 @@ window.NEWS = {
         "data": "2026-12-17"
       },
       {
-        "titulo": "SDE discute novos investimentos em energia renovável na Bahia com a CGN Brazil Energy",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcHdGdk9aVEFsSU1TWnB5TzJtcERhRWU0eWlGMnlSU2hFeWpHcUpCNlJjXzhEbm5ZNG9DdjUtZ0NrRzV0NmU1Z25FNlNlMEJVRXVhTTZmNUNwLTNqUUtTNHFKVkR2N3E5V202a0xlRU9rVEFYdFR5bzlYaUswMkZoUkQ5SVNhTzcwRElBNngtMWNJOTdJNjF5WU8zMHAxMWllTFVoeWZMVENxWkNKdXFqOXpLTGtILUY3OVBFU1AzbUZCdUU?oc=5",
-        "fonte": "ba.gov.br",
-        "data": "2026-12-18"
-      },
-      {
         "titulo": "Brasil tem fila bilionária de concessões em 2027, mas regras, juros e impasses podem travar o ritmo",
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcHg3X1E5Q2Q1eFl1eXU3YlJGMTdOV3QwY2FEX25FNk5NUjJYSUtKanQwUXo3aUMycHJCRjhXUl9sRDlGc0FjaWFXOXpxendWR3FXaVY4alp0cThTNWhrc2ZCbEozTTlwZTFnZU84SUc5cnQ2b0JsTlhST2JldWxPM0xZOFI0ZGlYSUxXWUFWVjVCQ3Q4ZGY4Q3Mzb0RTczlWVHd6Mlloa183dkxYZFJjcUp6UFJvcVN5SXdvaEdCRm5iejU4VEFiNE53?oc=5",
         "fonte": "NeoFeed",
         "data": "2026-12-22"
+      },
+      {
+        "titulo": "SDE discute novos investimentos em energia renovável na Bahia com a CGN Brazil Energy",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcHdGdk9aVEFsSU1TWnB5TzJtcERhRWU0eWlGMnlSU2hFeWpHcUpCNlJjXzhEbm5ZNG9DdjUtZ0NrRzV0NmU1Z25FNlNlMEJVRXVhTTZmNUNwLTNqUUtTNHFKVkR2N3E5V202a0xlRU9rVEFYdFR5bzlYaUswMkZoUkQ5SVNhTzcwRElBNngtMWNJOTdJNjF5WU8zMHAxMWllTFVoeWZMVENxWkNKdXFqOXpLTGtILUY3OVBFU1AzbUZCdUU?oc=5",
+        "fonte": "ba.gov.br",
+        "data": "2026-12-18"
       }
     ],
     "solar": [
@@ -144,9 +144,9 @@ window.NEWS = {
         "data": "2026-12-17"
       },
       {
-        "titulo": "Energia solar bate 80 GW, com 28% de participação no País, mas ritmo de crescimento deve diminuir",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN1BVcnNwbkJsRzlMUlo3Wkd3cjFPZ0U3TWVVckh6Q2pwdWNSRE84Yjc1N0R3RndYaUZuUjc4N3ZadFI3Rk4wR3psOWhZT3V0NUd6X2FUY0hkc0dYMmpTUDUwSERJNXR6a2tpcVNXZlI1TlF4akpGb09UMGk3S19Wb21JMWtRdWFUaU9Ib0dfcDZRSWd6XzhERXUzQXRrUU45NzZtY2NZaDB3MTZwYzN3TlpEVFhzY28wR2dmTi1ZZE00TFByQVVEOXA4QdIB0AFBVV95cUxPaFNGY0YyM0ZKc3o1cEdKNXI3ZVRXRHIzOXBkc0VNTEl0Z0R4bG1GenhrVVRGZGFobzUwRy1NX05uTkFRYUtnT1NvVHpNY2drUmJqOGZpMlRXdERTNGpaLTAzT1BqbnBNWFA3QjZGUlNTU2Q2aHNLU2ptRjBCck14ZTdHM01BTC1mdzl3Q2dyS3F6Q2lfZ3dYdDZ5OWFDMkFOOVQydGRkUVRoUU0xb0lVRUVadXBfNnFpakc0b1k5SzJvS2kyZS1WQmFJNF9tYncz?oc=5",
-        "fonte": "Estadão",
+        "titulo": "Energia solar alcança 80 GW no Brasil; Absolar projeta queda nas instalações em 2027",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHJvYkdON0xaVjBoYXlQWUNKY2UtT1l2MjNxWi1Ba3RVT09KR0FrSnlwaFlFWFRpUy02OElZY1pOaU1OWnhKUVlFbF8tbDZ3cGVUQXNmUTRQeWtqeGFiRDZqLUJpSlpTQU95WmxXNU9UTFZzTktnZUIwU1ZlS0w0Vk8waE1rYU9qQ2V1OTZ5dTUtcmRZcTd2QldyTGRiaDFESnNLdmZRb1hyZFZSdlFHQw?oc=5",
+        "fonte": "eixos",
         "data": "2026-12-22"
       }
     ],
@@ -239,16 +239,16 @@ window.NEWS = {
         "data": "2026-12-21"
       },
       {
-        "titulo": "Juros elevados fazem empresas repensarem compra de máquinas e equipamentos",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYXVyendVSW5zQnY1SEpscVFsMVZ2bUJVaFl4SGhRRWx1cUw0amtxdHlzdU1pbDBGVzhzNGNHcC0tMVVFOEV2UXRvWC1sZUNScUNqMTNtVU0wYW05ampQVUZwRm81N0VFaG4zT3RuODJXcDVKUWRWT1daWWppNWViRVJGWFdBdE16UVl1bV93eVp5cVVnVVVzc2JQbnJNNDRaejRnMW1nUlpuMG1IcktDMThvT1J4WUx5WmxyZjZVZmVDRHVKYmpkSk5nSUlNczVYaFg4?oc=5",
-        "fonte": "Correio dos Municípios",
-        "data": "2026-12-17"
-      },
-      {
         "titulo": "Sucateado desde 2015, Brasil deve ter 'mera recuperação' no setor de máquinas em 2027",
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zcDF0QmZPYVpuRURqSDZJc0k2bDNwRFp2b1dlQ0pEVFFXNW1kbHpibDQ2SWs1QTRuTGhHc3RJSHFCMEJWYTBkQ3pncEZ5cFlMMFBMbFpWcFZOUTFfTWc?oc=5",
         "fonte": "Exame",
         "data": "2026-12-22"
+      },
+      {
+        "titulo": "Juros altos: alternativas de crédito do BNDES para pequena e média empresa",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ1ljN2UyME8wMUlZaEZSNXNZWjAyYlVpOUZfM2YyVUtSTFJqbnM0cHRTMGt0M2hfMzFaM3dQX29aSTYwTThGVTF6bTlfaHBuR0puTGdIQjM3Z1lzYVJDV1RVZHZmc2Z6MlFWWElHR2ZjQ2p3LW51MTNOb2FSTjdIb0ExOXI5b1hHZEhhT1pMT1pEVWItcHdNY0RhS1Z4NGRISkp1bWlWY0p3dlhqNDB2OWt2cXo3M0RET0tZVmd4WEM3RHNYdU1mQ0pGRm83SG1VWWc?oc=5",
+        "fonte": "SBT News",
+        "data": "2026-12-18"
       }
     ],
     "mineracao": [
