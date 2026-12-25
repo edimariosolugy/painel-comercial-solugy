@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-25T02:14:19+00:00",
+  "atualizadoEm": "2026-12-25T16:19:59+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -10,10 +10,10 @@ window.NEWS = {
         "data": "2026-12-23"
       },
       {
-        "titulo": "PT, o exterminador do futuro do Brasil?",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOckdVMjNFM2JIWm91SlRDOUJfSkVMVGhHUVRmNjU4dTdBY2tDTFNLS0J0bmRva29leWdRWlNDVG1KUGVTcUxRQUtwT2RBZm1uUW9KNDl0Z2pnVE9kaEVDMEVzLWx5VTE3SzRBV0twMldNeDFPNXFHeHNQdW9fMVEyZkxyQkhacUw3?oc=5",
-        "fonte": "brasilagro.com.br",
-        "data": "2026-12-18"
+        "titulo": "Anuário do Agronegócio Brasileiro revela o que move a produção agropecuária em cada estado",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd1hqT2U0eWdwcm9RZzdIWmYxV1YyZEMtWkUtQURGTHJuWnU0UmJqLUdkRGlySEpOaFhJVkdtdTd0SmxWaFk4YUZXY1JxUWptdFNTdUQxbGhRSGhlQzdiQWNrTi0zcEdlcWRRT3hRTjBGRlM3eHQ3QkxZWDVoS2FOX3hER3ZBYlJ2WS1WVTF2N21ibFZ4NDQ2Y2lhLXNzUnpEdFZVV29NRkdISnY1SW1MOE9OSHg5OGMwSkZiQnV3?oc=5",
+        "fonte": "O Presente Rural",
+        "data": "2026-12-23"
       },
       {
         "titulo": "Menos investimento, mais caixa: por que a dívida da Suzano pode cair R$ 8,5 bilhões",
@@ -24,14 +24,8 @@ window.NEWS = {
     ],
     "alimentos-bebidas": [
       {
-        "titulo": "Portugal quer ampliar presença de empresas brasileiras na Europa",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUUFJaUZxa0FoNVI1aUpBNVkyTDFyQlMyQ0R5ZzlYZnhiNURfQ1Z2dTdlUnhPaVg3NWo5bEJhM28zWTVsUUJEeVVUWE02c0Y1TEYwaWd0MC11U0toWnFPSkJIWFJ0NG1WTFNvbmlRRml4RTVrRzZZYXBucHlWS3ZfU2t5aVlnaFBINjltUk9aZ1RtUVp2OGl2cjVMMWwtYklH?oc=5",
-        "fonte": "FecomercioSP",
-        "data": "2026-12-21"
-      },
-      {
-        "titulo": "Bahia aprova projetos com previsão de mais de R$ 4,4 bilhões em investimentos",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTXFRNlNVWnE2WkthS1BmalFiZXFIazljTXNyS2xRZEQ4UkpkQk12RFBwbzhjRFhRX3VEZzNMM1R3dk9wcWN3VXJ4OFU5NXZ5MU1wQ1lVX2NxYV9aWnplOEJUZWU3XzFNTmhwM09ERHUwQlpjZjdGRzh0a1A0NnMyVVRmNnZSTzA4bWFFUTV2dmtyUkFTMkpLR2w4V1FCUFQ0emVXTEpzYnVFRWJVTG1veHBxUGFvUDhaLXBvNm9GbDJGUW12VVY2dHFkenI?oc=5",
+        "titulo": "Última do ano: Bahia aprova projetos com previsão de mais de R$ 4,4 bilhões em investimentos",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeDZmUndIRXY1TW1Ga0F3X2IzSUsyN3o3WkREWkNEYWFfQjM5djRkdTRodEZCYk5nMUY2SUVHOFpBYWoyRDVydEJPNi0xRDlZaG5jYVZmRGtiZTk5NmFWUERBQXgtVHdIdG9Fb0paTk5ud1dLWFk2R1dOMU84V2dWMWNJWmRNQXhOaUFJQ252UWFRWXlkTGZzZzJGam0yOGlRZzRLcVZodlc5cGYzVTNEWTM2N0thT1lpRjlheVUyUERZdw?oc=5",
         "fonte": "ba.gov.br",
         "data": "2026-12-18"
       },
@@ -39,6 +33,12 @@ window.NEWS = {
         "titulo": "Forbes Agro100 2026: Veja Quais São As Maiores do Agro",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVHBPMHM3U0xLdUE3cUpsdWJUTENGZGhKNEJRNFZxR0NqUDF3UWpqMld1REhWeTZqTnNIYmRRMkJaWEVBYnlPaGpMMHhzVlBMR0lLeVg4ZXA5U2VXWTZfMU5kYXpVUGRrekJPZm91ZUJqajc1QXAtQWZ6bVNDa29yVzh5S2dNRGZKQkhpc1luWnlIWXZYcFVldA?oc=5",
         "fonte": "Forbes Brasil",
+        "data": "2026-12-23"
+      },
+      {
+        "titulo": "A Secretaria de Turismo e Cultura de Nova Petrópolis abriu as inscrições para empresas interessadas em comercializar alimentos e bebidas, com estrutura própria, no Ninho das Águias. As atividades ocorrem nos finais de semana e datas específicas dos m",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WbndMaVpqYjE0NDNIYml1S180LTcwTTZHMk9uMGRZMVdaSXFiaUsyQi1RTWxuSzBJc281TENnSmdvSk5ILWFmRU4tSWRZWGEwYWc?oc=5",
+        "fonte": "Instagram",
         "data": "2026-12-23"
       }
     ],
@@ -50,16 +50,16 @@ window.NEWS = {
         "data": "2026-12-21"
       },
       {
-        "titulo": "2026 foi de transformação acelerada da indústria automotiva",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNR1pybXE1OE1XNGZHbllkelllQWo1Z2tOZjJMTGxUazZ5NFotb3JGMHVaM2lqV3ExSnRWbmtkS3d4YUROSWxzNW9kVC1HMncydnJWaTVVeENJZmdURGlpQm1WLW82TDk0SHoxQzdUTTFzeFg5N0dKcHVzM0F0bVZqRkE4SnVlckZIN0M5S3hJWl81YTJfeEdxSV9Ka1BCeU42ZVhtMXRoNNIBrAFBVV95cUxQOFNuSk9GcXlOdUFJYnliMU9aNHZabENZVTJ4ellXTnJRUFNVOTg0bld4UzZOY3lHUlQ5c0RxOGlScnVsZE9rQWZINld6YkZPX3VGNjA5S2I0R080RnQ1U1lwcFNYU1FHUzVsVEZ1dXhfSXBUOFRQU2lfY0JvaXlodjM4eHV2TDlpRjRQX21BWVc4bXVMWnJVdjljSE9Sa0xRSFl6YkFvWnVIblFZ?oc=5",
-        "fonte": "AutoIndústria",
-        "data": "2026-12-18"
-      },
-      {
         "titulo": "GM compra Polo Automotivo de Horizonte e investe mais de R$ 1 bilhão no Ceará",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2IxVU4xb280TFZiR1pZX1dOOWg2bHVlWjlxd1RBY2lBdlNZYUd4bEZOVGstVVQzb3RjUkZOT0JBM2FDWGRvamhuY0RYUmdhc3FwR19ySjY2eGRYZGJqamc2ZHJkbVU0N3RBUUpBRFdhVlFWcklKLWRhLTE1alFTQ1NUZU5DZHl1Z2R5U2tzWE9vTUZrTG8xbzhmNXRBOUFyY2xQWHJWV0NYNFdTY19idWh5WlVjN0pXZ0N4eGtnMjNLUWphMmtDa1h3TVlFRFNKQVVzWi1R?oc=5",
         "fonte": "Diário do Nordeste",
         "data": "2026-12-18"
+      },
+      {
+        "titulo": "GM compra fábrica no Ceará e anuncia investimento de R$ 1,4 bilhão",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSUdzaTNSeGE5YzM5SXpYTDQ2V2lhVEliME94VnMxQ1h1bkMxdkpQekd4Y1BpSV9aQmFFRnR0a3JWbXFmc0JmdHVDeGFmZnNqVTFXTllKcGljS1VQejF2dm1WRmNWVV9WZm96RHdINmtyMmpWeWhDX3NfVDExZUNzY2l3aHM2bmtKbXhuRkNDSDVQdFRNYk9aZ2UzTjBwakJzODZGNWVsajZMRjQ?oc=5",
+        "fonte": "estadomaior.com.br",
+        "data": "2026-12-20"
       }
     ],
     "bioenergia": [
@@ -76,13 +76,26 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "Quando bioenergia, tecnologia e uso da terra reposicionam o Sul Global na transição energética",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTmNXYUZ5eGZYSk1YTjhWd2dYVTB3dGVQX3VkQmRXS3N3OTlZV3N4aUdKR3VMTWxfZGJPR0g4blBiZ1RCdElPcm1SWndFNTgwZW14UGlpM1ZwUU1fYkhjNmFPdlIwTFRkQTV4YkhrcnhMVk51ZXd2ZmdmcnhlVlRkVUJHWTdxalRGTHRHN1FBT05td3dRQWRLOVBVbkZjUTY5Tm4wMU9BZWRqcGJnTlNCcDlIVWhlME9nVjhTcFJhYUFqaklLSS1kMjJEVEh6UUMwY3c?oc=5",
-        "fonte": "eixos",
-        "data": "2026-12-18"
+        "titulo": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORzNvS0JVX3pxaVZwdmI2TzJhTlJUQ09XZGRMMFRuTTJZY1NqdVMzX0ZvYTMyNnhZRXJ0UVFfWUxMOUNZNVkwSU5ha3hjYWtNQXAzTWMyX1ZrYUR2SWdtOGNhcVlnYXAzdDd1T2RteXFXMEpkTU5IMjVPdHg4dWs0dENvU2I2Q2lEXzVYRVVKMTY1T0tlTnlKazhuX0N0c0hFRWxCWVh0VmgyLXcwUFkxUnV2T2tKZ0dpMWRFbg?oc=5",
+        "fonte": "AgFeed",
+        "data": "2026-12-24"
       }
     ],
-    "cimento": [],
+    "cimento": [
+      {
+        "titulo": "Com a aceleração dos investimentos públicos a partir de 2027, quais grupos de ações relacionados ao setor de materiais se beneficiarão?",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaG1aV1lBcmhqSEtGdVhHZ0hKSW02Qzg1WGJoMi12YTI1NlVBYzZrclZINFlWMGZ0X1JYRFlUMFZLNUlfWkJmaEdJX0QxZWFwM0JpR3lZdXc1NGZNZTRpVmdBYWZBNDdWdFV2b0tDY1lWbEt4cHhoU3Y4a3pzaXcwb3E3NFpPaVN1UDd0LWJtYlZSY0NGdkE?oc=5",
+        "fonte": "Vietnam.vn",
+        "data": "2026-12-24"
+      },
+      {
+        "titulo": "A cidade de Ho Chi Minh busca um software para gerenciar o fornecimento de materiais para uma série de grandes projetos.",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWNmaEEzbWVKb2xBcHdsRDZ1MUx5aUd1ajVacVFCdERnN2ZEb3ZDTGpQRGdVMnNtNU1vNUhRdVNWSDR6dGo2akR3V0NtUWNYTnU2YmNUMXdpS0p2WmdyZHdDMmU5Vm5pVGZpVy1FMUI4T1BxSTRteDFTajJrcXJ1UHQtVEp3SUM4ZUl4NmswUzNtVFF0eGFr?oc=5",
+        "fonte": "Vietnam.vn",
+        "data": "2026-12-25"
+      }
+    ],
     "comercio": [
       {
         "titulo": "No dia 15/12, o Villefort inaugurou a sua primeira loja em Pouso Alegre, MG. O seu 40ª atacarejo contou com investimento de cerca de 54 milhões. 📍 Confira a matéria completa no link nos stories. #Villefort #Atacarejo #Inauguracao #Expansao #PousoAlegre",
@@ -111,16 +124,16 @@ window.NEWS = {
         "data": "2026-12-21"
       },
       {
+        "titulo": "Setorial Setor Elétrico e Saneamento | Dezembro de 2026",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMnVrdDRKRmJPaXpyOWpSZ1h0T0pwSUxpb1J1ZDlQemhXY0ZvaTRPeTdiajAyY01GNmxjc0xOOEpwOGVzTnp2ZlZpNG96YXFWdXRzRndkSHdkeXFUUFJIbkxUY2Q5dHRSVDBZaE5CTGxuTTdlc09rb0ZrVWpXTk12d3JxR25qWHNsc2pkYkZFRmQ?oc=5",
+        "fonte": "InvesTalk",
+        "data": "2026-12-18"
+      },
+      {
         "titulo": "Brasil tem fila bilionária de concessões em 2027, mas regras, juros e impasses podem travar o ritmo",
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcHg3X1E5Q2Q1eFl1eXU3YlJGMTdOV3QwY2FEX25FNk5NUjJYSUtKanQwUXo3aUMycHJCRjhXUl9sRDlGc0FjaWFXOXpxendWR3FXaVY4alp0cThTNWhrc2ZCbEozTTlwZTFnZU84SUc5cnQ2b0JsTlhST2JldWxPM0xZOFI0ZGlYSUxXWUFWVjVCQ3Q4ZGY4Q3Mzb0RTczlWVHd6Mlloa183dkxYZFJjcUp6UFJvcVN5SXdvaEdCRm5iejU4VEFiNE53?oc=5",
         "fonte": "NeoFeed",
         "data": "2026-12-22"
-      },
-      {
-        "titulo": "Sob nova gestão, Rota 2 de Julho terá R$ 23,4 bilhões em investimentos na Bahia",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOWllZ0phQ3FIeHRjTGROY3lGb2xQdlBhRUV6V2FtRFQtWnV3SXN3b0EwSU9CbkpKTkRqVnZuaGFUYm9Pc2VMX191MmN4WEFRVFJoM21oR29sTjdWSGhMc053LXdMcTUyY1JYZ19GZkpVMExkTjhHa3hYWHYyU1VrSWNhY1dSbmNFWF94bWduUkFPZ0syYzVFazY2enZJM0hSYm5MWWhXS3FWVTdVYXdfQTF1Ym5GdTBGLWFOSVRzRVdFd2Q0enJjVzhNMTl6NWE2RkZWa0YyMA?oc=5",
-        "fonte": "www.gov.br",
-        "data": "2026-12-18"
       }
     ],
     "solar": [
@@ -137,10 +150,10 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "Energia solar bate 80 GW, com 28% de participação no País, mas ritmo de crescimento deve diminuir",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN1BVcnNwbkJsRzlMUlo3Wkd3cjFPZ0U3TWVVckh6Q2pwdWNSRE84Yjc1N0R3RndYaUZuUjc4N3ZadFI3Rk4wR3psOWhZT3V0NUd6X2FUY0hkc0dYMmpTUDUwSERJNXR6a2tpcVNXZlI1TlF4akpGb09UMGk3S19Wb21JMWtRdWFUaU9Ib0dfcDZRSWd6XzhERXUzQXRrUU45NzZtY2NZaDB3MTZwYzN3TlpEVFhzY28wR2dmTi1ZZE00TFByQVVEOXA4QdIB0AFBVV95cUxPaFNGY0YyM0ZKc3o1cEdKNXI3ZVRXRHIzOXBkc0VNTEl0Z0R4bG1GenhrVVRGZGFobzUwRy1NX05uTkFRYUtnT1NvVHpNY2drUmJqOGZpMlRXdERTNGpaLTAzT1BqbnBNWFA3QjZGUlNTU2Q2aHNLU2ptRjBCck14ZTdHM01BTC1mdzl3Q2dyS3F6Q2lfZ3dYdDZ5OWFDMkFOOVQydGRkUVRoUU0xb0lVRUVadXBfNnFpakc0b1k5SzJvS2kyZS1WQmFJNF9tYncz?oc=5",
-        "fonte": "Estadão",
-        "data": "2026-12-22"
+        "titulo": "Fonte solar supera eólica em investimentos na área de geração no Brasil",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWjVDaUlrYzNOelJ2VlhXQ2pEM3h4Qjk1QzhqcTh4VFJsLXF0V1V1T3A5emhGLVBudFJLVk1yckZMa1hyamRpcU1oS2NqNDlLR01EaWF4YjM0MnhjYS1jaUtKai03b0dwUzBGYUkyTWNMSElNWGxtMlQ3aWE0TmduTFNSUm5HU2VTWXJxd3U3Mm5BMVFqY1V6Ukl0YzEwa1RzaHlmWmwydGlvTkp2OWJQY0p0U2tXMXl1c3VsT1F5Zmhmc2YyRU0xcNIB1wFBVV95cUxQNy0wQWphLUFyQmhqYUMwRHpsV2lBUWtHejhCYTBxaWlMcU9SbUxMTHFQQWd3UjhYbVpWck45a0p6ZDVKQkVNeEdjaEdidmp6RXY0N0U4MnhFRDNKZElIWFZWQktHZnRhbWxHcnlqeTNlVFg0TXNuODNSZWVvUWpSdzdGSF9EdEgxR01JS1lDeDlKczJUT2NxRmxDRzhtWHdHeVVYTzFxOGx1Zy12N1VLcXZLQW51ZlVYTEgxcEppZDFuNVczbFNTZ3J6eWxrMFNXWnVCWUYtZw?oc=5",
+        "fonte": "Valor Econômico",
+        "data": "2026-12-21"
       }
     ],
     "epc": [
@@ -149,21 +162,9 @@ window.NEWS = {
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1pBUUJkdlhmbWFnNnAzLWFvaGszMF9XeTV0RlVHTHhaQzM1SW5YSHBQRk9hdWhqQzJtdDc0NzB6M2psUV80T2l5UTdYM1JJRVVBMVdwTUx0TnNsM3czTkt1TnNHUG1YdFRSenlLS3k5LVlac09yWjZnODFnLUhUWFlGTHZ0RG8xcG13aFJVaGpsd1NNaGYtTA?oc=5",
         "fonte": "BNamericas",
         "data": "2026-12-21"
-      },
-      {
-        "titulo": "Argentina Inframerica vence concessão de 11 aeroportos no Brasil com investimentos de R$2,1bi",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQXZOZjUwNkVzVkxmY2RKZUtZaUtsV3p0bnloQ3NQRVMzeGRPSXIwYkFSamRLeVl3S2ZUMlJGQ25iczVlcVozbEpzSVJjM2pGc0VFTGo4eHBNdm95c3NhNlZvS0VYY0hHNklfczJHQnBGSVdLU2EyUVR0bThlNEd6QnNldmhiY3pydUt5SlFaSTRxaTk3YV9rTE1EUFJDbU1hOEtWcG0wb016aVNRbmtIRkppcWIwckJIWDI1czhVdkc4MFlMQXNJbFZvQzRWUFB1R1E?oc=5",
-        "fonte": "BNamericas",
-        "data": "2026-12-18"
       }
     ],
     "farma": [
-      {
-        "titulo": "A árdua luta pelo medicamento brasileiro",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZmh2LWFXN0VFbVExQkhvWUtsR1R3VXBGMkQ4em1ZZ1NIQ2pYTi1IYUloeXdmdnZZNXE1YTc3ZnpLY3p0Q2Y1eTZ0S0E1OGR1VDkzX2pHeklsbFg1S1BOU1h5WXR6OWpOcEFXWmdER1F3eWNZSE9RZUhXaVJfdE9VRG5KUk54eEFBRmxmS1Z2QQ?oc=5",
-        "fonte": "Outras Palavras",
-        "data": "2026-12-22"
-      },
       {
         "titulo": "Retrospectiva 2026 na saúde: os principais acontecimentos que marcaram o ano",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU2twQUNnNmRUMVpxcjRBMzJDRnp3VFZ6R3BGVTNVcWRvSHNPbXFRbHBGRUpXc2lmUHU1YkhfMHB0T01JSHNsNjNFdkF5ZXFIc2F0UkpxVWxoUjFlWXFCQm5MUGpOaFBKSWlZdzNOWlF5QXlSSldjMEV2MmNBWlVWcW1UNXNGSmxFSFdRVWpDbzgtYlhqTDhBZERVUTA2QlI0SWlKam45RVU?oc=5",
@@ -171,10 +172,16 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "Saúde planeja construção de novos complexos da Fiocruz e Inca",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUGoyLWpSUGoxTkUyUURVNUtkTVB2YnJIQUJ0RGowNGNHcHp3cEtpa0I4NndpUWhsMlFpZEdXbEtPVkx2cE1oVE5kNTRwTU1RaEctbTRvWGFYQUJ6U1UzbGNWQ1JPMlMzR0o1Mk1VMVJEWFdPYkZXOVd4dGRieDlyb2VnZktmZ2RiSTVOOWNIZXh1eE5jTjVtNUFQY3pQb0R2UmUzQW1BZXVpbXhLNzhXbC1WSXpKTHNZTHlTTVJwTUJhVmEwTktRc0NRVlVULVhnNVE?oc=5",
-        "fonte": "Agência Brasil",
-        "data": "2026-12-21"
+        "titulo": "Da insulina glargina à transição energética, Nova Indústria Brasil transforma conhecimento em capacidade de produção",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQnRqV0NsS21jdURxaXhIR1FmQXBLaDFUMmxnaFduNnpoV25wa0JLSE1oYl9OLXpMOGJMMl9tbEpEbHN2ekN4cEstWWN2MXpDSVFzYXZsM3o5U0phbGFybGhsWDd4NzlWRURiSWM1SGkydmVzUkxyWDBpclJTWndLMFdDTTN5eUQwU0JGSDk5dlZTMFRfdkFlZDZHZWtmY1JYMDlBVzZuUkFsU082eURLcHl5OFA1clV4?oc=5",
+        "fonte": "Agência Gov",
+        "data": "2026-12-22"
+      },
+      {
+        "titulo": "Entidades do setor de saúde pedem vetos a projeto de lei para preservar concorrência e investimentos no Brasil",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOE1jcHY4MjlIeElXa09WUGJ3eGJVV1hib0lZZnk5ajF4LWRneE95c2N1RUpaYjFGMUQ4LUVBS3JSc3UyOGpmYjZyWEppM2UyenRXQ05ZVTJDdnBFMEFHUkFSb0xzV3hfUjVEMlQyNlJBVEJMa2l2NWc4S3RpQktiNUJvLUw0YWR0MnNpTjctM21fWDUwenk4Y0FMQ3B3UFlBUnpoRG1iMDNzNzRPcWlGRGsySm5wTVpuZkxoX0JuYXdZWExteDlxVGxURQ?oc=5",
+        "fonte": "CBDL",
+        "data": "2026-12-23"
       }
     ],
     "fertilizantes": [],
@@ -200,12 +207,6 @@ window.NEWS = {
     ],
     "logistica": [
       {
-        "titulo": "Capital canadense cresce 25 vezes no transporte brasileiro",
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYmRwSTdldS03WDU3SXJtVUR6OVlIOVd2WHF4VkJVTUI4bWRvYjN0b3R2SElBZ3hoWnpCazlzbzlJUWtDWlJUYmNsdnVrcEVfaDNFU3ZuTnRPUnBLak5UUFdrVEFHQWstWm5Ma0l4ODR1UVBSMU5fX1NtMjRsaHNwam5STjBTeWkxMGRjZFduaVZsOGpYZHJqQURsdGdLNjV0M3RmRTJn?oc=5",
-        "fonte": "Agência Transporte Moderno",
-        "data": "2026-12-18"
-      },
-      {
         "titulo": "Trends - Ferrovias na América Latina: os projetos de carga, trens e metrôs para acompanhar em 2027",
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcE5OYkxmdHlGQnFGUlhnN3ROT29QQy13bWVpelVKRlQ0dXl5WjF2X1BBU3otMW90RUpqNk1yNFVNX05QRkJZSEhuSzNBVFp5dmRhR3hPOWhlQW5uVTdaeWtxXzdjUVVCZGdseGFPSGpXZFg0QUpHc1pOMmdsTWV2LUdrOFNnY09FdEszXzludlBDRU9DM0FfNFBQWTgxc2o1VkRNbnBHX2N2TGtLQ0hGRmNfYnZ0ZUROUDdZdFlLeWZzd3hhaEJ6R19NNXBjYkU?oc=5",
         "fonte": "BNamericas",
@@ -216,6 +217,12 @@ window.NEWS = {
         "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZG5iN1ZWTjZHWlNOaC1DS0FxQy15MUpkQTRSNW9zZEdTMUJfR1dyWndVQlNNWG95eW55QktISldnZXZlQ2lGZ2N1d1ptQmRRN0RhUlRIbkpDbGV6bnlsYTBOYTBtd1VUQnNSR2FSdkdJZHgwOU5pZ0FMRmJwYzJBRVBWYzU1WGdPRElmMVdFOGpudU9EV1g5Y0lXUFBMd0xfbUpLcDFfclVLWnJjLS0wSnkteEtuRFdGMzFnWVQ2X09QeGdZUzBMQkZPTnFTRk1rbmc?oc=5",
         "fonte": "Gazeta de São Paulo",
         "data": "2026-12-21"
+      },
+      {
+        "titulo": "Ferrovias no Estado são aposta da indústria para reduzir os custos",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNG91MHVXeS1SbXNyREdOUnJVN0EyVjZDQW1aMjVpNktYTVQ4Wmd6R3JxbGozWmVwUHV3Sl9KQi1Yb2lLVXVWNEtmQTNHdEdhNVlFdkRwQkZzZUUtQVN5OUJFZVpISHp6aE85U1MzdlJPS2N5d3poYzVtc1NyYzZpWnZiT1VFWVh2MWNBODJwSlJETVVkVFJmQnRZempObGF4XzB5ZmF6bW14bU9kcGRlc0cwT3BnQlk?oc=5",
+        "fonte": "Diario de Cuiabá",
+        "data": "2026-12-19"
       }
     ],
     "maquinas": [
@@ -226,16 +233,16 @@ window.NEWS = {
         "data": "2026-12-24"
       },
       {
-        "titulo": "Sucateado desde 2015, Brasil deve ter 'mera recuperação' no setor de máquinas em 2027",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zcDF0QmZPYVpuRURqSDZJc0k2bDNwRFp2b1dlQ0pEVFFXNW1kbHpibDQ2SWs1QTRuTGhHc3RJSHFCMEJWYTBkQ3pncEZ5cFlMMFBMbFpWcFZOUTFfTWc?oc=5",
-        "fonte": "Exame",
-        "data": "2026-12-22"
-      },
-      {
         "titulo": "Luperi: Se o problema é oferta, por que desestimular investimento?",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXlabXYyWXpnZkhKVDVfei02MUViRHRUeGJLdGlVMnN0QVhLQVRWMmFDOUlYQjc1bE1NOHMtdHc2U0NyeHlkYWRyRTh3Uldub213VnlhZVhIQ0VWR1ZWcDRiTk8wUmFiMjVPMFhubi1HeWdxNHRFYkdBTzNvU0h3aFB2amIxalZ0MW5jMHlYaTdsbGhsNWZVeEpxMjFLdw?oc=5",
         "fonte": "Jornal GGN",
         "data": "2026-12-24"
+      },
+      {
+        "titulo": "Brasil é o 5º país que mais recebeu capital do exterior",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlZwdFZmMFhUTXZLTjJ6ZEhfc2hSLWdTbVZxazRGczdsLUl0dU52aC1TUy1tRUZQTnZfVUdVdHRLeDJSUEhBMjV6b2xGSHZEWFFXYUxBSlRLajM4TnBfOEQ3ZHFRWjdvc3dubE16Y3pJaVVqcmE4QVhBRmliblVENGFITUtucTV5R1o3MDZ2VmtaRXBieUZUcldieEd0RnhmMUUw?oc=5",
+        "fonte": "Gazeta do Povo",
+        "data": "2026-12-25"
       }
     ],
     "mineracao": [
@@ -252,10 +259,10 @@ window.NEWS = {
         "data": "2026-12-23"
       },
       {
-        "titulo": "Terras raras: como uma pequena cidade de Goiás virou peça-chave da disputa entre EUA e China - BBC News Brasil",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sV3hVZFJvQk9pN2ZVYWR6elFueWtwZzJROWMtdmRrMWV0YXUxWFM0Yk5tMkNwLVB2d3lVdWRTT1NmQzRFRUkwTkZ0RjJvYi1ieFJ5eUVZbERTbzU3Ym9PUEE5RQ?oc=5",
-        "fonte": "BBC",
-        "data": "2026-12-21"
+        "titulo": "Brasil não pode vender minerais críticos a preço de banana, diz Lula",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa2ktejdvaHhJOHQ4ZmVCdFY5OVloTC1QN01TejFHRUh1aWJsaXFJOG9rTGRFVmx3aTAxOG1LYTB6Rl9wbnhMektyZGZ2OEV5M2JwQnVqQlpCLUNWRlJlUV9RWGxvVExDMUJaRFVmeXdPRko0QTdyYVc0bUl3bHZTTGU2Tk9EWFBMX2JWWmxWMDhpbHVYNjVXODFxdEg3NGtIajNFLS1MbXR4S1FYNXVUbQ?oc=5",
+        "fonte": "Poder360",
+        "data": "2026-12-25"
       }
     ],
     "papel-celulose": [
@@ -266,8 +273,8 @@ window.NEWS = {
         "data": "2026-12-19"
       },
       {
-        "titulo": "Suzano Reduz Investimento para R$10 Bi em 2027",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRXRPNVJFTThONFh1OE4xa01VZU1XazBZZGpMSXRPYTdFR0p5Ul93Snd2THRLS3J2T3hFUkJTby0zM3I1MG5LVG4xTjFhaG9mVklQV0xNSWdublFTeWdXSTRuaDl2VmIxeDU2VHFwMl9iNG83c2NKMEd5RkhBMnQwR0JncC1NWUU4TjZBQU5vbHNQUQ?oc=5",
+        "titulo": "J&F, Controladora da JBS, Busca Grau de Investimento a Partir de 2028",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVFBM003M29DOHl3YXpGb1hkSmQ3YmFaV3VQSFhReW94a1kyTWVSZnFXRl9QVjN0SUZwQndUdTFBd25LS29Tc01qYVF3Z0JGMXZLblhmTmUzMFNWOW5TYjRqMFY1bHd6VW1xc0xoSVlGYVRkeHdQZ2pBTGYwcENnYVlKNFczV3hFbEllRXFBZEtzUjllZ2VnbUpCSE8xSU5YUFB3ckg2Z2F2eURFOUVB?oc=5",
         "fonte": "Forbes Brasil",
         "data": "2026-12-18"
       },
@@ -278,7 +285,14 @@ window.NEWS = {
         "data": "2026-12-18"
       }
     ],
-    "quimica": [],
+    "quimica": [
+      {
+        "titulo": "A Lei Química entra em vigor: abrindo oportunidades para o desenvolvimento das indústrias fundamentais.",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWm5zdVhnSmVmMVUydUF5dnhrRU5YUW9ZU21CbjNOUUgyNGtHMkRfY2I4ZWw3NVkybTRwRGNBOVJKWm9CanhKSUJLcXN4dWl5aWRlS0FiVjlxNk4xQ2w3dGlubUpualZyRUU0Tm9jYk1ZbkV3RTlTcjBjdVM3bTBYQ01UTGNjb3pSZzg4akVnLURiczVuUmdSWkJPZnJTMnFVSlBFeTF1QTQ4SjN5Y3loSl93?oc=5",
+        "fonte": "Vietnam.vn",
+        "data": "2026-12-23"
+      }
+    ],
     "saneamento": [
       {
         "titulo": "Brasil tem fila bilionária de concessões em 2027, mas regras, juros e impasses podem travar o ritmo",
@@ -287,26 +301,19 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "Setorial Setor Elétrico e Saneamento | Dezembro de 2026",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMnVrdDRKRmJPaXpyOWpSZ1h0T0pwSUxpb1J1ZDlQemhXY0ZvaTRPeTdiajAyY01GNmxjc0xOOEpwOGVzTnp2ZlZpNG96YXFWdXRzRndkSHdkeXFUUFJIbkxUY2Q5dHRSVDBZaE5CTGxuTTdlc09rb0ZrVWpXTk12d3JxR25qWHNsc2pkYkZFRmQ?oc=5",
-        "fonte": "InvesTalk",
-        "data": "2026-12-18"
-      },
-      {
         "titulo": "Disputa judicial impede nova concessionária de assumir saneamento em Andradas, MG",
         "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNzB5ckpBSVFRa2FySnM3S1BYem9MVmRNRmtqckYwWm5wdVNPOVVDWXVidU9pRW9yVGF5QmxCR1NWSEJlcXRvQ0dEb2xRblBCTkRscUtNdXRnLTRGY0ZBLVlJbTJvOUo1cG5rU1FYcTU3TElDZWNjMzFLUjZ1TjhHRzBtdnU0WkpCQkQ2cTl3RjVsTFlNZ3Z2U3ExdFptTEVKOFQwcHpoRWplSVF3QUxYS0xWRXViSkFDazZ4SG56NHZvVWhTdTlsVWlVMjFONVdrSERaVUhkNFlsUdIB6AFBVV95cUxPWGpuWXJaa0FfOVUzSUpKX1ZWNnprM1NRYzc4Tlk2YjM4d3d6VjBsdHYxbzVmYWRONzVRNDhWaW5OT0J4bER3QWF6am9QZkVTelo0a0FyeVZyZ20zamJCTUd1Yzc2alVueE5lWTYtZkhLSWhQSjR2aVNMSU16eUF3b0VuQWZXeU9OLWljM2haek9WN3V1bUZ0S2M3bzdsdENPa2xYQU05WXBFX2JVNjNMdHZITXJ3N0hLdTlLenJMYUluVXBiVGtxcWRlMDJYYVExS3hFQWNSQlZndHE5VEYwVkNPdHg2aEst?oc=5",
         "fonte": "G1",
         "data": "2026-12-23"
+      },
+      {
+        "titulo": "Setorial Setor Elétrico e Saneamento | Dezembro de 2026",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMnVrdDRKRmJPaXpyOWpSZ1h0T0pwSUxpb1J1ZDlQemhXY0ZvaTRPeTdiajAyY01GNmxjc0xOOEpwOGVzTnp2ZlZpNG96YXFWdXRzRndkSHdkeXFUUFJIbkxUY2Q5dHRSVDBZaE5CTGxuTTdlc09rb0ZrVWpXTk12d3JxR25qWHNsc2pkYkZFRmQ?oc=5",
+        "fonte": "InvesTalk",
+        "data": "2026-12-18"
       }
     ],
     "siderurgia": [],
-    "odontologia": [
-      {
-        "titulo": "Dental Connect reinaugura loja em novo endereço no Vieiralves, em Manaus",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQWplOXlncC1iY3J3aVVLNGkzQUczbWo1bXROQjZrbU1JOVZkQVhrT04ySHNNMWs0SDNlbTd2VjVTMFhleldNTEZheGZnS2lIZERzdGxRb0g2cEJYRjRmUWZoeDhONzg1aDNKTGtKQUhtX3duanh5UGxFaXJnTDJ4YkJIeDNjbUtwZVVMWUsyM2dSVzhyVVAxRF9XN0R2clNudW5Z?oc=5",
-        "fonte": "Fato Amazônico",
-        "data": "2026-12-18"
-      }
-    ]
+    "odontologia": []
   }
 };
