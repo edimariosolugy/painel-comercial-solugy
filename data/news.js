@@ -1,14 +1,8 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-24T21:52:34+00:00",
+  "atualizadoEm": "2026-12-25T02:14:19+00:00",
   "itens": {
     "agronegocio": [
-      {
-        "titulo": "Agronegócio não pode pagar a conta fiscal do Brasil",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbmJON242b1lvQ09uTzBMRDBiX09qUVEzdFdRYm9TdjQzeGRoRTBGR3ZWODB3Qlh6RXRPUjVQanpoYjh3RHk5NXNYS19UbTZncGgxRmotUnFzR0ZZek1VVTFRZUJ0QTdUUWVhY2FvSFpfZHdwaFZfS2piT2ZVVlFEdnpRX0NRSk5ZYVVPN2JZNTR4TGdTdWcwdWltek9KSXAzb3Y4Y3dPQ05WVlJEd2N6TUVBVHJ1SXNKdmF0YTE5U25ZbGs?oc=5",
-        "fonte": "Agrolink",
-        "data": "2026-12-17"
-      },
       {
         "titulo": "Forbes Agro100 2026: Veja Quais São As Maiores do Agro",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVHBPMHM3U0xLdUE3cUpsdWJUTENGZGhKNEJRNFZxR0NqUDF3UWpqMld1REhWeTZqTnNIYmRRMkJaWEVBYnlPaGpMMHhzVlBMR0lLeVg4ZXA5U2VXWTZfMU5kYXpVUGRrekJPZm91ZUJqajc1QXAtQWZ6bVNDa29yVzh5S2dNRGZKQkhpc1luWnlIWXZYcFVldA?oc=5",
@@ -20,6 +14,12 @@ window.NEWS = {
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOckdVMjNFM2JIWm91SlRDOUJfSkVMVGhHUVRmNjU4dTdBY2tDTFNLS0J0bmRva29leWdRWlNDVG1KUGVTcUxRQUtwT2RBZm1uUW9KNDl0Z2pnVE9kaEVDMEVzLWx5VTE3SzRBV0twMldNeDFPNXFHeHNQdW9fMVEyZkxyQkhacUw3?oc=5",
         "fonte": "brasilagro.com.br",
         "data": "2026-12-18"
+      },
+      {
+        "titulo": "Menos investimento, mais caixa: por que a dívida da Suzano pode cair R$ 8,5 bilhões",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUUyVm5NOTNDWmVXdU5FVXc3QURuZGgtSFRQRmc2Q2JDN0FPQUNlRmtuaEdoclY5ZFZaRmtMSFBPOEJ3RUVwUXF2UjdvLXdXSW5hX3lodk05Tkd2T1RaaEJqa0dlM2tYYzhsaXY0RWk3eHJjM3cxLVVSTVF3d2tMWmxqLUowZ2pIYlBWQ2c2aVBqMjJ4UnpCMXRDYnZnNzlTcmRxUTR3?oc=5",
+        "fonte": "Exame",
+        "data": "2026-12-19"
       }
     ],
     "alimentos-bebidas": [
@@ -82,20 +82,7 @@ window.NEWS = {
         "data": "2026-12-18"
       }
     ],
-    "cimento": [
-      {
-        "titulo": "Com a aceleração dos investimentos públicos a partir de 2027, quais grupos de ações relacionados ao setor de materiais se beneficiarão?",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaG1aV1lBcmhqSEtGdVhHZ0hKSW02Qzg1WGJoMi12YTI1NlVBYzZrclZINFlWMGZ0X1JYRFlUMFZLNUlfWkJmaEdJX0QxZWFwM0JpR3lZdXc1NGZNZTRpVmdBYWZBNDdWdFV2b0tDY1lWbEt4cHhoU3Y4a3pzaXcwb3E3NFpPaVN1UDd0LWJtYlZSY0NGdkE?oc=5",
-        "fonte": "Vietnam.vn",
-        "data": "2026-12-24"
-      },
-      {
-        "titulo": "Ouro de concreto: a aposta egípcia para erguer Gaza entre escombros e burocracias",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hTnc1T2lhZHgwOFVyaVlDaTV0SW5xYzlWcXRxOTZfbzNlSDFTN2w0cmRzaEUtdmlLeUVMeEFBU2ZUYWVwVjZ3VkF2aFMzSlpuNjhtZXpSdG8wNEE2MG1NVUxNc3NTSk1tcVFQWk5QOHFMYjA?oc=5",
-        "fonte": "pravdapt.com",
-        "data": "2026-12-21"
-      }
-    ],
+    "cimento": [],
     "comercio": [
       {
         "titulo": "No dia 15/12, o Villefort inaugurou a sua primeira loja em Pouso Alegre, MG. O seu 40ª atacarejo contou com investimento de cerca de 54 milhões. 📍 Confira a matéria completa no link nos stories. #Villefort #Atacarejo #Inauguracao #Expansao #PousoAlegre",
@@ -130,10 +117,10 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "Cortes na geração de energia renovável travam novos investimentos no Brasil, diz Camila Ramos, CEO da CELA",
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNM2drVEJWak9Ha20wZzV1TXloVVhFVlR3bXYxd1NsdTFobzlkUE9ENTBtQUdtZGlsSVRMMlFRU3VUdWtGaFBWMUJWaFhfV3JPLUlhQld6bG5tYlhBbWlNaXYyaUhpQkFzeGwxN3FXQkhPblpHaDR3b0ZHSjQ1OEFiNkVyeXEyZnBNTldzenJxQzRGbWpESEl5bjNEVWxiYVpuR3k3V2tLR0l4blFRdkczdXZTdE1NSTgyanBzcE5jLTRielhaMnFkaVlPQ1AzYzgtWXlwVjNLWmRBLURoQWl0OVd2VjVoVnc0LWZTVXR2Y1Z4UQ?oc=5",
-        "fonte": "Times Brasil | CNBC",
-        "data": "2026-12-23"
+        "titulo": "Sob nova gestão, Rota 2 de Julho terá R$ 23,4 bilhões em investimentos na Bahia",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOWllZ0phQ3FIeHRjTGROY3lGb2xQdlBhRUV6V2FtRFQtWnV3SXN3b0EwSU9CbkpKTkRqVnZuaGFUYm9Pc2VMX191MmN4WEFRVFJoM21oR29sTjdWSGhMc053LXdMcTUyY1JYZ19GZkpVMExkTjhHa3hYWHYyU1VrSWNhY1dSbmNFWF94bWduUkFPZ0syYzVFazY2enZJM0hSYm5MWWhXS3FWVTdVYXdfQTF1Ym5GdTBGLWFOSVRzRVdFd2Q0enJjVzhNMTl6NWE2RkZWa0YyMA?oc=5",
+        "fonte": "www.gov.br",
+        "data": "2026-12-18"
       }
     ],
     "solar": [
@@ -199,16 +186,16 @@ window.NEWS = {
         "data": "2026-12-24"
       },
       {
+        "titulo": "GM compra fábrica no Ceará e deve investir R$ 1,4 bi com foco em eletrificação",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbkV5RVpxbU12Y25NNWJ6bzQtcW8tS055YS1pcW44TFVQUHVUaHN2VmVGUUVvR2tTMjBTMnNRR1A5TDFJREc2QzZINkJXUHdybUoxcUJrbkpvNEdVcEpNeTdkVjZ5VTB3MVNTaHRidVBhME5JaVNDeUYyRHZsajhjM21WQW9TRzhNeTFVSlVLcjdjTWxhSUc3YVE2S3AwZVNjbGZsVlh3cmFEdWxYRlhOMTk5SHVoZ0dNaUVHZNIB0AFBVV95cUxPYU01bXliRW5ZbzNGckZCSHlSaDd4V0RTalFveDV5cldSS3hEdlBPZFZMNkhEc0NnZzdkRWFQYjdfdDJxNGNLUWVIeU5rM0dSRGFzcG9xdUU5bWdZTHZPcmtBdmo0eU5yV3dNS3RTOV95ZkJhMHo3cnFJNFF4RDhfQjhkQjZQQ3JwRUJ0TkQ2TlAxRXhTYmoyR01oQ1MzNGk3MFdkT0ozekRNWS1BbC1HX0hrOF9ZQXFDR2V2eEFrSUZQbDZRWUFhTmc2ZUdiY3BW?oc=5",
+        "fonte": "Bloomberg Línea Brasil",
+        "data": "2026-12-18"
+      },
+      {
         "titulo": "GM anuncia compra de fábrica no Ceará e investimento extra de R$ 1,4 bilhão",
         "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSF9tbVItYlV2RE8xbWRRNEwtZ3Uyc19VTDlJTW5nUDRNS1NlT0tQU0F0c3VoUWxUbUtDaDk3WEd1SGRPZ1lQcE1XUi1HLURMMmRac1VGbzN3N09jaEp2b25JZDFnbXZ0OVo3UW9oNVFMTTlJSWlCTlduamxBRnhEOU8taDloaHNnSlV2SmMxWUxBMjJfZUpSWUZQWXlLSHhSRWw0QldxWUhJdDVLMEladVBoN2NEN3YtTWt1Q3lDeXA5bEszV2c?oc=5",
         "fonte": "CNN Brasil",
         "data": "2026-12-18"
-      },
-      {
-        "titulo": "Investimento de R$ 1,4 bilhão da GM abre nova fase para a indústria automotiva do Ceará",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44ajROYWRBTjJEdWhLWjRqWEhsOGFmT2lSN2Fkak40VHVUdnpMQ1d6d0sydTM2dlYzYmZEaXZHZkhQaFNyNHBwYWlwUFZjR0RFTmEyNUJKWjd4OVB3QXhKY1l4cEhOcFdaVWFHM0hMLVlJcHM?oc=5",
-        "fonte": "Portal Nosso Meio",
-        "data": "2026-12-22"
       }
     ],
     "logistica": [
@@ -245,10 +232,10 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "Juros altos: alternativas de crédito do BNDES para pequena e média empresa",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ1ljN2UyME8wMUlZaEZSNXNZWjAyYlVpOUZfM2YyVUtSTFJqbnM0cHRTMGt0M2hfMzFaM3dQX29aSTYwTThGVTF6bTlfaHBuR0puTGdIQjM3Z1lzYVJDV1RVZHZmc2Z6MlFWWElHR2ZjQ2p3LW51MTNOb2FSTjdIb0ExOXI5b1hHZEhhT1pMT1pEVWItcHdNY0RhS1Z4NGRISkp1bWlWY0p3dlhqNDB2OWt2cXo3M0RET0tZVmd4WEM3RHNYdU1mQ0pGRm83SG1VWWc?oc=5",
-        "fonte": "SBT News",
-        "data": "2026-12-18"
+        "titulo": "Luperi: Se o problema é oferta, por que desestimular investimento?",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXlabXYyWXpnZkhKVDVfei02MUViRHRUeGJLdGlVMnN0QVhLQVRWMmFDOUlYQjc1bE1NOHMtdHc2U0NyeHlkYWRyRTh3Uldub213VnlhZVhIQ0VWR1ZWcDRiTk8wUmFiMjVPMFhubi1HeWdxNHRFYkdBTzNvU0h3aFB2amIxalZ0MW5jMHlYaTdsbGhsNWZVeEpxMjFLdw?oc=5",
+        "fonte": "Jornal GGN",
+        "data": "2026-12-24"
       }
     ],
     "mineracao": [
@@ -265,10 +252,10 @@ window.NEWS = {
         "data": "2026-12-23"
       },
       {
-        "titulo": "O que é ‘lítio verde’. E por que ele afeta uma comunidade em Minas",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORzJvd2RUYTQ1aEptektvMjdybS1qNXo3Z1pxVFF4Nmd6TF9RTnBBZVM1SVBZdXRZUnJWYTFtT2puNFNtMzkzZlZmX3lzUFlJMjRRUUJudUVXbkZteVpIQk9maUVoMjQ1QmpRMWtlTGFnUFJfSnBybWxZOUtmb3ZUSVA1Q1h5M09hdGhZT290c0dfdG43a0tsWm5n?oc=5",
-        "fonte": "Nexo Jornal",
-        "data": "2026-12-20"
+        "titulo": "Terras raras: como uma pequena cidade de Goiás virou peça-chave da disputa entre EUA e China - BBC News Brasil",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sV3hVZFJvQk9pN2ZVYWR6elFueWtwZzJROWMtdmRrMWV0YXUxWFM0Yk5tMkNwLVB2d3lVdWRTT1NmQzRFRUkwTkZ0RjJvYi1ieFJ5eUVZbERTbzU3Ym9PUEE5RQ?oc=5",
+        "fonte": "BBC",
+        "data": "2026-12-21"
       }
     ],
     "papel-celulose": [
@@ -285,20 +272,13 @@ window.NEWS = {
         "data": "2026-12-18"
       },
       {
-        "titulo": "Suzano (SUZB3) prevê investimentos de R$ 10 bilhões em 2027, queda de 11,5% em relação a 2026",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHgyRzNQMlh3ZDN5NU5iOUk3MU1UbEp2VEJFQU9COEV1SkpkYzFhQnlYZXZRbGZrdmsyRjZkNjNFRTZKbkprVjF1dTF1S0NCMXB0MXVwRTFNSGFxVFp3eVJ0Z3YtWVNIcnpTemVnQzRqWk9QM3hPNVpfTDZWTDNRN2JTYVlwNV9rb0ZoMWNmTDQxYkxfMGt0Nzg0MDNQM3FVZ1dXbzVvWlFQak1xUC1xQmhhVG50Y1cxMVE?oc=5",
-        "fonte": "Money Times",
-        "data": "2026-12-17"
+        "titulo": "Suzano: ação sobe com nova projeção de investimentos favorecendo desalavancagem",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMURkQlRDVkQ3R3paaURwZVFNa1k5YmhZZ2FHTHQwaXl5LUROUjFaZk1JNzN0S3l4RFdlVUdYVTNDWWtKNDBpNnNWOU1YbjlJanVMeElYdHd3TlhWRWMyVHlELTFETEEtS1VKd29KY291SUlPNVB1YTkwMjVrNHNLaVVvWGl6TEpJS0lqRVQxMkU5N3NIZ0s3TEVGR2dKZTc3VFQ4bFBtV3BFa2lsMTQ3QlpncW9wN3ptWUhweWFzdU7SAcYBQVVfeXFMT0MwZFBKb3JmX0l3SW5iNXBLV1JtSWlQT0dwUkY1dHJ1XzVQRWhteUdreXRkdmdZNGVnaW94aV9fZXBBdm53WXZweHpwbW4zb1FKSkIzUGVwRGNDeGNRUHl0NjZTelB6eng4eExOZ2tGbEE4bkVfa0V4QTBoLXFGb0ZvM0ZROWxsTHlVRHJMeEtHT3drT3RHYllFZFU3Z3c5RTZDU2JBdU04b1FBU05vbDVMaUlUeDExd2hDdmVFZ3Z2eWgwX3pR?oc=5",
+        "fonte": "InfoMoney",
+        "data": "2026-12-18"
       }
     ],
-    "quimica": [
-      {
-        "titulo": "A Lei Química entra em vigor: abrindo oportunidades para o desenvolvimento das indústrias fundamentais.",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWm5zdVhnSmVmMVUydUF5dnhrRU5YUW9ZU21CbjNOUUgyNGtHMkRfY2I4ZWw3NVkybTRwRGNBOVJKWm9CanhKSUJLcXN4dWl5aWRlS0FiVjlxNk4xQ2w3dGlubUpualZyRUU0Tm9jYk1ZbkV3RTlTcjBjdVM3bTBYQ01UTGNjb3pSZzg4akVnLURiczVuUmdSWkJPZnJTMnFVSlBFeTF1QTQ4SjN5Y3loSl93?oc=5",
-        "fonte": "Vietnam.vn",
-        "data": "2026-12-23"
-      }
-    ],
+    "quimica": [],
     "saneamento": [
       {
         "titulo": "Brasil tem fila bilionária de concessões em 2027, mas regras, juros e impasses podem travar o ritmo",
