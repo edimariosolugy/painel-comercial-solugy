@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-26T15:34:31+00:00",
+  "atualizadoEm": "2026-12-26T19:58:30+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -44,6 +44,12 @@ window.NEWS = {
     ],
     "automotivo": [
       {
+        "titulo": "Com vendas em queda, montadoras do Japão investem menos na China e repatriam mais dinheiro",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNelFOdkZvTks4VmxlWVNKdTZoZFM4ZThvc09jem12OGRDV1dxbkhzZjlrellFMk9wOHN0VnNXQWpVZGlCY2UzeTJnT29lalBHcExYX1JjNjZXRFBNVFp3NG5wOFlPcHJnYUp3ZEtWaklNX2dOTDNDU3R3aUFJNWVqbTRGWGVOcGhDeUtxam91ajREbzB4TURQRUU3ZGtZV0QzTmpTNlI2S05KbVJfd0dEdlpNaVZIaU5sUjg4Sl9TQlp0LUNnYmxTVXJtRldaTTRwZGN4RkZBUmQ2UXhZUjQzcdIB7wFBVV95cUxPU21xQU5hSnRQSEhUVkNLYXpvY054M1dnRmViZTI4NXdFMWxsS0d5VzdYcXlqM1BMYW5YLXc0UUV6aXhHbFpzRXFlZTZuZFFhR0lVZld0RnZobXZ2Y2pTNVZpQkh5eklrdnlRM1pvaURjUVBZVVluVkpGR3NhN0xTUTB5anRld1FqaDdjWkxySlgwYmtVNGRvbUFETkNEcEZpVXhsaXZ1SkdfOGVlTnB0UTlucWd0TXk2TzJQQmJuZzQ0MWdzRVREcFRUTG96UVlXRWFMRjFHV21HMFowajZqQXE1QnczUVVfRnIwS3JjYw?oc=5",
+        "fonte": "Valor Econômico",
+        "data": "2026-12-26"
+      },
+      {
         "titulo": "Paula Gama: Trabuco e retorno ao 'Lula 1': o que as montadoras esperam do novo mandato",
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU3dULU1FTXNMZ0hRY3ZPRXNENUtpRUNZU3FBRGVBZU1XS0dYR3k4ZDZlOTZTMlAxY3lLUnNoXzJPRHpscll0ZTlpMTFHZzBCM2otV1QtWlJMaDNIV1FHS2tDZDhRQWFYbUt2Q3ZFUW1vSG51Wnd1NEEtUEltYUlfbnQyWlBUamt6dmpKOW9sdjZPZVoyOV85S2F0ajA5eTdkUWh2WWV0ODJVUlJOVnY3YldVOExWcVFoRUVtSEJQdjZ1eGhjSVdR?oc=5",
         "fonte": "UOL",
@@ -54,12 +60,6 @@ window.NEWS = {
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSUdzaTNSeGE5YzM5SXpYTDQ2V2lhVEliME94VnMxQ1h1bkMxdkpQekd4Y1BpSV9aQmFFRnR0a3JWbXFmc0JmdHVDeGFmZnNqVTFXTllKcGljS1VQejF2dm1WRmNWVV9WZm96RHdINmtyMmpWeWhDX3NfVDExZUNzY2l3aHM2bmtKbXhuRkNDSDVQdFRNYk9aZ2UzTjBwakJzODZGNWVsajZMRjQ?oc=5",
         "fonte": "estadomaior.com.br",
         "data": "2026-12-20"
-      },
-      {
-        "titulo": "Eletrificação pode impulsionar R$ 190 bilhões no setor até 2033",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3NyZXVqWE5lanBXZEl0T3A3OXFXanBzdzhBZ0VET1lTUTgzMlRxU1E3QUY1Nl9SMmdUYzJRVnNISFdmOTdybGRFcFNhSTY5OE14TUVBREFsM3J3V3VZUTUxaEY1Tm5LUjVWdFF1VmlEV0t6RjdfblZsNnhGOHVVdHhCbVo1RUhCY0taMlVYTVQ0ZUJEU0VwUg?oc=5",
-        "fonte": "Canal VE",
-        "data": "2026-12-24"
       }
     ],
     "bioenergia": [
@@ -144,15 +144,15 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "Da geração ao armazenamento: o que esperar dos investimentos em energia limpa em 2027?",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV1FORm11N05ZSmF2QTFGSTlOSkxhc3BHbGR0YXhuT1ZHLWZ5ZVJqV2VFYXNHZVF1MmRHNXllVUlHQXBnMHgwUFdUQ00xVm1YUWttNW05TGNGWXlEd2NZdV8yc3dDYkNXaGJlRXpFUk11Z3RsRE12V3ExcFRlU2hvVmJHMFdyVS14SmhtZVJXZS1vTW14ZU1QYnF2RVlpbG43S1RZa0xOT28wVEU?oc=5",
-        "fonte": "Exame",
-        "data": "2026-12-22"
-      },
-      {
         "titulo": "Energia solar bate 80 GW, com 28% de participação no País, mas ritmo de crescimento deve diminuir",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN1BVcnNwbkJsRzlMUlo3Wkd3cjFPZ0U3TWVVckh6Q2pwdWNSRE84Yjc1N0R3RndYaUZuUjc4N3ZadFI3Rk4wR3psOWhZT3V0NUd6X2FUY0hkc0dYMmpTUDUwSERJNXR6a2tpcVNXZlI1TlF4akpGb09UMGk3S19Wb21JMWtRdWFUaU9Ib0dfcDZRSWd6XzhERXUzQXRrUU45NzZtY2NZaDB3MTZwYzN3TlpEVFhzY28wR2dmTi1ZZE00TFByQVVEOXA4QdIB0AFBVV95cUxPaFNGY0YyM0ZKc3o1cEdKNXI3ZVRXRHIzOXBkc0VNTEl0Z0R4bG1GenhrVVRGZGFobzUwRy1NX05uTkFRYUtnT1NvVHpNY2drUmJqOGZpMlRXdERTNGpaLTAzT1BqbnBNWFA3QjZGUlNTU2Q2aHNLU2ptRjBCck14ZTdHM01BTC1mdzl3Q2dyS3F6Q2lfZ3dYdDZ5OWFDMkFOOVQydGRkUVRoUU0xb0lVRUVadXBfNnFpakc0b1k5SzJvS2kyZS1WQmFJNF9tYncz?oc=5",
         "fonte": "Estadão",
+        "data": "2026-12-22"
+      },
+      {
+        "titulo": "Brasil atinge 80 GW de capacidade instalada em projetos de energia solar",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMM3MyQTgxNXdDbjRGc1VwTUVteUpxb01GdUd5WFlJdUg3cjlhWmQ0NUtVOUQxbnlVa01LRmxidW9raERPX1drSHlMUzdZNk1YVm9DbWxSZmlCa2k1VENFVXZLMA?oc=5",
+        "fonte": "Canal Solar",
         "data": "2026-12-22"
       }
     ],
@@ -199,9 +199,9 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "Cidades do Paraná ganham novas fábricas com investimentos bilionários em 2026; veja onde",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGdkNkM0QVBLMjZmdlV3MjBGTmRvWXFXMmo4QWp6M01udEdZcjVzT2NhRk4zTHU4S1RGam9SbXNOVmZuaEZDYTQtb185TzUxRXJZVmJma0hlTEpic2Q5OUdxcXk0cmRXcUwzSXZpLUxRZmhqTkFMdFVaQ04xX255MDBYSnR0bTVNamRwTkpnbHpVU2tOcC1vSW53VGF1RlA0Tk93U1pEakNxRXNWdVkySEVXZW5VaGwyOENKVy1n0gHDAUFVX3lxTE5oMnpIeGlFYWJmQVZqLVJvUlVRZGFOdjdENFlPb0szdXg5bFpCRmN3RGFnT1ZxTnRlaXFXam1qR0NqWml2a2p5ajVwOHh4M2RTZUlTSF9HOUw3M19vdHVrT2l2V3UweFNUVDQzN2FUM0NYMWRrWEE1Vk1KUnBYbEFTNElxMk9aYktqVTJDeWRJTTFORTlkWEFYMmlFLVdYLV9LRmJqcjNXQ0c2R2JpclNsQjRGTkdpT0VOeDJUMjRxbW5IRQ?oc=5",
-        "fonte": "GMC Online",
+        "titulo": "Operações de M&As na indústria de defesa crescem 86% em 2026; saiba como sua empresa pode se preparar para oportunidades de fusões e aquisições",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQX2s3Vm40eE1HUEczTDJYUlRUelBaN3lrangwSEkzdF92c2xXSkZJa0pKd2FDRFc4T1NfcXMwd0xjRmdwLUxsSHEtYVJyVnBIb21PcEp6d0Y2RnFDQlZBVy1PVi1yWDZVU0p2TXhCUDJ4QThOUmV5OW55cVdLTndWTUZXNDRIRFA4LXpBZmVra04yQ3VTemNaOC0wQ2JBaElEQ1hTVnY4Y1JIM2pqY0gxUmdhcXV6eVBuM0FlOUotWklaV3F2eC1odFExZHd0bTJOamp4UzNxeVVmMkJ0SmxSZmJfVGExNXRuZlZ0Rk90bw?oc=5",
+        "fonte": "Empiricus",
         "data": "2026-12-21"
       }
     ],
