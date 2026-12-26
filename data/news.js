@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-25T21:51:53+00:00",
+  "atualizadoEm": "2026-12-26T02:05:02+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -84,16 +84,16 @@ window.NEWS = {
     ],
     "cimento": [
       {
+        "titulo": "Com a aceleração dos investimentos públicos a partir de 2027, quais grupos de ações relacionados ao setor de materiais se beneficiarão?",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaG1aV1lBcmhqSEtGdVhHZ0hKSW02Qzg1WGJoMi12YTI1NlVBYzZrclZINFlWMGZ0X1JYRFlUMFZLNUlfWkJmaEdJX0QxZWFwM0JpR3lZdXc1NGZNZTRpVmdBYWZBNDdWdFV2b0tDY1lWbEt4cHhoU3Y4a3pzaXcwb3E3NFpPaVN1UDd0LWJtYlZSY0NGdkE?oc=5",
+        "fonte": "Vietnam.vn",
+        "data": "2026-12-24"
+      },
+      {
         "titulo": "A cidade de Ho Chi Minh busca um software para gerenciar o fornecimento de materiais para uma série de grandes projetos.",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWNmaEEzbWVKb2xBcHdsRDZ1MUx5aUd1ajVacVFCdERnN2ZEb3ZDTGpQRGdVMnNtNU1vNUhRdVNWSDR6dGo2akR3V0NtUWNYTnU2YmNUMXdpS0p2WmdyZHdDMmU5Vm5pVGZpVy1FMUI4T1BxSTRteDFTajJrcXJ1UHQtVEp3SUM4ZUl4NmswUzNtVFF0eGFr?oc=5",
         "fonte": "Vietnam.vn",
         "data": "2026-12-25"
-      },
-      {
-        "titulo": "Ouro de concreto: a aposta egípcia para erguer Gaza entre escombros e burocracias",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hTnc1T2lhZHgwOFVyaVlDaTV0SW5xYzlWcXRxOTZfbzNlSDFTN2w0cmRzaEUtdmlLeUVMeEFBU2ZUYWVwVjZ3VkF2aFMzSlpuNjhtZXpSdG8wNEE2MG1NVUxNc3NTSk1tcVFQWk5QOHFMYjA?oc=5",
-        "fonte": "pravdapt.com",
-        "data": "2026-12-21"
       }
     ],
     "comercio": [
@@ -276,7 +276,7 @@ window.NEWS = {
         "titulo": "CSN vende siderúrgica na Alemanha para grupo espanhol por cerca de R$ 3,3 bilhões | Dezembro 2026",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXVxUWg0bkZ4MlA5bmg4aVVsM3VmdFU2TzcwZHhpZnBkUnhzLWJOcEM3SDFINU42Q1A4Wk9fOTYwbFpodkZ1eVVOZElvSGhkd3ByZ0I2NTdDVGg5clZBd2F0cTI3OW5NQWM4S3Jha2F2Q0luVmwtUXc4R0ZjcG5YbFpYU0hNLTRveWUzbGJJczFkOUlTYThlWg?oc=5",
         "fonte": "XP Investimentos",
-        "data": "2026-12-25"
+        "data": "2026-12-24"
       },
       {
         "titulo": "Reserva gaúcha ganha área mesmo com a retirada de 17,55 hectares para viabilizar projeto de R$ 27 bilhões com fábrica de celulose",
