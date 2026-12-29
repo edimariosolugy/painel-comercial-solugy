@@ -1,8 +1,14 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-28T19:52:39+00:00",
+  "atualizadoEm": "2026-12-29T02:50:03+00:00",
   "itens": {
     "agronegocio": [
+      {
+        "titulo": "Agro do Brasil encerra 2026 sob pressão dos juros, câmbio e tensão comercial",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTFuRmJIWS1VMUxFUUwtWU5hbFNUR3NfajFHWXctQlpxM3pCa2tDb2pHMjV5aS0wODN2SFZ3SUhMOWc4SFdkNVBXUkF2OFBNT0tXTTlSN0ZvNVc3NlFMSkNvNGYzaEhmYUxUV3p3NTJvX1E1a2tqSWJ5aXg3RWpBRWJMSEw2d0RCbDlxUFFraEZxYkV5Q3ZlUF83NnRPZnVhYkpwek5vWVpOZjE3T1E?oc=5",
+        "fonte": "Farmnews",
+        "data": "2026-12-28"
+      },
       {
         "titulo": "Economia brasileira em 2027: sete fatores que podem limitar o crescimento do PIB e afetar os investimentos",
         "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObGpVVy01RmZFZ3dtM1V2ekVCZWdNNjF4T0hKbUgzc2xpTFRqLXZhMk1ZSXJFTG5lSVp0MXotMVNuTThWb0FGbk11NGZwbVF0SEo4dzIyLUd4OXBzUVZ5bjFST0daaktJQjVoS3NGX2JPTi05U1d0UXBZSkpWTmhydzhEMlo5Z1JXRWNyN215eFhuYzVGcFEtMHJNQ2VJdlc1VWhLVkFBcFZ4Z2dPX3phRzIyN05QZDFnWmdydkt2MWFXS2pLWlVWU1d5Y2ZGWlIxQ3hCNDY3bEZfa1JiLWExRVJ5amM3dFFnbm5qbWFtS295MU1TQVNGa0NDeWl5Zw?oc=5",
@@ -14,12 +20,6 @@ window.NEWS = {
         "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORkhQSzZuUkNnSlZDNTVuTUxQVVFlT2tRak44blllU0htU1E3c1pBdzNoTWVzYm9lSU5lcmFzV2c1V2k2cW93ZW1jdzljUmtfQXlNbDFGS2RsbC12NHZ2TVlHekdjRkoyTWQ2TkdGQ18zSVB2UEgwWV9uSzVaMjhycHdrNGVobEdHQWVRaE1VaWJPZEMtTWd0Vzl3V3NmWHNVVnhEM0JBQk5jMWx1Q0xNMF9CYTBXQU5ja0U4dExHNW93bmk3bXBkZlJqeXhsRGtXV1dEaXEyN3NmUQ?oc=5",
         "fonte": "Minuto Rural",
         "data": "2026-12-26"
-      },
-      {
-        "titulo": "Tarifas, exportações e investimentos: como a disputa EUA-China afeta o Brasil",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXJMYmppTDc1QUVPRjVIQ1N2aU1YeW9EVXVZcHlDTDVVMzNrSHdqSUk1ZWp4N1dHZkdFclRDaXV3UVRxVzZCTkkzUFEzcmlIV0s4NG5ZNXRUbm5mSTZqLTZjeU94QVkzb2tZdDlzamUzaUtVTWtWUk51c3BDa0ZleEdJd0ExVHJzRXJIV04weXNYVGxLZkxWRGtwaDNqdmQ2c2ZnUVNWenE1eVc0SmtoYtIBtgFBVV95cUxQc3hWVTM1ZnRERklOUEdvVUFCano3UGNRbmZtWDRuTzQ1ZjJmcGktODdid1pEOXN4a2VESG50dUVCcGI1aC1qdnBNLVpDV0pjakNlZF83R0djRVdRb2s2cFQ3d2FvM0E0bUptdTJGMTdEdTFhRlBkZVpkZ3JSYmQ1Z3ZBYkZfTk8tVGhyWVpPdWxSdlFDOE5SNjJkV20xUGMzZHRiVlJEZFZEbnZaNmp5c2xRa0hFdw?oc=5",
-        "fonte": "InfoMoney",
-        "data": "2026-12-23"
       }
     ],
     "alimentos-bebidas": [
@@ -76,10 +76,10 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "RRP Bioenergia, do Grupo Piccini, recebe autorização da ANP para dobrar produção de etanol",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORzNvS0JVX3pxaVZwdmI2TzJhTlJUQ09XZGRMMFRuTTJZY1NqdVMzX0ZvYTMyNnhZRXJ0UVFfWUxMOUNZNVkwSU5ha3hjYWtNQXAzTWMyX1ZrYUR2SWdtOGNhcVlnYXAzdDd1T2RteXFXMEpkTU5IMjVPdHg4dWs0dENvU2I2Q2lEXzVYRVVKMTY1T0tlTnlKazhuX0N0c0hFRWxCWVh0VmgyLXcwUFkxUnV2T2tKZ0dpMWRFbg?oc=5",
-        "fonte": "AgFeed",
-        "data": "2026-12-24"
+        "titulo": "Etanol e Biometano movimentam nova frente de inovação em Campos Novos",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQllCX2NEbWZiOXN3aEU0Q3VSdFUxcG1jYWEzR21oXzFmN0lPekRSc1BJSWt5d2hhcnlXNEpWUFF4cEk4VnRZVldYMTJKNTViRHZYWXlLY2pOQldaTTFUbk9NdDZYQlJyYW1VQ0lhZjNOWm9JcDFGN3N5b3NRMUZYV1dXRDB0RGcxclJILXZDSkUyb3lOMWZXcFVwdnY0d0dWLXZReUpxdEQ5NG8?oc=5",
+        "fonte": "Jornal O Celeiro",
+        "data": "2026-12-28"
       }
     ],
     "cimento": [
@@ -88,6 +88,12 @@ window.NEWS = {
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVFZLM3cyNlNXcmhDRk1nOFpvU1R2azFTdHcxSnFwbThsTFRLNzVGcERBa0owTFZrRUUwQzhaMkxkVl8tYk1HX3N4Z2c5YlN1dW0xb1V1T2Q3ZDdSOFdWU1hHQnFveFNkN1VpbURNZWpLYXpCV09Nbk9FMTBHaWx4aVY2S181dUZnSFd1LU5uaVh3dw?oc=5",
         "fonte": "Vietnam.vn",
         "data": "2026-12-28"
+      },
+      {
+        "titulo": "A Síria e o Egito estão promovendo investimentos e laços industriais para apoiar a reconstrução.",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOGliS0xwSEswd0RDVVdtRDRta01qanUwTTI1UGttUUxhazVUdGxBajI2Yy10d1dsREs4dEJXS3pKajhGMVBvMm9XcmFOclR6Q0UtaDJXLXRHcFJ6N25lNUVTVFdTU1NDZ3RJUnM2a3p3bC13Ykwyd2NFN0p5S2RScmkzWDF2SDFvMkFxZEhBRlBuUGdfM3pVRjJMTko?oc=5",
+        "fonte": "Vietnam.vn",
+        "data": "2026-12-29"
       }
     ],
     "comercio": [
@@ -138,15 +144,15 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "Energia solar alcança 80 GW no Brasil; Absolar projeta queda nas instalações em 2027",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRHJvYkdON0xaVjBoYXlQWUNKY2UtT1l2MjNxWi1Ba3RVT09KR0FrSnlwaFlFWFRpUy02OElZY1pOaU1OWnhKUVlFbF8tbDZ3cGVUQXNmUTRQeWtqeGFiRDZqLUJpSlpTQU95WmxXNU9UTFZzTktnZUIwU1ZlS0w0Vk8waE1rYU9qQ2V1OTZ5dTUtcmRZcTd2QldyTGRiaDFESnNLdmZRb1hyZFZSdlFHQw?oc=5",
-        "fonte": "eixos",
-        "data": "2026-12-22"
-      },
-      {
         "titulo": "Brasil atinge 80 GW de capacidade instalada em projetos de energia solar",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMM3MyQTgxNXdDbjRGc1VwTUVteUpxb01GdUd5WFlJdUg3cjlhWmQ0NUtVOUQxbnlVa01LRmxidW9raERPX1drSHlMUzdZNk1YVm9DbWxSZmlCa2k1VENFVXZLMA?oc=5",
         "fonte": "Canal Solar",
+        "data": "2026-12-22"
+      },
+      {
+        "titulo": "Da geração ao armazenamento: o que esperar dos investimentos em energia limpa em 2027?",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV1FORm11N05ZSmF2QTFGSTlOSkxhc3BHbGR0YXhuT1ZHLWZ5ZVJqV2VFYXNHZVF1MmRHNXllVUlHQXBnMHgwUFdUQ00xVm1YUWttNW05TGNGWXlEd2NZdV8yc3dDYkNXaGJlRXpFUk11Z3RsRE12V3ExcFRlU2hvVmJHMFdyVS14SmhtZVJXZS1vTW14ZU1QYnF2RVlpbG43S1RZa0xOT28wVEU?oc=5",
+        "fonte": "Exame",
         "data": "2026-12-22"
       }
     ],
@@ -180,16 +186,16 @@ window.NEWS = {
         "data": "2026-12-22"
       },
       {
-        "titulo": "Unilever investe R$ 1 bilhão em fábricas de PE e SP para ampliar produção",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQVF3dXVKX3c0SkNkX3A4UjA3X2llb2s1TEdNLThDaFRHUDZzVkJnSUQyRTJFMkFTLVRqWFF2YVl6VmU2aV9ON0J6NmRXaU82Q2g1Und6X0NDRlBfamI2ZTVockVYRmVvWnptYmFjeExORkNCN290ZDc5QnJBTnk3SGxqSnNldDl0MU1oZHg0a1JOUmNyUkNOZDVYdnlRdXNhZ3g0YmVPcTJQVUtqYXdWWWRUMFRpUFdxZmxkdlpId0czYmhtSHc?oc=5",
-        "fonte": "Movimento Econômico",
-        "data": "2026-12-28"
+        "titulo": "Montadora compra antiga fábrica da Troller e anuncia investimento de R$ 1,4 bilhão no Brasil",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMUVxdUxkTHhCTXhNZkZQTUFWZnNXLThreFVqWDgzY0Zra281WmFocjVqUDl0ZmNNYTdla3NHV2gzU2gzRG9XUmhodF9Lai16NVNsSENadGduSUNxSWRRdVV3N0c2Tk83VXBWTlRpSlotZmxVZWJENnlfc2ZOY3FNNzNLb3hBZF9xOXFHSVBlWlY2SE1LSkU5VnB3eUpHdDVKYkMwcVNUTkNBREI4OU5FQTQxMEV0T3RCX1JndkFuNVFDa2tRRGJETHlBUdIB0AFBVV95cUxNbGw2b204Tng1dVV1NTdXQ1NEUHNqeTZZU3JJMG1NX1JKLUk4RWt1WVZsTkxWaTJPMi1abDk0RElrZHBuVXZGZDl4WV9ETXBidHp0S0dkbmdBSFlKU3FpdVdXWFBIU09HZ2d2NTctMTg5MGUzT0RKbVprWlF0d3JSQzFmWHd6MnJoNFl3MW5TRGVFZTF6SzZkS2VYdGFNSk1qLWdjMVJvS1k4enk3TjFGRGxMSGNmMzNpN1RQeDZrRWJzMHpmLVlXeWgtcmd6UHdx?oc=5",
+        "fonte": "GMC Online",
+        "data": "2026-12-24"
       },
       {
-        "titulo": "Empresa investe R$ 100 milhões em nova fábrica de medicamentos em Maringá",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVzJqRkJHUEZQMjNrX3ZCblV1MDNGQXVWQ1ktLTRVT1NtRjRlVG91RS1QYkJwWGZfNU1xYkh2THJjaFFCZVBlbFFYUUJaUGJVU2lSaF9zVjVrVlhHUV82ZHlIYmhDTXdRUk1NQnFlbUd4TVZIYkJLUno1QlhGTlo2RXhqVGxLZTZ0OVpla2oyR21ZMEdBSEpSNjduc2hKd9IBowFBVV95cUxQQkwtYWFIaGFZdEEyRENmNnlxdFlfY0ZfQjJINmdkbWplWXdfTF9fOG9PVzlZLTJjb2JBRUNFNVZvM0VLejMyaUJOeXZWUW0tZzQtMDFHYk1mcmxYOGk0WDlENXR1VzZTN1VUVVdEWFBxUzlzSUMyd1FXeExMdFBNYjlPeWFnMkYwck5YOXdQUXJwNHRNUG5LN3FOOXVmMHE4U1JN?oc=5",
-        "fonte": "Tribuna do Paraná",
-        "data": "2026-12-25"
+        "titulo": "Dona da Chevrolet prepara investimento de R$ 1,4 bilhão em fábrica de carros no Ceará e quer ampliar produção de veículos elétricos e híbridos",
+        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRURtdUVkLV83emdPYmRqUVFLaEg3Sm5ZcjRNNXhEVF9uNll1aXRTZFhjSjlCTHVUN3l1M1ZaUF9ubFlKdnFRZ0NlSGY3ZjhrVXBmVzdCX2QyZ2V4a05nQkhQTHlVTzYycndYOUYtNm5jRGczUWNWRWlIcFY0MXk4d25EMXNCd29xakxkVW1xdjNQWk5ReHh4RVg4ckMyb3lOUzNLSVBuVGpJNWUxLVNrYWhKcWx2blFtc1pQblExQXBqWWtlRVhhOVhheU8xYVItc1B0TEFCamdxdXRyNTFtZzgtZGotS0FqUkhlU2d1cUVUX24wejR2SHMwbW5xODFjcWhtSWFtQ0pqQQ?oc=5",
+        "fonte": "Gazeta de São Paulo",
+        "data": "2026-12-28"
       }
     ],
     "logistica": [
@@ -257,7 +263,7 @@ window.NEWS = {
         "titulo": "Sob o radar do mercado, bilionário Carlos Slim avança sobre a Braskem | Dezembro 2026",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXVxUWg0bkZ4MlA5bmg4aVVsM3VmdFU2TzcwZHhpZnBkUnhzLWJOcEM3SDFINU42Q1A4Wk9fOTYwbFpodkZ1eVVOZElvSGhkd3ByZ0I2NTdDVGg5clZBd2F0cTI3OW5NQWM4S3Jha2F2Q0luVmwtUXc4R0ZjcG5YbFpYU0hNLTRveWUzbGJJczFkOUlTYThlWg?oc=5",
         "fonte": "XP Investimentos",
-        "data": "2026-12-28"
+        "data": "2026-12-29"
       },
       {
         "titulo": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
@@ -266,9 +272,9 @@ window.NEWS = {
         "data": "2026-12-23"
       },
       {
-        "titulo": "Irmãos Batista querem trocar o asfalto pelos trilhos com projeto de quase R$ 4 bilhões que prevê 25 locomotivas e 762 vagões",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVDFWMkRLVFZzczBNYkRxVXJ6MmVVS0wtaDh4VG5sTzJmYlFjWEg5bWVXZjMtUDhwTnRnaEVRN3VVQWJjdnhib2tqeXI2MnBFb0RBS2JDcHV2Mm1fQWlfd1c2WjBqeTJrdkptR3EtX2tpd0ZpWUVILTVqTWVISzBsbWdQaEJfRThEMTJmZzRRdmd2czVsbVJJZVRrN3NPWndMREhZ?oc=5",
-        "fonte": "ND Mais",
+        "titulo": "Klabin (KLBN11) recebe R$ 1,2 bilhão do Itaú, mas dívida elevada ainda preocupa investidores",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNzEwSVhmUlBUcXNXYlo4c0paWVk2SnRCM2JmejkzYUI0Y3doOUd0QzFhYjZpODR2YjZFNEhGaVV5el94U3lzRWowM25DYkpSUWk5NDYycFNSNTh1aHFpemdieThEbUlPWjRHRVhiZ2ZTT2N6aVdiZEh3ZG1rMEhPUFNLLTA4OEpSOFNVMlJwV3FLUGpkcVVTNXFSb3VuRmZMaDZNTGhyLWF3Rk1mZTFtSktjYw?oc=5",
+        "fonte": "O Petróleo",
         "data": "2026-12-23"
       }
     ],
