@@ -1,8 +1,14 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-29T22:40:27+00:00",
+  "atualizadoEm": "2026-12-30T03:18:28+00:00",
   "itens": {
     "agronegocio": [
+      {
+        "titulo": "Governo pede aplicação de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNY3FCazdYQ3NrVG9pZV9qQlRmOWFNZF9rVlpjYS1KeVFxSjhadm1pT0c5NHI4MlpzNHVIOHVCOEcxMWdjcU5Ga0pOdjRncDRoRk1saGJNNjM4T3pnb25DRG5KUC16MFVNNXBla19ERGhSTFR0X3ZFamxWbm96dF9HNWxVdHM3VlIycGJ2bXo5LUFOSE9WZzBDMExPckJfX0tKd01TN3ZpVnJPV0JTQl9XN1VYS2laYXhmWWVLSDUxUUxOaU45ZG1XMDJJcE8zSEpMRUdiU2tTUlhFZ3JBWFFLVlBqY01qWHJEbVJYeUp30gH8AUFVX3lxTE9DTDhuNFRibGh5a3J1NVB6b3Rjb2xHWjItMUs2cE5PVVYtT0lrS05aQ1BIcHNJbi1HSFVVeGtZOWFLWG5HaTd3aWdDaG9ZOHdSR0dPLXk2OTJkaDA3R1BtRzluOE44Y2MwazdJLXFQSEdveWVPektaMF9ZWjhodHNEb0RXZHc4am51NjNmaFlqVVNDSWNFNXk2cE1tcllJam1EQUV4cS1JNlMxdVVhdlVQRXlwWUR1Wl9aN1M0MkpTTTNZa09ZQ3FDeVVIS2hYNkcwUlVxYm1TWGhfbDREOE51dTBibU1KZDJGZ1FBdFYtSjZPQ0ZiS2RnTW9wWg?oc=5",
+        "fonte": "G1",
+        "data": "2026-12-29"
+      },
       {
         "titulo": "Agro do Brasil encerra 2026 sob pressão dos juros, câmbio e tensão comercial",
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLTFuRmJIWS1VMUxFUUwtWU5hbFNUR3NfajFHWXctQlpxM3pCa2tDb2pHMjV5aS0wODN2SFZ3SUhMOWc4SFdkNVBXUkF2OFBNT0tXTTlSN0ZvNVc3NlFMSkNvNGYzaEhmYUxUV3p3NTJvX1E1a2tqSWJ5aXg3RWpBRWJMSEw2d0RCbDlxUFFraEZxYkV5Q3ZlUF83NnRPZnVhYkpwek5vWVpOZjE3T1E?oc=5",
@@ -14,12 +20,6 @@ window.NEWS = {
         "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObGpVVy01RmZFZ3dtM1V2ekVCZWdNNjF4T0hKbUgzc2xpTFRqLXZhMk1ZSXJFTG5lSVp0MXotMVNuTThWb0FGbk11NGZwbVF0SEo4dzIyLUd4OXBzUVZ5bjFST0daaktJQjVoS3NGX2JPTi05U1d0UXBZSkpWTmhydzhEMlo5Z1JXRWNyN215eFhuYzVGcFEtMHJNQ2VJdlc1VWhLVkFBcFZ4Z2dPX3phRzIyN05QZDFnWmdydkt2MWFXS2pLWlVWU1d5Y2ZGWlIxQ3hCNDY3bEZfa1JiLWExRVJ5amM3dFFnbm5qbWFtS295MU1TQVNGa0NDeWl5Zw?oc=5",
         "fonte": "Portal do Agronegócio",
         "data": "2026-12-28"
-      },
-      {
-        "titulo": "Fomento Paraná libera R$ 133 milhões em microcrédito e amplia investimentos no agronegócio em 2026",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORkhQSzZuUkNnSlZDNTVuTUxQVVFlT2tRak44blllU0htU1E3c1pBdzNoTWVzYm9lSU5lcmFzV2c1V2k2cW93ZW1jdzljUmtfQXlNbDFGS2RsbC12NHZ2TVlHekdjRkoyTWQ2TkdGQ18zSVB2UEgwWV9uSzVaMjhycHdrNGVobEdHQWVRaE1VaWJPZEMtTWd0Vzl3V3NmWHNVVnhEM0JBQk5jMWx1Q0xNMF9CYTBXQU5ja0U4dExHNW93bmk3bXBkZlJqeXhsRGtXV1dEaXEyN3NmUQ?oc=5",
-        "fonte": "Minuto Rural",
-        "data": "2026-12-26"
       }
     ],
     "alimentos-bebidas": [
@@ -98,16 +98,16 @@ window.NEWS = {
         "data": "2026-12-29"
       },
       {
+        "titulo": "Sinch aponta desafios de pós-venda e integração de canais no varejo após compras de fim de ano",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeHZKZlBWODBicE9CZFRidTJHemsxZ3RNS0hTS3ZfSDlYZnE3dURTWGVkTVc2ZjBSejh2ZWs5TTdqdGhvSnZTV2hLbGt3MkdjZjRfbmFLV3Jnc1pYci1XeWdqSGFaNF9DZnVKUEZpbUViY29MWm1OMkJXaUhxSGdVQnRvV2RFQmRtbEo0ME5rMk5uQkRSMENwcy00MmVaUnhuU1pVNE5sQWpJbDNHc2t6dlg0RzU0U1R4bVFHRFlKM2dlUDQ?oc=5",
+        "fonte": "Brasil Inovador",
+        "data": "2026-12-29"
+      },
+      {
         "titulo": "Luciano Hang mostra bastidores da operação logística da Havan que percorre o Brasil com mil motoristas: \"Crescendo com qualidade\"",
         "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNXhkTGM0WXRWbEVEN05VdmJhUHNmenBfLU1GeTI3bXVmX2g2bWtCZVdqTUswdFlSRjM0UHcxMTJzOHVuM3dyWWpZSXV1SldEM0FOM2NUTlFnckliaHlxcTltWE0yVkF0d0ZXQkluc01zQVdwNmZ3TWxKX2c5Qnk5Yms0MlhsNXk4MkMtS1VMaVlRXy1mcUdkSXVmVUdHNFFjelhHSXRUcUowY0xiZ0c2bVhTbEhyaFV0LVdiUjR6NVNpLVdSWVB6RXZBZm16eEVjdEpsZ1ZqWDQxdzVTaEVZVHNzeFlYcko3ekwyMzlQLURZTnZHLXc?oc=5",
         "fonte": "NSC Total",
         "data": "2026-12-23"
-      },
-      {
-        "titulo": "Gravataí chega a 2027 com mais de R$ 1,6 bilhão em investimentos anunciados e entregas previstas na logística, na indústria, no comércio e na tecnologia",
-        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQd2dLa25qbE9JeHZrM0RwVWROMWFXYU9sTm51ZE14OWk3WUNHSFdrTkNZZUtJY2NqTXE1dWcyVVJLUEdVV2sybGhnMGFPYmxmVDFBNWlINVNUenNHYWttNWJuM1NlRTczaFNYMkJEdjByZmprS0pKYXdQb3RBek9qV2I1OEloYjgzbEpiLWQ4Ul9BRnY4RDExSk1Ob2NnWGMwS3VMNkxwNmlkWkpjZS1rT3l1WWVsTlFjWXM4MzhXbi0xQlNsMjV2Q1BRVVhGRkd5SkVpa1dPM2N5eFdDNjlDUlowdldGbWh2ZU9iZU50aVhWVFE0SEVQbWZMM29BV005XzNianpic0pWLTQ?oc=5",
-        "fonte": "Giro de Gravataí",
-        "data": "2026-12-28"
       }
     ],
     "energia-gt": [
@@ -159,16 +159,16 @@ window.NEWS = {
         "data": "2026-12-28"
       },
       {
+        "titulo": "Brasil ainda enfrenta gargalo na inovação farmacêutica aplicada a produtos da saúde",
+        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWHQydi1LZXNlYzAyYjYtdEJSUndfTnpfOExrYzI0QkZNamI4dTV6UWNxUnBPYXpxZXBtSG9HSUVlNWtDQnhhcklnYV91NHpFZGRPMDJleTI3OTV0cFgtbkdiSW82b0pCQlI0a25zSWd6ZDdneldOeFp2SnllaXk3RHRVdTVnR3lLLUtfeVFabG1MQnJtMWF2Tm1zV3NvSmdzZzB0bExIZUhWRUlxdTdLaEZQTkFpS0dLdERlek04cnZVcVFVUHBBWnpuSGRld3hKTHVvcndVUjFMUWllVm5lckVLUk81V2Y0dnNsTFlmUG1rQnJlakpEeEduQXN6QVhzcGo0d1Fqay1TcElYVE05YVlGYw?oc=5",
+        "fonte": "Terra",
+        "data": "2026-12-24"
+      },
+      {
         "titulo": "Empresa investe R$ 100 milhões em nova fábrica de medicamentos em Maringá",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVzJqRkJHUEZQMjNrX3ZCblV1MDNGQXVWQ1ktLTRVT1NtRjRlVG91RS1QYkJwWGZfNU1xYkh2THJjaFFCZVBlbFFYUUJaUGJVU2lSaF9zVjVrVlhHUV82ZHlIYmhDTXdRUk1NQnFlbUd4TVZIYkJLUno1QlhGTlo2RXhqVGxLZTZ0OVpla2oyR21ZMEdBSEpSNjduc2hKd9IBowFBVV95cUxQQkwtYWFIaGFZdEEyRENmNnlxdFlfY0ZfQjJINmdkbWplWXdfTF9fOG9PVzlZLTJjb2JBRUNFNVZvM0VLejMyaUJOeXZWUW0tZzQtMDFHYk1mcmxYOGk0WDlENXR1VzZTN1VUVVdEWFBxUzlzSUMyd1FXeExMdFBNYjlPeWFnMkYwck5YOXdQUXJwNHRNUG5LN3FOOXVmMHE4U1JN?oc=5",
         "fonte": "Tribuna do Paraná",
         "data": "2026-12-25"
-      },
-      {
-        "titulo": "Indústria farmacêutica anuncia investimento de R$ 180 milhões no Norte de Minas",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUtwbllES09DUUVCNEYzU0RoLWQwLXFFQ2NqY21HSlNkRGhpRGxUS3FORUJ1SW1JRW5zX0NGVHlxdlk3TWswNk5hMms3WTRXejhGa3RBV2FlQnAyN3BZS2hBLWVCaXNaMXVyY3YtYnlQb1psbDI0VDFZOHlVYnBfU1liZm9JNkUxUEN2RGhKelUyZzBMUDlJUTBwdUw4VlViYkxzdjlVYklfUndxR3hKVg?oc=5",
-        "fonte": "RCWTV",
-        "data": "2026-12-24"
       }
     ],
     "fertilizantes": [],
@@ -220,16 +220,16 @@ window.NEWS = {
         "data": "2026-12-29"
       },
       {
-        "titulo": "‘Esse é o maior investimento da nossa história’, diz presidente da WEG sobre novas fábricas",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbmNaNTNidWVEVlFIcDNQbkhXSnQ2cEVpYnhnNlZ3dE83VkpUcWhMMnlTQ3czN3plY0dVTjMyc2t5RkpwLXBQcU1yQ1F5djBQMkZyMXJOWUVsRFZCaldzY2UzTWN1NHdlSjRJY2tBNXBwd3hVZGIwbXpZSllQSFNlRnNfRHNJYW95ZXRTQU9Mb2tOb1VldmlQNEJ1MEZxSWY2WVFkY0Rud0V1WUtGMjlEWEhTV3BlcWJTNnc?oc=5",
-        "fonte": "Exame",
-        "data": "2026-12-29"
-      },
-      {
         "titulo": "FNDCT: o investimento que volta como emprego, renda e tecnologia | SEGS Portal Nacional de Seguros,...",
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUdFQnNxWWJpZUlDaC1HWU1jWmtUQ2dxMW9GUDNWMEE0Sjd0d09uakJUTU9lbFRUQ01IMnU0ZlJRNEJtSXd6b3pleklBSXlqbnAyeVdka21CVkx2UmRwb3RFX0lNNmFwUm00Z25oRGlUNEkwVUpNclBSU1VNNmg2dHBrb2k5VnBNWU1LNENRbHVsaHFEOVVyMFBabExDZG82bUhFakxDbThoWktldE5iaNIBsAFBVV95cUxQZUdFQnNxWWJpZUlDaC1HWU1jWmtUQ2dxMW9GUDNWMEE0Sjd0d09uakJUTU9lbFRUQ01IMnU0ZlJRNEJtSXd6b3pleklBSXlqbnAyeVdka21CVkx2UmRwb3RFX0lNNmFwUm00Z25oRGlUNEkwVUpNclBSU1VNNmg2dHBrb2k5VnBNWU1LNENRbHVsaHFEOVVyMFBabExDZG82bUhFakxDbThoWktldE5iaA?oc=5",
         "fonte": "SEGS Portal Nacional",
         "data": "2026-12-28"
+      },
+      {
+        "titulo": "‘Esse é o maior investimento da nossa história’, diz presidente da WEG sobre novas fábricas",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbmNaNTNidWVEVlFIcDNQbkhXSnQ2cEVpYnhnNlZ3dE83VkpUcWhMMnlTQ3czN3plY0dVTjMyc2t5RkpwLXBQcU1yQ1F5djBQMkZyMXJOWUVsRFZCaldzY2UzTWN1NHdlSjRJY2tBNXBwd3hVZGIwbXpZSllQSFNlRnNfRHNJYW95ZXRTQU9Mb2tOb1VldmlQNEJ1MEZxSWY2WVFkY0Rud0V1WUtGMjlEWEhTV3BlcWJTNnc?oc=5",
+        "fonte": "Exame",
+        "data": "2026-12-29"
       }
     ],
     "mineracao": [
