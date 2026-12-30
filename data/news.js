@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2026-12-30T16:52:19+00:00",
+  "atualizadoEm": "2026-12-30T22:41:33+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -16,24 +16,24 @@ window.NEWS = {
         "data": "2026-12-30"
       },
       {
-        "titulo": "Agronegócio em 2027: exportações crescem, mas crédito restrito, inadimplência e margens menores ameaçam rentabilidade",
-        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPNGZqUHV6UEM1MXFTQ3VuLTFUdlF3aXM1SmNaOGRBZ1JoblQ5d2dNZWFXQWpnaDBwWjdFZDlyQS1EeWVNWWdJRUxialVHUE1lMWx1OXFLYnNSZjRvdXdZWGhpd1ZxTWNseTBGRndKcWxYdGpuSkwzbl9lTENjRERCMXhYN3Y0WW0xZHRXY1RUT1dDOUZ2ZmFwa1A2el9tTTIyWUtwQ1JhbmMzZnk0cUVvVXJaZHo5bmNBUGtzbW9nUko0VW5hRnZiekliQnJ4MzBuZU5BM2JYT1VTbkNqUmtpUWRFLUlZVEY1MWg5eUt3NnZzRGUxeHZsSHNoM0kxUlBlb2w2X1lqa2d0anNnTVZObTZKN1oyakRtcFJnb216QQ?oc=5",
+        "titulo": "Economia brasileira em 2027: sete fatores que podem limitar o crescimento do PIB e afetar os investimentos",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObGpVVy01RmZFZ3dtM1V2ekVCZWdNNjF4T0hKbUgzc2xpTFRqLXZhMk1ZSXJFTG5lSVp0MXotMVNuTThWb0FGbk11NGZwbVF0SEo4dzIyLUd4OXBzUVZ5bjFST0daaktJQjVoS3NGX2JPTi05U1d0UXBZSkpWTmhydzhEMlo5Z1JXRWNyN215eFhuYzVGcFEtMHJNQ2VJdlc1VWhLVkFBcFZ4Z2dPX3phRzIyN05QZDFnWmdydkt2MWFXS2pLWlVWU1d5Y2ZGWlIxQ3hCNDY3bEZfa1JiLWExRVJ5amM3dFFnbm5qbWFtS295MU1TQVNGa0NDeWl5Zw?oc=5",
         "fonte": "Portal do Agronegócio",
-        "data": "2026-12-30"
+        "data": "2026-12-28"
       }
     ],
     "alimentos-bebidas": [
-      {
-        "titulo": "Indústria de alimentos e bebidas movimenta R$ 7,66 bilhões em Ponta Grossa - aRede",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVBiRnN5Vm9tTVVaM0RRd1lPdXFkNWVIeno4RjNLZ3dsT3hIMW1yNzdhWS1INVNiaDByejY1YWZCdTZiUE9QalAtM25YNkxxZE5udFBhV0VqMlVoNkxFVHdheXRiODJoMHBjeFFNY3RNTERLejlxamxNNFRtZUtDTlNpd3BSOHNmV2puUTREZjltSzFXMDVUcWlMb3NNUjlUTFdoTGV4RzlJdERWUEHSAbYBQVVfeXFMUFFoR3YxeTBvSmhoWWFTa2RRUlFxeWlVemFXWlJSXzZicnVXOXh0OGpiT24yUlQwSXVuUU9JdUJMd2paUFQzUF9mdnozdk44ZVU2WFpqVlpkcE9oUU9vT1JRd3BscHVJejcwcjFnWmVwbmJLYlBxVlYyNkI3UGc5MGZxMEx3X3Z0dk1rejF1dnBNUW80cGo0UzlTRkFhX2tnMjQ0Skx2OUtoMFNTdWE1Y3BQMnBmS2c?oc=5",
-        "fonte": "aRede",
-        "data": "2026-12-28"
-      },
       {
         "titulo": "Quanto vale o ROI de uma campanha publicitária criada com IA?",
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX2t3eFNKaGh3cUtUclB3TzRWT3BHQ3BScnZzTE9WVWFmUkNOOWRsNkoxNG45ZXI1c2c0cXdiWUNuamlnOWliaE1lVzVvazZpTDVYQXR1OFBWaThua1NYUW1RVTJTSnFqM3pQbXlpQVJmY1VkMVY4aTdPanFfUkR1czhHcURjSU5EcV9qejVfU3k0RVdYbDc5cUtvMGE5RTF6UGFZTkhR?oc=5",
         "fonte": "E-Commerce Brasil",
         "data": "2026-12-30"
+      },
+      {
+        "titulo": "Indústria de alimentos e bebidas movimenta R$ 7,66 bilhões em Ponta Grossa - aRede",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVBiRnN5Vm9tTVVaM0RRd1lPdXFkNWVIeno4RjNLZ3dsT3hIMW1yNzdhWS1INVNiaDByejY1YWZCdTZiUE9QalAtM25YNkxxZE5udFBhV0VqMlVoNkxFVHdheXRiODJoMHBjeFFNY3RNTERLejlxamxNNFRtZUtDTlNpd3BSOHNmV2puUTREZjltSzFXMDVUcWlMb3NNUjlUTFdoTGV4RzlJdERWUEHSAbYBQVVfeXFMUFFoR3YxeTBvSmhoWWFTa2RRUlFxeWlVemFXWlJSXzZicnVXOXh0OGpiT24yUlQwSXVuUU9JdUJMd2paUFQzUF9mdnozdk44ZVU2WFpqVlpkcE9oUU9vT1JRd3BscHVJejcwcjFnWmVwbmJLYlBxVlYyNkI3UGc5MGZxMEx3X3Z0dk1rejF1dnBNUW80cGo0UzlTRkFhX2tnMjQ0Skx2OUtoMFNTdWE1Y3BQMnBmS2c?oc=5",
+        "fonte": "aRede",
+        "data": "2026-12-28"
       },
       {
         "titulo": "EUA-Brasil: disputa sobre açúcar gera tensão, por Agnelli & Bauer",
@@ -56,10 +56,10 @@ window.NEWS = {
         "data": "2026-12-28"
       },
       {
-        "titulo": "Dona da Fiat e Jeep vai parar nove fábricas e adia investimentos no Brasil",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFZNbzQzZnJ3NlVkZEhQRWtjZWh6MmhuTkRERWVFclhRT0VndWVjeFAzbzBzM0toMkh3NE9QYVF6VkpuWWFXZXBUTkEtMWs3WXM5anY1emVqNlh0WGo2clc0V0g2T2l3WlQwNGc5dzRQZE9nMDQxTmlEMjg1dVQ1cUZkeVZ3X1RjR09vbVlEQ1BOTnJhZFh1WjNxNlU0S0RSTGc?oc=5",
-        "fonte": "O Petróleo",
-        "data": "2026-12-29"
+        "titulo": "Eletrificação pode impulsionar R$ 190 bilhões no setor até 2033",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3NyZXVqWE5lanBXZEl0T3A3OXFXanBzdzhBZ0VET1lTUTgzMlRxU1E3QUY1Nl9SMmdUYzJRVnNISFdmOTdybGRFcFNhSTY5OE14TUVBREFsM3J3V3VZUTUxaEY1Tm5LUjVWdFF1VmlEV0t6RjdfblZsNnhGOHVVdHhCbVo1RUhCY0taMlVYTVQ0ZUJEU0VwUg?oc=5",
+        "fonte": "Canal VE",
+        "data": "2026-12-24"
       }
     ],
     "bioenergia": [
@@ -110,10 +110,10 @@ window.NEWS = {
         "data": "2026-12-29"
       },
       {
-        "titulo": "Luciano Hang mostra bastidores da operação logística da Havan que percorre o Brasil com mil motoristas: \"Crescendo com qualidade\"",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPNXhkTGM0WXRWbEVEN05VdmJhUHNmenBfLU1GeTI3bXVmX2g2bWtCZVdqTUswdFlSRjM0UHcxMTJzOHVuM3dyWWpZSXV1SldEM0FOM2NUTlFnckliaHlxcTltWE0yVkF0d0ZXQkluc01zQVdwNmZ3TWxKX2c5Qnk5Yms0MlhsNXk4MkMtS1VMaVlRXy1mcUdkSXVmVUdHNFFjelhHSXRUcUowY0xiZ0c2bVhTbEhyaFV0LVdiUjR6NVNpLVdSWVB6RXZBZm16eEVjdEpsZ1ZqWDQxdzVTaEVZVHNzeFlYcko3ekwyMzlQLURZTnZHLXc?oc=5",
-        "fonte": "NSC Total",
-        "data": "2026-12-23"
+        "titulo": "STG Outdoor anuncia unidade industrial no Paraguai em 2027",
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxObTBIWXhFOHVYbUgxYmZmLTNQclNiQzFERy04UVdLWXBRZG41LUdxRlQtX25XYjd0TzZkNG5JbHJ3dUhxbGM0UWV5Vnk3US1Gb3lhOHIzM255NVktdnNCMnRKbEFKbVBTdEtJbVN3R0U4OGhBVldFY1diUU9lV2VaVjRoS20zTlRqLXZNODAtUWRGMmZOaVpDbVA4UnZSdjFXck91SFk5Y2dLdzh3ZlFRU2FTbnU3OWg0eWdjcHNhX1dCczRfWjZiR1BEQ3ZfZE1yNDQ1b2ROeHV0UnFMWGUzUTJrVVFCSTZfUHNjRkp1WkRPUlU?oc=5",
+        "fonte": "Portal UAI",
+        "data": "2026-12-28"
       }
     ],
     "energia-gt": [
@@ -144,20 +144,26 @@ window.NEWS = {
         "data": "2026-12-30"
       },
       {
-        "titulo": "Após três anos de espera, ISA Energia recebe licença para obra de R$ 2,7 bi em transmissão",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcVdULXlwMHlZRHBSelQzZEloRS1yUm5uS0o5d29wdFRsXzZ2Mm80Z09KYzUxVzk4NjBqeVYyVmdPdHN4MHU2X2VfTTFXd2daZEtsZlQ5dGc4UV9IZ1ZZUm92T2FtM0pxWUQyeDlqZkFJMEpMV1VOb2JOZTlHaUlpWQ?oc=5",
+        "titulo": "Transição energética mobilizou R$ 690 bi em financiamentos no Brasil em 10 anos",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sY3liZjluUmQ3R1lzTXI1UVpobkFNcXBsd1ZfQ2kxOF9vRmtVSE9PZl9EdG1aYXoxLVlzcWk4X3hRM1dJX3I5cUl1WG93Y3VjLThmUkVMRExwS1Z1M3hETzhrVC1NV3o5dzNHS0c5c09DYjhmN2xxMUFuSQ?oc=5",
         "fonte": "Canal Solar",
-        "data": "2026-12-27"
+        "data": "2026-12-30"
       },
       {
-        "titulo": "Qualitas Energy adquire projeto de 168MWp de energia solar fotovoltaica e 1,34GWh de BESS no Chile",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeHFDV3JpZlhNcWRqaFdKQUFfd3BObWl2QVZfRGpxaFllZjhoUDdzUDBXUDFCVTdSaHlhOHl4M2FPZHJlOVVKekc1WldQWHp1aEZvaWxBeXNuRVFLaG8tbDRiN1g2WEdaQ1N0dG9ZT01BTjdzZUNhNVhDMkNZcE92WmRjN1FISGNGX1NJYndiZTRNWllEamF5TkREVDVvNngzZFZEbkhWMkRnR3p2emV4QjJrX2d3VnRXSFRqSVo0NURYcmd0aHhEWjNDXzFac1lCNWF4cA?oc=5",
-        "fonte": "BNamericas",
-        "data": "2026-12-23"
+        "titulo": "Energia renovável: Nordeste concentra 57% da expansão nacional, mas enfrenta desafios",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMWtuY2hUQzk0NzRpbXVKX1M1YUpkMllnbGlPTEt5dFZPa1gtbThvNkd3Y1MtcVE1b05ITFRHdU5uZzFhQkpGeDRIdUlFTkRzZFpGakZPMVV0YUxpM2YzUzBNWGRGa1FDWWxQZ1F3LUtoeGhEU1p0X1laalJhMjlUVXdWanN2QkxaYjVrdS1oYlVzaG1qQTFZbTJ4blplLUIyMEhBWGo0NGZXdUNkMVdHRFRZYkVkWS1RT3p5djNKYVdnZGVvVWpucmxwT294ZGZQbjhvS3k5UzFhQ0daQnc?oc=5",
+        "fonte": "Diário do Nordeste",
+        "data": "2026-12-28"
       }
     ],
     "epc": [],
     "farma": [
+      {
+        "titulo": "Decreto consolida marco para produzir no Brasil tecnologias estratégicas do SUS — Ministério da Saúde",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT1Q5T3hDZ09VQmFCNzA0MGJsQUwxR0Z0YVJld3BrUE1pczlUNnNlNXA5OUdUQ2JBQzVzZTRfSFBkd0hZQ1UxS0hiLVFrcnc5MG9NR0pRUGR3bFhNUmxqdE02cG9UT0QxMkJZTVNJSTZzTWU5OWJEQjFXMXMxN3VERGQwTC1DQmVMTGhKRWxPSzN5TXBiOGJQMjc4TE5YWjlESURhVWZFX1JaMkpKWVVudUY5aGQ4a0d6Yzg0SXRxSVBXM0FhOU5rOFBUWDhBeG1Yek5hamJNVDhDQQ?oc=5",
+        "fonte": "www.gov.br",
+        "data": "2026-12-30"
+      },
       {
         "titulo": "Ricardo Geromel, cofundador da FCGI: “A China é um dos potenciais futuros da saúde”",
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLcThDMTMzc3phSXhoUG1Gek4yR3hiTHc3MVdfZEJ2OFR5ckxYUDFtbG9PY0FnWWdzRTlobDluRlQ4djRRdDVoZDU0TmY5eGg2aUNRb1ZsZjVlVUhIV3pFUU1TNGNRS0VNMUpNc2s3UDQ4WEU?oc=5",
@@ -169,12 +175,6 @@ window.NEWS = {
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVzJqRkJHUEZQMjNrX3ZCblV1MDNGQXVWQ1ktLTRVT1NtRjRlVG91RS1QYkJwWGZfNU1xYkh2THJjaFFCZVBlbFFYUUJaUGJVU2lSaF9zVjVrVlhHUV82ZHlIYmhDTXdRUk1NQnFlbUd4TVZIYkJLUno1QlhGTlo2RXhqVGxLZTZ0OVpla2oyR21ZMEdBSEpSNjduc2hKd9IBowFBVV95cUxQQkwtYWFIaGFZdEEyRENmNnlxdFlfY0ZfQjJINmdkbWplWXdfTF9fOG9PVzlZLTJjb2JBRUNFNVZvM0VLejMyaUJOeXZWUW0tZzQtMDFHYk1mcmxYOGk0WDlENXR1VzZTN1VUVVdEWFBxUzlzSUMyd1FXeExMdFBNYjlPeWFnMkYwck5YOXdQUXJwNHRNUG5LN3FOOXVmMHE4U1JN?oc=5",
         "fonte": "Tribuna do Paraná",
         "data": "2026-12-25"
-      },
-      {
-        "titulo": "Brasil ainda enfrenta gargalo na inovação farmacêutica aplicada a produtos da saúde",
-        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWHQydi1LZXNlYzAyYjYtdEJSUndfTnpfOExrYzI0QkZNamI4dTV6UWNxUnBPYXpxZXBtSG9HSUVlNWtDQnhhcklnYV91NHpFZGRPMDJleTI3OTV0cFgtbkdiSW82b0pCQlI0a25zSWd6ZDdneldOeFp2SnllaXk3RHRVdTVnR3lLLUtfeVFabG1MQnJtMWF2Tm1zV3NvSmdzZzB0bExIZUhWRUlxdTdLaEZQTkFpS0dLdERlek04cnZVcVFVUHBBWnpuSGRld3hKTHVvcndVUjFMUWllVm5lckVLUk81V2Y0dnNsTFlmUG1rQnJlakpEeEduQXN6QVhzcGo0d1Fqay1TcElYVE05YVlGYw?oc=5",
-        "fonte": "Terra",
-        "data": "2026-12-24"
       }
     ],
     "fertilizantes": [],
@@ -206,15 +206,15 @@ window.NEWS = {
         "data": "2026-12-29"
       },
       {
-        "titulo": "China avança sobre a ferrovia que liga o coração do agro brasileiro ao Porto de Santos",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOEVLXzFXLUlUd19uV3czekdUVHljZmY0ZnFEWTdvNXhfdHRuQXlEblBZampHVUhpSkVQQnlaZ2pOdV94NElxVnlEUEszMkVKc1ZJRUZGRU53dEQ2NzFOVFhoVTBLMmJPQTlTTGhNc2VPZEk2T2Rub0E3ZWs4My12MEpJdWRBa0N5My0yYWtCdTk3VlhEa01sSll5ZW5HWUZ1R1UwZVN0M0xQOHBl?oc=5",
-        "fonte": "Gazeta do Povo",
-        "data": "2026-12-23"
-      },
-      {
         "titulo": "PLANO NACIONAL DE LOGÍSTICA PREVÊ FERROVIA PELO LITORAL DO NORDESTE",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOXzM1cG5VMjVQc1JFOVc3UXNoUlJOd3dhN2Z6b3JyV2ZUR2Fmajc3cmgtSnVydVk1OXJiR0xwYlk2RDRzNXlWbHJZM0xOMDROYm1SSmR4cFRQWG9Xdjk3VXJDRVFzLXZMRS0wS3ZHUGFaTjlGWVBlUVJKZFdTMnc5ZkJDQ1lCRVpDNFdiWl81aTk1TXo3TVVYZkptSEZfSjFEVmphZzhSak50QnNhc3F2RmM5dGU4aEw5LWROMg?oc=5",
         "fonte": "Bahia Econômica",
+        "data": "2026-12-28"
+      },
+      {
+        "titulo": "Portos do Paraná movimentam 73,5 milhões de toneladas e recebem R$ 7 bilhões em investimentos",
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeDFXUk83c3A5cHVVQ0V6ZDRQS1M5X3p0Y19YYUlOTDBNMTRrOEZrU3ZreEJHZE9ZeHc1RjBvS3J6OTZ4bzNjOXVkUFQyencxMkk1Wi1aX2FfT1hueFdEYkt2dDg2Qk1YOXVtYXdmYVdNLTlYVEpaRGFCTDU1VGVvNFpXZ25fdkhBVUdpMm5zdjhXY2VhUFBUUFA2NldETVhrTlQ2VTRkTnA3Ym85RHpnaVB4Q013ODdNM3k0eG9NZXBDcXZWOTg3dU9GemVjTl9fSUFV?oc=5",
+        "fonte": "Minuto Rural",
         "data": "2026-12-28"
       }
     ],
@@ -240,16 +240,16 @@ window.NEWS = {
     ],
     "mineracao": [
       {
+        "titulo": "Política Nacional de Minerais Críticos e Estratégicos impulsiona nova etapa da industrialização mineral do Brasil",
+        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMkdGRmtBcVhJV2p4YWQyQTVMOHRnT1V0SXFYYjhPME9GMU1tRGg5TDZaRnM5TVNXdVZyTW9uRzNEd0M5ZkVpZk9BaEdlYmJVTjBqLW5IbUJQZHNYaHRJaXlZU0tpMmtkcVpMVU1KMWp6bVk1YzBIX1E4bkhCNTFLeVlFb19NSjcwb294TnB1Vk53TkZsWWh6d0lEc1F1Ty0wRzd0RnY5YmE1ZWM3M1hQcnJTbGFXd2QyX1JjcHNWQzJIUjNJNnJFTU1PM1VVOWJGVTBza3JGb0dwbkxGSHctLXFhUjJhcUtrMkIwejZWUHh1Zl9MY2NIckFFNXluUWgzZGc?oc=5",
+        "fonte": "www.gov.br",
+        "data": "2026-12-30"
+      },
+      {
         "titulo": "Fundo de minerais críticos capta R$ 400 milhões para investir no Brasil",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNak9yN2xWSl9acnZVamVWMFJKTHVQWGx6bXZtbTEtQVZJejNlNVFfRnI5b05rdHIzVGNfUmdIYmtkZHF3WlFUOWlOUDJMdzdtM1hLWFY0Nk9FQzNWVnFyWVJvcno5MnNHclcwd0VuQ2F1U1ZhTDJWSlAwM3Roc0lRalpjc2NXekdNVDUwQk14bmRYX2FLS2FqaGE5VS1qSXlr?oc=5",
         "fonte": "Portal BE News",
         "data": "2026-12-28"
-      },
-      {
-        "titulo": "NEGÓCIOS | Retrospectiva 2026: os fatos que marcaram o ano na mineração brasileira",
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZlA4R1JkQWJ2RUVtYVZRdGFhbEZTZGJuSFNxZmNJSlZpWWlaMWJVSEdCOVFxMkwyRzhTTVZuTGZlcU5UcmkxUU1iRGdKMDBIV2hCMVd1STctTTI2elVaX1pkWDVvT0dpak5sSWpqQWh6SklxQTNfV0dVbEpuS1kwaDlPRnd3U2Z5b3BEV3pHTE9YYlY0a25vOFNKYmxBbHAweklSaVMweUJnZ2pI?oc=5",
-        "fonte": "Brasil Mineral",
-        "data": "2026-12-23"
       },
       {
         "titulo": "ZPE do Açu e minerais críticos: O Brasil além da exportação de minério",
@@ -260,16 +260,16 @@ window.NEWS = {
     ],
     "papel-celulose": [
       {
+        "titulo": "Setorial Papel e Celulose | Dezembro 2026",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWHRudlA5eW51YjlqeFJQZ1F6N21SVjZQTkVncGdYcnVaMjZ3WW9wZERTN0xNYVJwUzNnTnZIWXoxN094UU04V2QyUnhiLTdyMG1ieDBpSHBEMkRVdUpPNnNkdHo5Q0hSUzFqcmVpMkhUeGpoVmpFUXkxVm1RbndGbFVFN1hQZXZzeFpDXw?oc=5",
+        "fonte": "InvesTalk",
+        "data": "2026-12-30"
+      },
+      {
         "titulo": "Sócio chinês? Magalu dispara 12% na bolsa com notícia de negociação com JD.com | Dezembro 2026",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXVxUWg0bkZ4MlA5bmg4aVVsM3VmdFU2TzcwZHhpZnBkUnhzLWJOcEM3SDFINU42Q1A4Wk9fOTYwbFpodkZ1eVVOZElvSGhkd3ByZ0I2NTdDVGg5clZBd2F0cTI3OW5NQWM4S3Jha2F2Q0luVmwtUXc4R0ZjcG5YbFpYU0hNLTRveWUzbGJJczFkOUlTYThlWg?oc=5",
         "fonte": "XP Investimentos",
         "data": "2026-12-29"
-      },
-      {
-        "titulo": "Eldorado Brasil Celulose tem novo CEO e avança na reorganização societária com a J&F",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWxLMGtiaFhjNm5DMzJudnVQQTBwb2wyQ280U2NWanBNaGlTY3JtNjFaZGdaU3JDa0JRSFIwUnVKM0hGTW1GNWNYb0dCbUtMQzVFaG9NWDRFbFhWUERaVTREd2NCcmJrbElXT21oTW5DVEwySXRJLXM2aE1DRWcxZzI5Slc4QmRhVXNVY25QUnVETFhTY0d4eWxhTEV5aExncjBHbncxYkhteTFEWERmYmp2eno3QQ?oc=5",
-        "fonte": "AgFeed",
-        "data": "2026-12-23"
       },
       {
         "titulo": "Brasil pode assumir liderança mundial na produção de celulose até 2032 com expansão de 11,5 milhões de toneladas",
