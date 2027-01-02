@@ -1,6 +1,6 @@
 // Gerado automaticamente por scripts/update_news.py — não editar manualmente.
 window.NEWS = {
-  "atualizadoEm": "2027-01-01T23:22:51+00:00",
+  "atualizadoEm": "2027-01-02T16:00:35+00:00",
   "itens": {
     "agronegocio": [
       {
@@ -50,16 +50,16 @@ window.NEWS = {
         "data": "2026-12-26"
       },
       {
-        "titulo": "BYD supera montadoras tradicionais e assume quarta posição em vendas no Brasil",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOU80a25yT042QnRNd1dsbkUzOVdzWXNEdFpkRWFDcFlnRUpNanVpY1kyS0ljOWU3NzNPd1RCSUVnRnJvVUlrd2NiczFzbWlYbnZ3VTJsMU81dDJhRWNkUTdMTkxBRk94VUFfbVBneENOVkcyZUlCT0pOSjcwMHY5dFpzVi10RlgtRWNhN05lRWZ0eHFDRHRqRW9ERE9MbUU3WWd6b242d2xsTEJfNXR0alFXdU5sVHc?oc=5",
-        "fonte": "Portal IN - Pompeu Vasconcelos",
-        "data": "2027-01-01"
-      },
-      {
         "titulo": "Comércio em alta e novos investimentos são destaques na aproximação entre China e Brasil, aponta agência chinesa",
         "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLVF3aXRUWVozbVFnTm1sZ0xJaXpTQ3ZoSWRCTWxrZWVoSzlHSWdRdHI3b0pYNDhQUkhYeDFVZVVrVDlqbnoxb2g5VTRqWkRTUjY5MHE2aUlTVGF5R0xlNHZXZnNvQk5QVDk1RW9XZl90aUJDdW5XVG5CdmNiOFE0VUwzcEtXNXNzVlY4clQyM0F5RGtVNkpXUTRXengxSjZwc2hMdko2X0tKLU05QWRuLWN0Ym1yaTd5VG9TX3draHlJVHp4eDFiOXh6ZDMwLTBmalIyeQ?oc=5",
         "fonte": "Comex do Brasil",
         "data": "2027-01-01"
+      },
+      {
+        "titulo": "Carros chineses: ameaça ou oportunidade para o Brasil?",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbEp4RE05T3BZUUxoOUk1QlZNdDVMcW96Y1hKa1RJUjZDeXhVQ1RyXzlhWEt6RmxzUE5YS2RzczhoQ2dsVEo2eG9MSDlEVmVzM0I1ZzBua0NzUDJJcGlDd05fdlE3bFZ6YXdEbnl3bDItMFIwemVLUHJIckhoUGNjVlAxT3Q4ekxrdjFxbmVNTjV5ZVJ0c2oxVzZIel8wd0hia2xzMkhYdWJPQVJ0d25SZGl4S2xRaVI4MEhxbVhIZTVUX2paLUlQSUp2SDltUVk?oc=5",
+        "fonte": "Terra",
+        "data": "2026-12-31"
       }
     ],
     "bioenergia": [
@@ -76,22 +76,22 @@ window.NEWS = {
         "data": "2026-12-28"
       },
       {
-        "titulo": "Usinas de etanol movimentam cidades e atraem bilhões em MT",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVRfTFd1T3VPTVJRT255LVAzcUFRVXN2bnJLSFpsM1QzYWpMeTd5RXIxb19JcDlETzNyRUNxYkE5bm44RUFJSXFUaEQ5NEMtSU12MWRtbmEwUzZzN2NRdmkwQllvUlJrSFhsQkZWeGJKZTNDai1YdDFKeVJhMzBmdDNvMzI5VVgwVzVaM3hYOU8zdEY3ZFZ2T3ZyMm5oekpod1B3OUxLbw?oc=5",
-        "fonte": "MidiaNews",
-        "data": "2027-01-01"
+        "titulo": "Impulsionado pelo milho, setor de etanol atrai R$ 27 bilhões em investimentos em MT",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN25KUkI3SjE2LW01QV9zZEVYLWxxaEF4V2pPRmRfUjNmYndJMmhfbGszWnptSUNlRkV5STVmUEVGT1hkVjg3a0thSW42ZENrN1BkWVlKaE91bG1qWGZXZUNhQVc0NHA4Y2R6SzAwTmE1cEJnWnRxa0hvMUVjdDlDbVFjaElOSUoyS29NTGUxMmMySVJRRDNxcXFoUnFXSEpSOVJXQ3ZiUlBxRHVnM0xab1M5blhhaFlCdDZGb1B4dm13M0Uz?oc=5",
+        "fonte": "SEMANA 7",
+        "data": "2027-01-02"
       }
     ],
     "cimento": [
       {
-        "titulo": "Hung Yen abre caminho para o desenvolvimento de uma indústria de materiais de construção moderna e sustentável.",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOHg2TDRTZ2d4VFM2TWNVOXhNd2tuenBmLTNPbmlzZ2UxV1FpbUdYcFNnLTZkQnZKVnFHWUNJRXRVTkFmMVViUkVGd0M4VE1ISDg0akhKakJwS2gwWkk2SlJWSVQwME9IQVYwUmZ2VUxIQ0poTzEtVjJ5M0pzZWtoOGowdHlSVS1EdDUyUmx0NmVSMWZHcDlZdFlrdElnMlk?oc=5",
-        "fonte": "Vietnam.vn",
-        "data": "2026-12-30"
+        "titulo": "Ricardo Cavalcante faz balanço de 2026 e avalia perspectivas da indústria cearense em 2027",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdGNIWXlFT01mV1JZV29nSVJoa0paX2tKN1FoazdJRkVSeFFNZFB1OEV5c3MtM19OU0xqR09GczMzZkMxMnZoRzBHSi1hUkpsc3FWZmcxUUZkYzN5Tk9pQUZ2VDNwNjhQdFZaekswV3hReVhJNkFpMkRoWDdvYUstZzFTRnpYNDJzbW1sUXdTRUpOdw?oc=5",
+        "fonte": "Economic News Brasil",
+        "data": "2027-01-02"
       },
       {
-        "titulo": "Hung Hien 68: Um marco histórico de 10 anos no desenvolvimento do Vietnã",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNODRONVg4bzV2SWdWeXhhSU9kQXpidzcyQlFibnlGNXQ4dS1XRXNsQVJORktrZ0xaSUxRTllmcW54Y0kzaDJ3bllMOHVsT3d5TFVPT3ZqcXJRU2hFeDBvcmhSQWFRQS1XVXE0bzhFSzZFelIwcGJHOEJhb3NRSENQU0hNOXdzTjYtVlc1VERra0o0RnVnY2NKa2ZuUXB6R1E?oc=5",
+        "titulo": "Hung Yen abre caminho para o desenvolvimento de uma indústria de materiais de construção moderna e sustentável.",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOHg2TDRTZ2d4VFM2TWNVOXhNd2tuenBmLTNPbmlzZ2UxV1FpbUdYcFNnLTZkQnZKVnFHWUNJRXRVTkFmMVViUkVGd0M4VE1ISDg0akhKakJwS2gwWkk2SlJWSVQwME9IQVYwUmZ2VUxIQ0poTzEtVjJ5M0pzZWtoOGowdHlSVS1EdDUyUmx0NmVSMWZHcDlZdFlrdElnMlk?oc=5",
         "fonte": "Vietnam.vn",
         "data": "2026-12-30"
       },
@@ -144,6 +144,12 @@ window.NEWS = {
     ],
     "solar": [
       {
+        "titulo": "Transição energética mobilizou R$ 690 bi em financiamentos no Brasil em 10 anos",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sY3liZjluUmQ3R1lzTXI1UVpobkFNcXBsd1ZfQ2kxOF9vRmtVSE9PZl9EdG1aYXoxLVlzcWk4X3hRM1dJX3I5cUl1WG93Y3VjLThmUkVMRExwS1Z1M3hETzhrVC1NV3o5dzNHS0c5c09DYjhmN2xxMUFuSQ?oc=5",
+        "fonte": "Canal Solar",
+        "data": "2026-12-30"
+      },
+      {
         "titulo": "São José economiza R$ 16,2 milhões com energia limpa",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM2hMeDR3VVFRV3RyOVptaUJfa3piZ2dlM01ZUGY0bENFWDV0ajl5QVlRYWd6d3FiNjg1WnZHWldHTGhXODdzWDFUcmhLMlF6TzFfMUk4cWpBeDBEOExlWDBIeE5vZFQyd3hBWjYtajQ3anFfZWZIdWpYWUdPMk1HUV9Kb3M2clVGcXRtVG1sR2RjcTgwSEp0cHNnQmpDZjJGYTNNYmNPYw?oc=5",
         "fonte": "Prefeitura de São José dos Campos",
@@ -153,12 +159,6 @@ window.NEWS = {
         "titulo": "Energia solar deve receber R$ 15,5 bilhões a menos em investimentos em 2027; entenda",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ214RW5FU2ZiWFo1TkVsdExqZm9MSm8xVDFzSW5CbERRWkl4MDVSTElGNGl6ckJUWmdsaF9YekdhUURSYTJvVG84N2lZT29WNFlOQ2p6em1MMTZ4WE5UZkRscXN3dGpXS2xxNjBWbkZJMmVPX3lnN05iSnlfZXpVcGhLWVZMN0ppZnl6TndvVFYweXFpSUFVbXlsbGR6V2ZuNzhWbVE0Zw?oc=5",
         "fonte": "Exame",
-        "data": "2026-12-30"
-      },
-      {
-        "titulo": "Transição energética mobilizou R$ 690 bi em financiamentos no Brasil em 10 anos",
-        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sY3liZjluUmQ3R1lzTXI1UVpobkFNcXBsd1ZfQ2kxOF9vRmtVSE9PZl9EdG1aYXoxLVlzcWk4X3hRM1dJX3I5cUl1WG93Y3VjLThmUkVMRExwS1Z1M3hETzhrVC1NV3o5dzNHS0c5c09DYjhmN2xxMUFuSQ?oc=5",
-        "fonte": "Canal Solar",
         "data": "2026-12-30"
       }
     ],
@@ -199,10 +199,10 @@ window.NEWS = {
         "data": "2026-12-29"
       },
       {
-        "titulo": "Manaus está preparada para a expansão de uma indústria de R$ 250 bilhões?",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTDQ0ZWdvLV9FemVHcWJFX3FTUnRONzBqdXY2Uk4yby1PY2xuNDduNkpHZWtDYXg3N1R1R0JlaFdUamFLOGZieWl4YlBmdm5RRjVjNWlOUktzb01RYUJ5dnhva2wyUzBoSUp3dnNQOHI2a2hvV1lZNDJBYnVSc3dOVFVINm80ZXBSZk5rYzBVbjlZc2xDQ2RRV1dQNjdicHp6QTQ2RmZlVEVob3FOaGlGUlJqYlhwOGJnS3ZZZnZxc0F4Qy1Ea2hhR29CWjRqbzVndFIyTlZ4ZnUxWHZ1QnhZZNIB7wFBVV95cUxOSEJjaTdtUWk5b2U1MFpQODRYYkFQOWI3ejNRYzJJSWk2Tllsb2pmNXQzVDI2eVdualRfWUZlZ0tkR1p5cmZMRE1HWEVDSjR0VmFZQldDWkJ6elNCZUg5X3RyVzdBcm5aNkRveEFaNEFtV2V3VVNvVEQ1M0JOVkpIMVZvQkRUUEN3dEFSMm9SQ0REOUlZUTZoSGpRWms4anQ3U2VsRE5BQ2cyT2tDOTdlOGNQNWJ2S0tJeDJOWExLTjMwN3hNLVFaVktPd2dSbWNpOGl0LWpNTHFqSWFFTFN0eHpLSHJyWVZjME5rSFo0WQ?oc=5",
-        "fonte": "G1",
-        "data": "2026-12-31"
+        "titulo": "Futuro da indústria também se decide fora das fábricas",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT2lJbmExY0lOUHg4WVpQU3ZYLTdra01qOWFfZHVzTVpVeWt3cGlNTGJhQzhxYy00bVBXQTlVSlV6YVVUU2pLRmp4MGNqbzdSbDFJWEpWejlJZEFSdlZXUktXa1AyZ0o3aFAxNXNQSVhhUWNzenVndDQ4THA3SUMwWGp1emlzX2FrM19CZEFSZ19neW1lUEsxZk9YZDRLTHE0cVVOODBB?oc=5",
+        "fonte": "Gazeta do Povo",
+        "data": "2027-01-02"
       },
       {
         "titulo": "GM compra fábrica no Ceará e prevê investir mais R$ 1,4 bilhão",
@@ -233,22 +233,22 @@ window.NEWS = {
     ],
     "maquinas": [
       {
+        "titulo": "\"Reindustrialização deve ser uma prioridade do Lula 4\", diz presidente da Abimaq",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPakVwUHhrV2ZFVzdydjhqMVB4RW4zendXc2ZEdVd6WXp6WGV6bEtMazRJRHpfSWVZVzZIVWRIQU5pcUtKQmYwVUxkTldPTTViNUV4bmlyOENKbEtfbXJxdVY0dkp6ajR2NFZNY0hRc1dLNmJ0NHptaGxRSmU4djN2T01wRlVWbUNzT0otRWlSTTk0bTc0bHJrd3h2SkJ6MlI2dlY1M0F2R1RTWVJzZGFJZmllUXltSXEtNy05LTF6V2NQOHh2?oc=5",
+        "fonte": "brazileconomy.com.br",
+        "data": "2027-01-02"
+      },
+      {
         "titulo": "Gino Paulucci Jr. | O que a indústria espera dos próximos 4 anos",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbGRNckpLZFBXS19OSFhhOV9GS0J5dXhlbm5HYUZOcEdYZGVRdHVwOHNvZnRzZVphOHZaWHVDRVc0VzZfcDNzbWFYbG1hMFhZdnRnOXdCN1FwZWVYTDZQRW1QcUxJdXBaUEJmT1E0ZUFnbkNJNktpXy1OY0dIaEF2Wmc1WFFOXzlV?oc=5",
         "fonte": "Poder360",
         "data": "2026-12-29"
       },
       {
-        "titulo": "‘Esse é o maior investimento da nossa história’, diz presidente da WEG sobre novas fábricas",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbmNaNTNidWVEVlFIcDNQbkhXSnQ2cEVpYnhnNlZ3dE83VkpUcWhMMnlTQ3czN3plY0dVTjMyc2t5RkpwLXBQcU1yQ1F5djBQMkZyMXJOWUVsRFZCaldzY2UzTWN1NHdlSjRJY2tBNXBwd3hVZGIwbXpZSllQSFNlRnNfRHNJYW95ZXRTQU9Mb2tOb1VldmlQNEJ1MEZxSWY2WVFkY0Rud0V1WUtGMjlEWEhTV3BlcWJTNnc?oc=5",
-        "fonte": "Exame",
-        "data": "2026-12-29"
-      },
-      {
-        "titulo": "FNDCT: o investimento que volta como emprego, renda e tecnologia | SEGS Portal Nacional de Seguros,...",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUdFQnNxWWJpZUlDaC1HWU1jWmtUQ2dxMW9GUDNWMEE0Sjd0d09uakJUTU9lbFRUQ01IMnU0ZlJRNEJtSXd6b3pleklBSXlqbnAyeVdka21CVkx2UmRwb3RFX0lNNmFwUm00Z25oRGlUNEkwVUpNclBSU1VNNmg2dHBrb2k5VnBNWU1LNENRbHVsaHFEOVVyMFBabExDZG82bUhFakxDbThoWktldE5iaNIBsAFBVV95cUxQZUdFQnNxWWJpZUlDaC1HWU1jWmtUQ2dxMW9GUDNWMEE0Sjd0d09uakJUTU9lbFRUQ01IMnU0ZlJRNEJtSXd6b3pleklBSXlqbnAyeVdka21CVkx2UmRwb3RFX0lNNmFwUm00Z25oRGlUNEkwVUpNclBSU1VNNmg2dHBrb2k5VnBNWU1LNENRbHVsaHFEOVVyMFBabExDZG82bUhFakxDbThoWktldE5iaA?oc=5",
-        "fonte": "SEGS Portal Nacional",
-        "data": "2026-12-28"
+        "titulo": "Resolução GECEX Nº 1016 DE 30/12/2026",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ic05JVFBzUDRldGlsNU1GU3FkekM4VV9nOFRlNGZPTTM5YVc3OHVqZ2J2V0NtNDVBSENxTklvOUNXQzZ1akZZQ05RR0N3NjdsYmxqTkppZm5MUUxhZVE?oc=5",
+        "fonte": "LegisWeb",
+        "data": "2026-12-31"
       }
     ],
     "mineracao": [
@@ -300,19 +300,26 @@ window.NEWS = {
         "data": "2026-12-31"
       },
       {
+        "titulo": "Saneamento tem R$ 57,6 bi em projetos à espera de leilão, e setor aponta juro alto como entrave",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNWZrb0h0X0h3UXAzQkhYUVRzOGNwQnI3VHhQT0hkY0ZBVTlxUGlPdXE4QzRacmJteHJkQm1EV0xPN0cxYU5oOFVOcnM1ZFdpVDJERExSc2J3X3hSc3hTSS1KeGtPWlZXdl9Cb0RBdWIzR1JxX1lIa01FZjhERFd1UXRqZ3g0U0VxRmVPVXdIQU5Cczh5aUg5ZnNvYlZMUXpZR2Z5UnFZRGF1Zmw3ZDBLOGtxNkp5bnUxa0xZSTNJUUQ2LVlIU01xbjVtZGQ4TjZfRkpXMHBKQzFoU3c?oc=5",
+        "fonte": "Jornal de Brasília",
+        "data": "2027-01-02"
+      },
+      {
         "titulo": "Ratings ‘brA-’ atribuídos à Raízen Energia S.A.; perspectiva estável | Dezembro 2026",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXVxUWg0bkZ4MlA5bmg4aVVsM3VmdFU2TzcwZHhpZnBkUnhzLWJOcEM3SDFINU42Q1A4Wk9fOTYwbFpodkZ1eVVOZElvSGhkd3ByZ0I2NTdDVGg5clZBd2F0cTI3OW5NQWM4S3Jha2F2Q0luVmwtUXc4R0ZjcG5YbFpYU0hNLTRveWUzbGJJczFkOUlTYThlWg?oc=5",
         "fonte": "XP Investimentos",
         "data": "2026-12-30"
-      },
-      {
-        "titulo": "Capital Infra: transporte, saneamento e infraestrutura social devem liderar investimentos em 2027, diz Dal Pozzo",
-        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYmZoWTNremF2Q2hFTkdQamZGZVFOQlZfdDUxcVpCQlduOUxOQzYzdXJtZTYzYU16X09qbjRkVXVxYk01YXJiMUpHVkM5bFV1MzBsUWxyQzV4WmtmOU4wd1NwNmJZai1HUWFXWlg1VUZqWEdkbWcwSjB0SUhaMTI5SWtURWszVFhLWTN1N1gtQm5vLV9zU1pXLXhNQ1BzbTlhY1pBOU9CRTdsYThRSXJDUkxDc2hjX3N2QkppajBWWTdScWs3QVBGa25vZWFOZ1BFYUs5ZzlBQ2xTdVpvVnFlQi1ZckFkSFRTenFuMlNYME4?oc=5",
-        "fonte": "Times Brasil | CNBC",
-        "data": "2026-12-30"
       }
     ],
     "siderurgia": [],
-    "odontologia": []
+    "odontologia": [
+      {
+        "titulo": "Demanda por Micromotores Cirúrgicos Odontológicos ganha força com avanço dos implantes até 2035",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMHdTV2YzVFFNTVMySGZGTVloRFZNUmFobGpETmJQTXZiTXMwTFEwenhEVlJKYzl2UC14U091VjM0bVlTMUpSUXdISExGSGlLNVdIZ1Zoazdfa1RFZGtJYkx5T2EtSE03UjlyQ0gxSnJnU2IwNFk5cm5ZUHRGeTZUTjJUTUF2dy1pQWZ0WDBwNjlqTUpEbmE2b0NwUS1kRmxMcHhMbjAxZGtyZUhjNENnMjdvVzNXdTMxYWlaWXVBdG8?oc=5",
+        "fonte": "IndexBox",
+        "data": "2026-12-31"
+      }
+    ]
   }
 };
